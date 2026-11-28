@@ -102,6 +102,7 @@ docs/
 | `form.detailsOptional` | | 明示trueの対象だけ詳細入力を任意にする。未入力は既存unknown選択肢を使い、車種を引き継ぎ、名前/電話を必須とする。GAS v3の5秒〜24時間の実経過時間を守って送信。既定は従来どおり。未知の選択肢がない車種へ一括で有効化しない |
 | `form.gradeFallback` | ○ | グレードの最後の選択肢（例：「その他・わからない」） |
 | `form.yearFrom` / `form.yearOlderLabel` | ○ / | 年式の選択肢（今年〜yearFrom、＋それ以前、＋わからない） |
+| `form.extendedEraLabels` | | `true`で旧車向けの昭和・大正の年号表示補正を読み込む。新規第29弾で採用。未指定の公開済みLPのHTMLと共通フォーム処理は変更しない。 |
 | `form.mileageOptions` | | 走行距離の選択肢（未指定なら共通の選択肢） |
 | `cases` | | 買取実績（実在のもののみ）。`image` がなければ代わりのタイルを表示。2件以上あると横にスライドするパネル（ドットと前後ボタン付き）になり、1件のときは従来どおりの表示 |
 | `points.lead` / `points.items` / `points.more` / `points.close` | | 査定ポイント。`items` は `{key, title, text, image, icon, tone, placeholderLabel}` |

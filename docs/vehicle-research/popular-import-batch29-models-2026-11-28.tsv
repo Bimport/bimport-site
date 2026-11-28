@@ -1,0 +1,101 @@
+slug|maker|makerJa|model|modelJa|year|kind|imageSubject|sourceKey
+audi-200|AUDI|アウディ|200|200|1979|SEDAN|1991 Audi 200 C3 sedan|AUDI
+audi-90|AUDI|アウディ|90|90|1984|SEDAN|1989 Audi 90 B3 sedan|AUDI
+audi-v8|AUDI|アウディ|V8|V8|1988|SEDAN|1991 Audi V8 D11 sedan|AUDI3
+audi-quattro|AUDI|アウディ|quattro|クワトロ|1980|SPORT|1985 Audi Ur-quattro long-wheelbase production coupe, not short Sport quattro|AUDI3
+audi-coupe|AUDI|アウディ|Coupe|クーペ|1980|SPORT|1991 Audi Coupe B3 two-door coupe|AUDI3
+audi-cabriolet|AUDI|アウディ|Cabriolet|カブリオレ|1991|OPEN|1995 Audi Cabriolet B4 with fabric roof lowered|AUDI3
+audi-rs2|AUDI|アウディ|RS 2|RS 2|1994|WAGON|1994 Audi RS 2 Avant B4 with period Porsche-style wheels|RS2
+audi-e-tron-s|AUDI|アウディ|e-tron S|e-tron S|2020|EV|2022 Audi e-tron S SUV, original pre-Q8 naming body|AUDI
+audi-50|AUDI|アウディ|50|50|1974|HATCH|1975 Audi 50 three-door hatchback|AUDI
+bmw-isetta|BMW|BMW|Isetta|イセッタ|1955|CLASSIC|1958 BMW Isetta 300 bubble microcar, front-opening door and four wheels|BMW2
+bmw-600|BMW|BMW|600|600|1957|CLASSIC|1959 BMW 600 four-seat microcar, extended Isetta-like body with side door|BMW
+bmw-700|BMW|BMW|700|700|1959|SPORT|1961 BMW 700 coupe, conventional grille-less rear-engine small coupe|BMW
+bmw-502|BMW|BMW|502|502|1954|CLASSIC|1958 BMW 502 Barockengel four-door sedan|BMW
+bmw-503|BMW|BMW|503|503|1956|SPORT|1957 BMW 503 coupe with tall twin-kidney grille|BMW
+bmw-507|BMW|BMW|507|507|1956|OPEN|1958 BMW 507 roadster with roof lowered|BMW
+bmw-328-roadster|BMW|BMW|328|328ロードスター|1936|OPEN|1938 BMW 328 production roadster, prewar separate fenders, not E36 328i|BMW
+bmw-3-0-cs|BMW|BMW|3.0 CS|3.0 CS|1968|SPORT|1973 BMW 3.0 CS E9 coupe, stock body, no racing wings|BMW
+bmw-neue-klasse-classic|BMW|BMW|Neue Klasse|ノイエクラッセ（旧型）|1962|SEDAN|1965 BMW 1800 Neue Klasse four-door sedan, not modern electric concept|NEUE
+bmw-e3|BMW|BMW|E3|E3（2500・2800系）|1968|SEDAN|1971 BMW 2800 E3 four-door sedan|E3
+volvo-amazon|VOLVO|ボルボ|Amazon|アマゾン|1956|CLASSIC|1967 Volvo Amazon 122S two-door sedan|AMAZON
+volvo-140|VOLVO|ボルボ|140|140シリーズ|1966|SEDAN|1971 Volvo 144 four-door sedan|VOLVO140
+volvo-164|VOLVO|ボルボ|164|164|1968|SEDAN|1972 Volvo 164 sedan with tall upright grille|VOLVO
+volvo-260|VOLVO|ボルボ|260|260シリーズ|1974|SEDAN|1978 Volvo 264 four-door sedan|VOLVO140
+volvo-300|VOLVO|ボルボ|300|300シリーズ|1976|HATCH|1985 Volvo 340 five-door hatchback|VOLVO300
+volvo-480|VOLVO|ボルボ|480|480|1986|SPORT|1990 Volvo 480 ES three-door sports hatchback, closed pop-up headlights|VOLVO
+volvo-780|VOLVO|ボルボ|780|780|1985|SPORT|1989 Volvo 780 Bertone two-door coupe|VOLVO
+volvo-p1800|VOLVO|ボルボ|P1800|P1800|1961|SPORT|1966 Volvo 1800S coupe|VOLVO
+volvo-pv544|VOLVO|ボルボ|PV544|PV544|1958|CLASSIC|1963 Volvo PV544 two-door sedan|VOLVO
+alfa-romeo-145|ALFA ROMEO|アルファロメオ|145|145|1994|HATCH|1998 Alfa Romeo 145 three-door hatchback|ALFA
+alfa-romeo-164|ALFA ROMEO|アルファロメオ|164|164|1987|SEDAN|1993 Alfa Romeo 164 four-door sedan|ALFA2
+alfa-romeo-6|ALFA ROMEO|アルファロメオ|6|6|1979|SEDAN|1983 Alfa Romeo Alfa 6 four-door sedan|ALFA
+alfa-romeo-arna|ALFA ROMEO|アルファロメオ|Arna|アルナ|1983|HATCH|1984 Alfa Romeo Arna five-door hatchback with original Alfa grille|ALFA
+alfa-romeo-2600|ALFA ROMEO|アルファロメオ|2600|2600|1962|SPORT|1964 Alfa Romeo 2600 Sprint coupe|ALFA
+alfa-romeo-1900|ALFA ROMEO|アルファロメオ|1900|1900|1950|CLASSIC|1954 Alfa Romeo 1900 Super four-door sedan|ALFA
+fiat-uno|FIAT|フィアット|Uno|ウーノ|1983|HATCH|1990 Fiat Uno five-door hatchback|FIAT2
+fiat-tipo|FIAT|フィアット|Tipo|ティーポ|1988|HATCH|1992 Fiat Tipo five-door hatchback|FIAT2
+fiat-tempra|FIAT|フィアット|Tempra|テムプラ|1990|SEDAN|1992 Fiat Tempra four-door sedan|FIAT2
+fiat-croma|FIAT|フィアット|Croma|クロマ|1985|HATCH|1991 Fiat Croma first-generation five-door liftback|FIAT2
+fiat-regata|FIAT|フィアット|Regata|レガータ|1983|SEDAN|1987 Fiat Regata four-door sedan|FIAT3
+fiat-ritmo|FIAT|フィアット|Ritmo|リトモ|1978|HATCH|1980 Fiat Ritmo five-door hatchback with circular door handles|FIAT3
+fiat-argenta|FIAT|フィアット|Argenta|アルジェンタ|1981|SEDAN|1983 Fiat Argenta four-door sedan|FIAT2
+fiat-1300|FIAT|フィアット|1300|1300|1961|CLASSIC|1964 Fiat 1300 four-door sedan|FIAT
+fiat-8v|FIAT|フィアット|8V|8V|1952|SPORT|1953 Fiat 8V factory-bodied coupe, not a Zagato or Supersonic one-off|FIAT2
+fiat-124|FIAT|フィアット|124|124|1966|SEDAN|1970 Fiat 124 four-door sedan, not Spider|FIAT
+fiat-125|FIAT|フィアット|125|125|1967|SEDAN|1970 Fiat 125 four-door sedan|FIAT
+fiat-126|FIAT|フィアット|126|126|1972|HATCH|1976 Fiat 126 two-door rear-engine city car|FIAT
+fiat-127|FIAT|フィアット|127|127|1971|HATCH|1973 Fiat 127 three-door hatchback|FIAT
+fiat-128|FIAT|フィアット|128|128|1969|SEDAN|1972 Fiat 128 four-door sedan|FIAT
+fiat-130|FIAT|フィアット|130|130|1969|SPORT|1973 Fiat 130 Coupe by Pininfarina|FIAT
+fiat-131|FIAT|フィアット|131|131|1974|SEDAN|1977 Fiat 131 Mirafiori four-door sedan, standard road car|FIAT
+fiat-132|FIAT|フィアット|132|132|1972|SEDAN|1977 Fiat 132 four-door sedan|FIAT
+fiat-1100|FIAT|フィアット|1100|1100|1953|CLASSIC|1957 Fiat 1100 103 four-door sedan|FIAT
+fiat-1400|FIAT|フィアット|1400|1400|1950|CLASSIC|1952 Fiat 1400 four-door sedan|FIAT
+fiat-1500|FIAT|フィアット|1500|1500|1935|SEDAN|1965 Fiat 1500 four-door sedan|FIAT
+fiat-1800|FIAT|フィアット|1800|1800|1959|SEDAN|1962 Fiat 1800 four-door sedan|FIAT
+fiat-600-classic|FIAT|フィアット|600 Classic|600（旧型）|1955|CLASSIC|1963 Fiat 600D two-door rear-engine small car, not modern 600e|FIAT2
+fiat-850|FIAT|フィアット|850|850|1964|CLASSIC|1967 Fiat 850 two-door sedan|FIAT2
+fiat-dino|FIAT|フィアット|Dino|ディーノ|1966|SPORT|1969 Fiat Dino 2400 coupe by Bertone|FIAT2
+fiat-coupe|FIAT|フィアット|Coupe|クーペフィアット|1993|SPORT|1998 Fiat Coupe 20V Turbo stock body|FIAT2
+renault-10|RENAULT|ルノー|10|10|1965|SEDAN|1967 Renault 10 rear-engine four-door sedan|RENAULT
+renault-11|RENAULT|ルノー|11|11|1983|HATCH|1985 Renault 11 five-door hatchback|RENAULT
+renault-12|RENAULT|ルノー|12|12|1969|SEDAN|1973 Renault 12 four-door sedan|RENAULT
+renault-14|RENAULT|ルノー|14|14|1976|HATCH|1978 Renault 14 five-door hatchback|RENAULT
+renault-15|RENAULT|ルノー|15|15|1971|SPORT|1974 Renault 15 coupe|RENAULT
+renault-16|RENAULT|ルノー|16|16|1965|HATCH|1972 Renault 16 five-door hatchback|RENAULT
+renault-17|RENAULT|ルノー|17|17|1971|SPORT|1974 Renault 17 coupe with four round headlights|RENAULT
+renault-18|RENAULT|ルノー|18|18|1978|SEDAN|1982 Renault 18 four-door sedan|RENAULT
+renault-20|RENAULT|ルノー|20|20|1975|HATCH|1978 Renault 20 five-door hatchback with rectangular headlights|RENAULT
+renault-30|RENAULT|ルノー|30|30|1975|HATCH|1978 Renault 30 five-door hatchback with four round headlights|RENAULT
+renault-6|RENAULT|ルノー|6|6|1968|HATCH|1974 Renault 6 five-door hatchback|RENAULT
+renault-9|RENAULT|ルノー|9|9|1981|SEDAN|1984 Renault 9 four-door sedan|RENAULT
+renault-4cv|RENAULT|ルノー|4CV|4CV|1946|CLASSIC|1958 Renault 4CV rear-engine four-door sedan|RENAULT
+renault-dauphine|RENAULT|ルノー|Dauphine|ドーフィン|1956|CLASSIC|1962 Renault Dauphine four-door sedan|RENAULT
+renault-floride|RENAULT|ルノー|Floride|フロリード|1958|OPEN|1961 Renault Floride convertible, top down|RENAULT2
+renault-fuego|RENAULT|ルノー|Fuego|フエゴ|1980|SPORT|1983 Renault Fuego coupe|RENAULT2
+renault-espace|RENAULT|ルノー|Espace|エスパス|1984|VAN|1990 Renault Espace first-generation minivan|RENAULT
+renault-express|RENAULT|ルノー|Express|エクスプレス|1985|VAN|1991 Renault Express small panel van, unbranded sides|RENAULT
+peugeot-107|PEUGEOT|プジョー|107|107|2005|HATCH|2012 Peugeot 107 five-door hatchback|P107
+peugeot-108|PEUGEOT|プジョー|108|108|2014|HATCH|2018 Peugeot 108 five-door hatchback|P108
+peugeot-202|PEUGEOT|プジョー|202|202|1938|CLASSIC|1947 Peugeot 202 sedan with headlights behind central grille|PEUGEOT
+peugeot-203|PEUGEOT|プジョー|203|203|1948|CLASSIC|1956 Peugeot 203 four-door sedan|PEUGEOT
+peugeot-204|PEUGEOT|プジョー|204|204|1965|SEDAN|1970 Peugeot 204 four-door sedan|PEUGEOT
+peugeot-304|PEUGEOT|プジョー|304|304|1969|SEDAN|1974 Peugeot 304 four-door sedan|PEUGEOT
+peugeot-309|PEUGEOT|プジョー|309|309|1985|HATCH|1991 Peugeot 309 five-door hatchback|PEUGEOT
+peugeot-402|PEUGEOT|プジョー|402|402|1935|CLASSIC|1937 Peugeot 402 sedan with headlights behind central grille|PEUGEOT
+peugeot-403|PEUGEOT|プジョー|403|403|1955|CLASSIC|1960 Peugeot 403 four-door sedan|PEUGEOT
+peugeot-404|PEUGEOT|プジョー|404|404|1960|SEDAN|1967 Peugeot 404 four-door sedan|PEUGEOT
+peugeot-405|PEUGEOT|プジョー|405|405|1987|SEDAN|1993 Peugeot 405 four-door sedan|PEUGEOT
+peugeot-504|PEUGEOT|プジョー|504|504|1968|SEDAN|1975 Peugeot 504 four-door sedan|PEUGEOT
+peugeot-605|PEUGEOT|プジョー|605|605|1989|SEDAN|1995 Peugeot 605 four-door sedan|PEUGEOT2
+citroen-ax|CITROEN|シトロエン|AX|AX|1986|HATCH|1992 Citroen AX three-door hatchback|CITROEN
+citroen-bx|CITROEN|シトロエン|BX|BX|1982|HATCH|1990 Citroen BX five-door hatchback|CITROEN
+citroen-zx|CITROEN|シトロエン|ZX|ZX|1991|HATCH|1995 Citroen ZX five-door hatchback|CITROEN
+citroen-sm|CITROEN|シトロエン|SM|SM|1970|SPORT|1972 Citroen SM European specification with glazed six-headlight nose|CITROEN
+citroen-cx|CITROEN|シトロエン|CX|CX|1974|SEDAN|1986 Citroen CX sedan|CITROEN
+citroen-traction-avant|CITROEN|シトロエン|Traction Avant|トラクシオン・アバン|1934|CLASSIC|1952 Citroen Traction Avant 11 BL four-door sedan|CITROEN
+citroen-dyane|CITROEN|シトロエン|Dyane|ディアーヌ|1967|HATCH|1975 Citroen Dyane six-light body hatchback|DYANE
+citroen-mehari|CITROEN|シトロエン|Mehari|メアリ|1968|OPEN|1977 Citroen Mehari corrugated plastic body open utility car with roof removed|MEHARI
+saab-92|SAAB|サーブ|92|92|1949|CLASSIC|1954 Saab 92 two-door streamlined sedan|SAAB
+saab-96|SAAB|サーブ|96|96|1960|CLASSIC|1974 Saab 96 V4 two-door sedan|SAAB

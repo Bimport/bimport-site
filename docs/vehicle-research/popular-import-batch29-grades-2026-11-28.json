@@ -1,0 +1,273 @@
+{
+  "audi-200": [
+    {
+      "code": "443BF",
+      "grades": [
+        "クワトロ 20V"
+      ],
+      "source": "https://www.goo-net.com/catalog/AUDI/200/"
+    }
+  ],
+  "audi-90": [
+    {
+      "code": "89NG",
+      "grades": [
+        "2.3E",
+        "2.3Eシュポルト"
+      ],
+      "source": "https://gazoo.com/catalog/maker/AUDI/90/198910/"
+    },
+    {
+      "code": "897AF",
+      "grades": [
+        "クワトロ20V"
+      ],
+      "source": "https://gazoo.com/catalog/maker/AUDI/90/198910/"
+    }
+  ],
+  "audi-e-tron-s": [
+    {
+      "code": "GEEAV",
+      "grades": [
+        "e-tron S"
+      ],
+      "source": "https://audi-press.jp/press-releases/2022/b7rqqm000001ko7q-att/023_DataInformation_e-tron_220308.pdf"
+    }
+  ],
+  "alfa-romeo-145": [
+    {
+      "code": "930A5",
+      "grades": [
+        "クアドリフォリオ"
+      ],
+      "source": "https://gazoo.com/catalog/maker/ALFA_ROMEO/ALFA_145/199609/"
+    },
+    {
+      "code": "930A534",
+      "grades": [
+        "クアドリフォリオ",
+        "クアドリフォリオ セリエ・スペチァーレ"
+      ],
+      "source": "https://gazoo.com/catalog/maker/ALFA_ROMEO/ALFA_145/199609/"
+    }
+  ],
+  "peugeot-405": [
+    {
+      "code": "D70",
+      "grades": [
+        "SRI-EX",
+        "グリフ"
+      ],
+      "source": "https://gazoo.com/catalog/maker/PEUGEOT/405/198909/"
+    },
+    {
+      "code": "D70MI",
+      "grades": [
+        "MI16"
+      ],
+      "source": "https://gazoo.com/catalog/maker/PEUGEOT/405/198909/"
+    },
+    {
+      "code": "D70BR",
+      "grades": [
+        "SRI-EXブレーク"
+      ],
+      "source": "https://gazoo.com/catalog/maker/PEUGEOT/405/198909/"
+    }
+  ],
+  "citroen-ax": [
+    {
+      "code": "ZAKD",
+      "grades": [
+        "14TRS",
+        "GT"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/AX/"
+    },
+    {
+      "code": "ZAKF",
+      "grades": [
+        "GTi"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/AX/"
+    }
+  ],
+  "citroen-bx": [
+    {
+      "code": "XBBD",
+      "grades": [
+        "16TZi"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/BX/"
+    },
+    {
+      "code": "XBDF",
+      "grades": [
+        "19TZi"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/BX/"
+    },
+    {
+      "code": "XBDKW",
+      "grades": [
+        "19TZiエバション"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/BX/"
+    },
+    {
+      "code": "XBDK",
+      "grades": [
+        "GTi"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/BX/"
+    },
+    {
+      "code": "XBDFS",
+      "grades": [
+        "16V"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/BX/"
+    }
+  ],
+  "fiat-coupe": [
+    {
+      "code": "175A1",
+      "grades": [
+        "ベースグレード"
+      ],
+      "source": "https://www.goo-net.com/catalog/FIAT/COUPE_FIAT/"
+    },
+    {
+      "code": "175A3",
+      "grades": [
+        "ベースグレード",
+        "ターボプラス",
+        "リミテッドエディション"
+      ],
+      "source": "https://www.goo-net.com/catalog/FIAT/COUPE_FIAT/"
+    }
+  ],
+  "alfa-romeo-164": [
+    {
+      "code": "164A",
+      "grades": [
+        "3.0"
+      ],
+      "source": "https://www.carsensor.net/catalog/alfaromeo/alfa_164/F001/M001G001/"
+    }
+  ],
+  "fiat-uno": [
+    {
+      "code": "F46US",
+      "grades": [
+        "セレクタ・オートマチック"
+      ],
+      "source": "https://www.goo-net.com/catalog/FIAT/UNO/"
+    },
+    {
+      "code": "F46C1",
+      "grades": [
+        "75SX i.e."
+      ],
+      "source": "https://www.goo-net.com/catalog/FIAT/UNO/"
+    },
+    {
+      "code": "F46A8",
+      "grades": [
+        "ターボ i.e.",
+        "ターボ i.e. レザーパッケージ"
+      ],
+      "source": "https://www.goo-net.com/catalog/FIAT/UNO/"
+    }
+  ],
+  "citroen-zx": [
+    {
+      "code": "N2LF",
+      "grades": [
+        "クーペ",
+        "クラブ"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/ZX/"
+    },
+    {
+      "code": "N2LFW",
+      "grades": [
+        "ブレーク"
+      ],
+      "source": "https://www.goo-net.com/catalog/CITROEN/ZX/"
+    }
+  ],
+  "audi-v8": [
+    {
+      "code": "44PT",
+      "grades": [
+        "ベースグレード"
+      ],
+      "source": "https://www.goo-net.com/catalog/AUDI/V8/"
+    },
+    {
+      "code": "44ABH",
+      "grades": [
+        "ベースグレード"
+      ],
+      "source": "https://www.goo-net.com/catalog/AUDI/V8/"
+    }
+  ],
+  "fiat-tipo": [
+    {
+      "code": "160C2",
+      "grades": [
+        "ベースグレード"
+      ],
+      "source": "https://gazoo.com/catalog/maker/FIAT/TIPO/199011/"
+    },
+    {
+      "code": "F60A8",
+      "grades": [
+        "2.0 16V"
+      ],
+      "source": "https://gazoo.com/catalog/maker/FIAT/TIPO/199011/"
+    },
+    {
+      "code": "F60A6",
+      "grades": [
+        "2.0 GT"
+      ],
+      "source": "https://gazoo.com/catalog/maker/FIAT/TIPO/199011/"
+    }
+  ],
+  "audi-coupe": [
+    {
+      "code": "8B7A",
+      "grades": [
+        "20V"
+      ],
+      "source": "https://www.goo-net.com/catalog/AUDI/COUPE/"
+    },
+    {
+      "code": "8BAAH",
+      "grades": [
+        "2.8E"
+      ],
+      "source": "https://www.goo-net.com/catalog/AUDI/COUPE/"
+    }
+  ],
+  "volvo-480": [
+    {
+      "code": "4B18",
+      "grades": [
+        "ターボ"
+      ],
+      "source": "https://www.goo-net.com/catalog/VOLVO/480/"
+    }
+  ],
+  "peugeot-309": [
+    {
+      "code": "3DF",
+      "grades": [
+        "SI"
+      ],
+      "source": "https://www.carsensor-edge.net/catalog/peugeot/309/F001M002/G001/"
+    }
+  ]
+}
