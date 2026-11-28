@@ -4,7 +4,8 @@
   "private": true,
   "description": "B import 売却相談LP - 静的サイト（Eleventy）",
   "scripts": {
-    "build": "eleventy",
+    "build": "eleventy && node scripts/check-site-size.cjs",
+    "check:site-size": "node scripts/check-site-size.cjs",
     "test:analytics": "npm run build && node --test tests/analytics.test.cjs",
     "build:preview": "LP_PREVIEW=1 eleventy",
     "serve": "eleventy --serve",
