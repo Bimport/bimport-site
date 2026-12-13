@@ -51,3 +51,6 @@ DS3確認資料：
 - 確認URL: http://localhost:8107/batch37-review/
 - 証跡・生成プロンプト: /Users/macbook/.codex/visualizations/2026/10/25/01a17240-82c0-7ae3-9e91-06b72265afe8/outputs/batch37-work
 - アバルトOTの外観資料: https://www.abarth.jp/scorpion/abarth-classiche/11581
+
+## 公開承認
+2026-12-13 ユーザーが25件の公開とURL報告・インデックス申請タスク追加を承認。全25件をdraft:falseへ変更。
