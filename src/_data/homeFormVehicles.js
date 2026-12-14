@@ -4,7 +4,7 @@ const path = require("node:path");
 module.exports = () => fs.readdirSync(path.join(__dirname, "vehicles"))
   .filter(name => name.endsWith(".json"))
   .map(name => JSON.parse(fs.readFileSync(path.join(__dirname, "vehicles", name), "utf8")))
-  .filter(v => !v.draft)
+  .filter(v => !v.draft && !v.regionalLanding)
   // 表示上の同名選択肢を避ける。車種LP本体のデータは変更しない。
   .map(v => ({
     maker: v.maker === "CITROËN" ? "CITROEN" : v.maker,

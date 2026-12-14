@@ -1,0 +1,145 @@
+.lp-theme-okayama-c-class-b {
+  --c-cobalt: #73603D;
+  --c-cobalt-deep: #514329;
+  --c-cobalt-light: #DACEB4;
+  --c-cobalt-grad: linear-gradient(180deg, #73603D 0%, #73603D 52%, #514329 100%);
+  /* 共通CSSで「アクセント（ゴールド）」として使っている箇所をコバルトブルーに置き換える */
+  --c-gold: #73603D;
+  --c-gold-text: #514329;
+  --c-gold-light: #DACEB4;
+  --c-gold-grad: var(--c-cobalt-grad);
+}
+
+/* ---------- ボタン（青地に白文字） ---------- */
+.lp-theme-okayama-c-class-b .lp-btn--gold { color: var(--c-white); box-shadow: 0 3px 12px rgba(20, 45, 85, .35), inset 0 1px 0 rgba(255, 255, 255, .25); }
+.lp-theme-okayama-c-class-b .lp-btn--gold:hover { filter: brightness(1.08); }
+
+/* ---------- ファーストビュー ---------- */
+.lp-theme-okayama-c-class-b .lp-hero__label { border-bottom-color: rgba(169, 195, 230, .5); }
+.lp-theme-okayama-c-class-b .lp-hero__maker { letter-spacing: .3em; }
+.lp-theme-okayama-c-class-b .lp-hero__maker::after { content: ""; display: block; width: 44px; height: 2px; margin-top: 12px; background: var(--c-cobalt-grad); }
+/* 黒地の上で沈まないよう、「高価買取」は明るい青のグラデーションにする */
+.lp-theme-okayama-c-class-b .lp-hero__buy { background: linear-gradient(180deg, #F2F7FF 0%, #BFD5F3 45%, #7FA6DB 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: none; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .55)); }
+.lp-theme-okayama-c-class-b .lp-hero__photo img { object-position: var(--hero-pos, 50% 50%); }
+
+/* 狭いスマホ（320px）でキャッチの「まで」が1文字だけ次の行に落ちないよう、少しだけ小さくする */
+@media (max-width: 359px) {
+  .lp-theme-okayama-c-class-b .lp-hero__catch { font-size: 18px; }
+}
+
+/* ---------- 見出しの車種名 ---------- */
+/* 車種名が日本語（1シリーズ）なので、英字用フォントにせず見出しと同じフォントで表示する */
+.lp-theme-okayama-c-class-b .lp-h2 .lp-en { font-family: inherit; font-weight: inherit; letter-spacing: inherit; }
+
+/* ---------- フォーム・各セクションの小さなアクセント ---------- */
+.lp-theme-okayama-c-class-b .lp-form-card { border-top: 3px solid var(--c-cobalt); }
+.lp-theme-okayama-c-class-b .lp-input:focus { box-shadow: 0 0 0 3px rgba(60, 111, 180, .3); }
+/* 白地の上の大きな数字（「60秒」・買取金額）は濃い青にする */
+.lp-theme-okayama-c-class-b .lp-form-card__title em,
+.lp-theme-okayama-c-class-b .lp-form-card__title small,
+.lp-theme-okayama-c-class-b .lp-case__price-num { background: linear-gradient(180deg, #73603D 0%, #514329 100%); -webkit-background-clip: text; background-clip: text; }
+.lp-theme-okayama-c-class-b .lp-case__price { color: var(--c-black); }
+.lp-theme-okayama-c-class-b .lp-case__compare { background: var(--c-black); color: var(--c-white); }
+.lp-theme-okayama-c-class-b .lp-points__close { border-left: 3px solid var(--c-cobalt); }
+.lp-theme-okayama-c-class-b .lp-point__img--dark { color: #EEF3FA; }
+.lp-theme-okayama-c-class-b .lp-point__img--dark .lp-icon { color: var(--c-white); }
+
+/* ---------- スマホ：写真を横幅いっぱいに収め、車両の前後が切れないようにする ---------- */
+@media (max-width: 899px) {
+  .lp-theme-okayama-c-class-b .lp-hero__photo { margin-top: -44px; }
+  .lp-theme-okayama-c-class-b .lp-hero__photo img { width: 100%; margin-left: 0; }
+  .lp-theme-okayama-c-class-b .lp-hero__badges { margin-top: -20px; }
+}
+
+@media (min-width: 900px) {
+  .lp-theme-okayama-c-class-b .lp-hero__photo img { object-position: var(--hero-pos-pc, var(--hero-pos, 50% 50%)); filter: brightness(.88) contrast(1.05); }
+}
+
+/* ---------- LINE写真査定：写真（3:2）を切り抜きすぎず、車両全体と余白を見せる ---------- */
+@media (max-width: 1199px) {
+  .lp-theme-okayama-c-class-b .lp-line__photo { aspect-ratio: 1536 / 1024; margin-top: -12px; }
+  .lp-theme-okayama-c-class-b .lp-line__cta { margin-top: -4px; }
+}
+@media (min-width: 1200px) {
+  .lp-theme-okayama-c-class-b .lp-line__photo { left: auto; width: 62%; }
+  .lp-theme-okayama-c-class-b .lp-line__photo::after {
+    background:
+      linear-gradient(90deg, #0E0E0E 0%, rgba(14, 14, 14, .6) 14%, rgba(14, 14, 14, 0) 34%),
+      linear-gradient(180deg, rgba(14, 14, 14, .35) 0%, rgba(14, 14, 14, 0) 16%, rgba(14, 14, 14, 0) 80%, rgba(14, 14, 14, .45) 100%);
+  }
+}
+
+.lp-theme-okayama-c-class-b .lp-case__photo img { object-fit: contain; background: #fff; }
+.lp-theme-okayama-c-class-b .lp-hero__photo img { object-fit: contain; }
+@media (max-width:1199px) { .lp-theme-okayama-c-class-b .lp-line__photo img { object-fit: contain; } }
+
+@media(max-width:767px){.lp-theme-okayama-c-class-b .lp-hero__catch{font-size:clamp(23px,6.2vw,36px);overflow-wrap:anywhere;}}
+
+@media(max-width:767px){.lp-theme-okayama-c-class-b .lp-hero__model--long{font-size:clamp(26px,8.2vw,64px);overflow-wrap:anywhere;}.lp-theme-okayama-c-class-b .lp-hero__maker{font-size:clamp(13px,3.8vw,22px);letter-spacing:.12em;}}
+
+.lp-theme-okayama-c-class-b .lp-hero__catch{font-size:clamp(25px,3vw,42px);line-height:1.6;letter-spacing:.025em;}
+.lp-theme-okayama-c-class-b .lp-hero__buy{font-size:clamp(22px,3vw,36px);}
+.lp-theme-okayama-c-class-b .lp-hero__label{line-height:1.8;}
+.lp-theme-okayama-c-class-b .okayama-intro{background:#f5f2ec;padding:72px 0;color:#242721;}
+.lp-theme-okayama-c-class-b .okayama-eyebrow{font-family:Montserrat,sans-serif;letter-spacing:.16em;color:#73603d;font-size:12px;font-weight:700;margin-bottom:14px;}
+.lp-theme-okayama-c-class-b .okayama-intro h2{font-size:clamp(28px,4vw,42px);line-height:1.6;margin:0 0 22px;}
+.lp-theme-okayama-c-class-b .okayama-intro__lead{line-height:2.1;font-size:15px;}
+.lp-theme-okayama-c-class-b .okayama-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:40px 0;}
+.lp-theme-okayama-c-class-b .okayama-grid article{border-top:1px solid #bcae94;padding-top:22px;}
+.lp-theme-okayama-c-class-b .okayama-grid span{font-size:11px;letter-spacing:.12em;color:#73603d;}
+.lp-theme-okayama-c-class-b .okayama-grid h3{font-size:19px;margin:14px 0;}
+.lp-theme-okayama-c-class-b .okayama-grid p,.lp-theme-okayama-c-class-b .okayama-office p{font-size:14px;line-height:1.9;}
+.lp-theme-okayama-c-class-b .okayama-office{display:flex;gap:24px;align-items:center;justify-content:space-between;background:white;padding:28px;}
+.lp-theme-okayama-c-class-b .okayama-office h3{margin:0 0 10px;}
+.lp-theme-okayama-c-class-b .okayama-note{color:#5d6159;margin-top:12px;}
+@media(max-width:767px){.lp-theme-okayama-c-class-b .okayama-grid{grid-template-columns:1fr;gap:26px;}.lp-theme-okayama-c-class-b .okayama-office{display:block;padding:22px;}.lp-theme-okayama-c-class-b .okayama-office a{margin-top:20px;white-space:normal;}.lp-theme-okayama-c-class-b .lp-hero__catch{font-size:clamp(22px,6.2vw,30px);}.lp-theme-okayama-c-class-b .okayama-intro{padding:48px 0;}}
+@media(min-width:900px){.lp-theme-okayama-c-class-b .lp-hero__catch{font-size:32px;}}
+
+ .lp-theme-okayama-c-class-b .lp-header{color:#292923;}
+.lp-theme-okayama-c-class-b .lp-hero{background:#f4f0e8;color:#292923;}
+.lp-theme-okayama-c-class-b .lp-hero__bg{background:#f4f0e8;}
+.lp-theme-okayama-c-class-b .lp-hero__copy{text-shadow:none;}
+.lp-theme-okayama-c-class-b .lp-hero__label{color:#6e6048;border-color:#9c8865;}
+.lp-theme-okayama-c-class-b .lp-hero__lead{color:#4e504a;}
+.lp-theme-okayama-c-class-b .lp-hero__buy{background:none;color:#716049;filter:none;text-shadow:none;font-size:23px;font-weight:500;}
+.lp-theme-okayama-c-class-b .lp-hero__model{font-weight:600;letter-spacing:.03em;}
+.lp-theme-okayama-c-class-b .lp-hero__catch,.lp-theme-okayama-c-class-b .okayama-intro h2,.lp-theme-okayama-c-class-b .lp-h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-weight:500;}
+.lp-theme-okayama-c-class-b .lp-hero__photo img{filter:brightness(1.04) saturate(.8);}
+.lp-theme-okayama-c-class-b .lp-hero__photo::after{display:none;}
+.lp-theme-okayama-c-class-b .lp-hero__badges li{background:transparent;box-shadow:none;border-radius:0;border-top:1px solid #ab9a7c;width:100px;height:80px;}
+.lp-theme-okayama-c-class-b .lp-btn--gold{background:#343c38;color:#fff;box-shadow:none;border-radius:0;}
+.lp-theme-okayama-c-class-b .okayama-intro{background:#fff;}
+.lp-theme-okayama-c-class-b .okayama-grid article{background:#f5f3ee;padding:24px;border-top:0;}
+.lp-theme-okayama-c-class-b .okayama-office{background:#f4f0e8;}
+.lp-theme-okayama-c-class-b .lp-nav-toggle span{background:#333;}
+@media(min-width:900px){.lp-theme-okayama-c-class-b .lp-hero__inner{grid-template-columns:1fr 1.2fr;}.lp-theme-okayama-c-class-b .lp-hero__photo{margin:0 -40px 0 -20px;}.lp-theme-okayama-c-class-b .lp-hero__catch{font-size:30px;}}
+/* 岡山の昔話モチーフ：車・キャッチと重ならない余白に配置 */
+.lp-theme-okayama-c-class-b .okayama-hero-art{position:absolute;right:40px;top:-14px;width:230px;text-align:center;z-index:3;pointer-events:none;}
+.lp-theme-okayama-c-class-b .okayama-hero-art img{display:block;width:100%;height:auto;}
+.lp-theme-okayama-c-class-b .okayama-hero-art span{display:block;margin-top:8px;font-size:11px;color:#78654b;letter-spacing:.1em;}
+@media(max-width:899px){.lp-theme-okayama-c-class-b .okayama-hero-art{position:static;align-self:flex-end;width:160px;margin:0 0 18px;}.lp-theme-okayama-c-class-b .okayama-hero-art span{font-size:10px;margin-top:4px;}.lp-theme-okayama-c-class-b .lp-hero{padding-top:86px;}}
+
+.lp-theme-okayama-c-class-b .okayama-hero-art{width:180px;top:-20px;}
+@media(max-width:899px){.lp-theme-okayama-c-class-b .okayama-hero-art{width:140px;margin-bottom:12px;}}
+
+/* イラストを従来の2倍に：PC 180→360px、スマホ 140→280px */
+.lp-theme-okayama-c-class-b .okayama-hero-art{width:360px;}
+@media(min-width:900px){.lp-theme-okayama-c-class-b .lp-hero__inner{grid-template-areas:"copy art" "copy photo" "badges photo";}.lp-theme-okayama-c-class-b .okayama-hero-art{position:static;grid-area:art;justify-self:center;margin-bottom:12px;}.lp-theme-okayama-c-class-b .lp-hero__photo{align-self:start;}.lp-theme-okayama-c-class-b .lp-hero__copy{align-self:center;}}
+@media(max-width:899px){.lp-theme-okayama-c-class-b .okayama-hero-art{width:280px;max-width:100%;align-self:center;margin-bottom:18px;}}
+
+.lp-theme-okayama-c-class-b .okayama-catch-row{display:grid;grid-template-columns:minmax(0,1fr) 360px;align-items:center;gap:28px;max-width:900px;}
+.lp-theme-okayama-c-class-b .okayama-catch-row .okayama-hero-art{position:static;grid-area:auto;width:360px;margin:0;align-self:center;}
+.lp-theme-okayama-c-class-b .okayama-catch-row .lp-hero__catch{margin:0;}
+@media(min-width:900px){.lp-theme-okayama-c-class-b .lp-hero__inner{grid-template-areas:"copy copy" "badges photo";}.lp-theme-okayama-c-class-b .okayama-catch-row{margin-top:24px;}.lp-theme-okayama-c-class-b .lp-hero__photo{margin-top:-90px;}.lp-theme-okayama-c-class-b .lp-hero__lead{max-width:420px;}}
+@media(max-width:899px){.lp-theme-okayama-c-class-b .okayama-catch-row{grid-template-columns:minmax(0,1fr) minmax(100px,40%);gap:8px;margin-top:20px;}.lp-theme-okayama-c-class-b .okayama-catch-row .okayama-hero-art{width:100%;}.lp-theme-okayama-c-class-b .okayama-catch-row .lp-hero__catch{font-size:clamp(17px,4.7vw,28px);line-height:1.75;}.lp-theme-okayama-c-class-b .okayama-hero-art span{display:none;}}
+
+/* 指定されたbr以外では折り返さず、イラスト側を残り幅に収める */
+.lp-theme-okayama-c-class-b .okayama-catch-row .lp-hero__catch{white-space:nowrap;overflow-wrap:normal;word-break:normal;}
+@media(max-width:899px){.lp-theme-okayama-c-class-b .okayama-catch-row{grid-template-columns:max-content minmax(0,1fr);gap:8px;}.lp-theme-okayama-c-class-b .okayama-catch-row .lp-hero__catch{font-size:clamp(14px,4.4vw,28px);line-height:1.75;}.lp-theme-okayama-c-class-b .okayama-catch-row .okayama-hero-art{width:100%;max-width:280px;justify-self:end;}}
+
+/* Ivory desktop header needs dark navigation text; mobile menu stays dark. */
+@media(min-width: 960px){
+  .lp-theme-okayama-c-class-b .lp-nav > a:not(.lp-btn){color:#44463f;}
+  .lp-theme-okayama-c-class-b .lp-nav > a:not(.lp-btn):hover{color:#151d16;}
+}
