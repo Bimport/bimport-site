@@ -17,6 +17,11 @@ eleventyExcludeFromCollections: true
     <loc>{{ site.siteUrl }}/cars/</loc>
   </url>
 {%- endif %}
+{%- if importSellingGuide.published %}
+  <url>
+    <loc>{{ site.siteUrl }}/guides/okayama-import-car-selling/</loc>
+  </url>
+{%- endif %}
 {%- for v in vehiclePages %}
 {%- if not v.draft %}
   <url>
