@@ -1,10 +1,10 @@
 <a class="skip-link" href="#main">本文へスキップ</a>
 <header class="home-header">
  <a class="wordmark" href="./" aria-label="Bimport トップ">Bimport<span>IMPORTED CAR SPECIALIST</span></a>
- <nav class="desktop-nav" aria-label="メインメニュー"><a href="#cases">買取実績</a><a href="#approach">査定へのこだわり</a><a href="#flow">ご相談の流れ</a><a href="#company">会社情報</a><a class="header-cta" href="#estimate" data-cta="header" data-cta-type="estimate">無料査定のご相談 <span>↗</span></a></nav>
+ <nav class="desktop-nav" aria-label="メインメニュー"><a href="#cases">買取実績</a><a href="#approach">査定へのこだわり</a><a href="#flow">ご相談の流れ</a>{% if importSellingGuide.enabled %}<a href="guides/okayama-import-car-selling/">売却ガイド</a>{% endif %}<a href="#company">会社情報</a><a class="header-cta" href="#estimate" data-cta="header" data-cta-type="estimate">無料査定のご相談 <span>↗</span></a></nav>
  <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
 </header>
-<nav class="mobile-nav" id="mobile-nav" aria-label="スマートフォンメニュー" hidden><a class="mobile-nav-estimate" href="#estimate" data-cta="menu" data-cta-type="estimate">無料査定を相談する <span aria-hidden="true">↗</span></a><a href="#cases">買取実績</a><a href="#approach">査定へのこだわり</a><a href="#flow">ご相談の流れ</a><a href="#company">会社情報</a><a href="#faq">よくあるご質問</a><a href="{{ site.lineUrl }}" data-cta="menu" data-cta-type="line">LINEで無料相談 ↗</a></nav>
+<nav class="mobile-nav" id="mobile-nav" aria-label="スマートフォンメニュー" hidden><a class="mobile-nav-estimate" href="#estimate" data-cta="menu" data-cta-type="estimate">無料査定を相談する <span aria-hidden="true">↗</span></a><a href="#cases">買取実績</a><a href="#approach">査定へのこだわり</a><a href="#flow">ご相談の流れ</a>{% if importSellingGuide.enabled %}<a href="guides/okayama-import-car-selling/">売却ガイド</a>{% endif %}<a href="#company">会社情報</a><a href="#faq">よくあるご質問</a><a href="{{ site.lineUrl }}" data-cta="menu" data-cta-type="line">LINEで無料相談 ↗</a></nav>
 <main id="main">
  <section class="home-hero" aria-labelledby="hero-title">
   <picture class="hero-photo"><source type="image/webp" srcset="assets/images/home/hero-1000.webp 1000w, assets/images/home/hero-1536.webp 1536w" sizes="100vw"><img src="assets/images/home/hero-1536.jpg" alt="夕暮れのモダンな建築を背景にしたグレーのポルシェ911のイメージ" width="1536" height="1024" fetchpriority="high"></picture>
