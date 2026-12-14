@@ -50,7 +50,7 @@
 
 {% include "vehicle-lp/sections/hero.njk" %}
 
-{% if v.regionalLanding %}{% include "vehicle-lp/sections/okayama-intro.njk" %}{% endif %}{% include "vehicle-lp/sections/estimate-form.njk" %}
+{% if v.region %}{% include "vehicle-lp/sections/regional-intro.njk" %}{% elif v.regionalLanding %}{% include "vehicle-lp/sections/okayama-intro.njk" %}{% endif %}{% include "vehicle-lp/sections/estimate-form.njk" %}
 
 {% include "vehicle-lp/sections/reasons.njk" %}
 
