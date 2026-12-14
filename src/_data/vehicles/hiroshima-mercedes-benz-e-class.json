@@ -1,6 +1,6 @@
 {
   "slug": "hiroshima-mercedes-benz-e-class",
-  "draft": true,
+  "draft": false,
   "theme": "okayama-c-class-b",
   "maker": "MERCEDES-BENZ",
   "makerJa": "メルセデス・ベンツ",
@@ -331,5 +331,8 @@
     "height": 480,
     "alt": "広島県の海の鳥居ともみじ饅頭のイラスト"
   },
-  "casesIntro": "広島県で買い取ったE450 4マチック エクスクルーシブを先頭に、他県の事例もご紹介します。掲載金額は買取当時のもので、現在の査定額を保証するものではありません。"
+  "casesIntro": "広島県で買い取ったE450 4マチック エクスクルーシブを先頭に、他県の事例もご紹介します。掲載金額は買取当時のもので、現在の査定額を保証するものではありません。",
+  "sitemap": {
+    "lastmod": "2026-12-14"
+  }
 }

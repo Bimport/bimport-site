@@ -1,6 +1,6 @@
 {
   "slug": "gunma-mercedes-benz-e-class",
-  "draft": true,
+  "draft": false,
   "theme": "okayama-c-class-b",
   "maker": "MERCEDES-BENZ",
   "makerJa": "メルセデス・ベンツ",
@@ -331,5 +331,8 @@
     "height": 480,
     "alt": "群馬県のだるまと温泉のイラスト"
   },
-  "casesIntro": "広島県・栃木県・大分県でのEクラスの買取実績です。掲載金額は買取当時のもので、現在の査定額を保証するものではありません。"
+  "casesIntro": "広島県・栃木県・大分県でのEクラスの買取実績です。掲載金額は買取当時のもので、現在の査定額を保証するものではありません。",
+  "sitemap": {
+    "lastmod": "2026-12-14"
+  }
 }
