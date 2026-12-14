@@ -1,6 +1,6 @@
 {
   "slug": "gunma-mercedes-benz-c-class",
-  "draft": true,
+  "draft": false,
   "maker": "MERCEDES-BENZ",
   "makerJa": "メルセデス・ベンツ",
   "model": "C-CLASS",
@@ -400,5 +400,8 @@
     "width": 720,
     "height": 480,
     "alt": "群馬県のだるまと温泉のイラスト"
+  },
+  "sitemap": {
+    "lastmod": "2026-12-14"
   }
 }

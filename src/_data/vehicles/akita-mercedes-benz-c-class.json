@@ -1,6 +1,6 @@
 {
   "slug": "akita-mercedes-benz-c-class",
-  "draft": true,
+  "draft": false,
   "maker": "MERCEDES-BENZ",
   "makerJa": "メルセデス・ベンツ",
   "model": "C-CLASS",
@@ -400,5 +400,8 @@
     "width": 720,
     "height": 480,
     "alt": "秋田県の秋田犬と稲穂のイラスト"
+  },
+  "sitemap": {
+    "lastmod": "2026-12-14"
   }
 }

@@ -1,6 +1,6 @@
 {
   "slug": "mie-mercedes-benz-c-class",
-  "draft": true,
+  "draft": false,
   "maker": "MERCEDES-BENZ",
   "makerJa": "メルセデス・ベンツ",
   "model": "C-CLASS",
@@ -400,5 +400,8 @@
     "width": 720,
     "height": 480,
     "alt": "三重県の鳥居と真珠のイラスト"
+  },
+  "sitemap": {
+    "lastmod": "2026-12-14"
   }
 }

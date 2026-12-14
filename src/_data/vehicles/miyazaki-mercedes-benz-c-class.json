@@ -1,6 +1,6 @@
 {
   "slug": "miyazaki-mercedes-benz-c-class",
-  "draft": true,
+  "draft": false,
   "maker": "MERCEDES-BENZ",
   "makerJa": "メルセデス・ベンツ",
   "model": "C-CLASS",
@@ -400,5 +400,8 @@
     "width": 720,
     "height": 480,
     "alt": "宮崎県のマンゴーとヤシの木のイラスト"
+  },
+  "sitemap": {
+    "lastmod": "2026-12-14"
   }
 }
