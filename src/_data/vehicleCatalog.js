@@ -8,5 +8,5 @@ module.exports = () => {
   const directory = path.join(__dirname, "vehicles");
   const vehicles = fs.readdirSync(directory).filter(name => name.endsWith(".json")).sort()
     .map(name => JSON.parse(fs.readFileSync(path.join(directory, name), "utf8")));
-  return createCatalog(vehicles, site, preview);
+  return createCatalog(vehicles.filter(v => !v.regionalLanding), site, preview);
 };

@@ -4,7 +4,7 @@
   <section class="lp-section" id="cases">
     <div class="lp-container lp-container--mid">
       <h2 class="lp-h2"><span class="lp-en">{{ v.modelShort or v.model }}</span>の買取実績</h2>
-      <p class="lp-h2__sub">実際の買取事例をご紹介します。</p>
+      <p class="lp-h2__sub">{{ v.casesIntro or "実際の買取事例をご紹介します。" }}</p>
       {%- set slider = v.cases.length > 1 %}
       <div class="lp-cases{% if slider %} lp-cases--slider{% endif %}"{% if slider %} data-cases-slider{% endif %}>
         {%- for c in v.cases %}
