@@ -96,3 +96,22 @@ test('guide: fixed truthful dates agree in visible text, WebPage data and sitema
     } finally { xml.window.close(); }
   } finally { dom.window.close(); }
 });
+
+test('guide: shared-link metadata matches the page and uses the existing public image', () => {
+  const dom = new JSDOM(read(`dist/${slug}/index.html`));
+  try {
+    const doc = dom.window.document;
+    const meta = key => doc.querySelector(`meta[property="${key}"], meta[name="${key}"]`)?.content;
+    assert.equal(meta('og:description'), doc.querySelector('meta[name="description"]').content);
+    assert.equal(meta('og:url'), doc.querySelector('link[rel="canonical"]').href);
+    assert.equal(meta('og:locale'), 'ja_JP');
+    assert.equal(meta('twitter:card'), 'summary_large_image');
+    assert.equal(meta('og:image'), 'https://bimport.jp/assets/images/home/hero-1536.jpg');
+    assert.equal(meta('og:image:type'), 'image/jpeg');
+    assert.equal(meta('og:image:width'), '1536');
+    assert.equal(meta('og:image:height'), '1024');
+    assert.match(meta('og:image:alt'), /イメージ/);
+    assert.ok(fs.statSync(path.join(root, 'dist/assets/images/home/hero-1536.jpg')).size > 0);
+    assert.equal(doc.querySelectorAll('meta[property="og:image"]').length, 1);
+  } finally { dom.window.close(); }
+});
