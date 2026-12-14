@@ -12,7 +12,7 @@
           <span class="lp-hero__model{% if v.model.length > 10 %} lp-hero__model--long{% endif %}">{{ v.model }}</span>
           <span class="lp-hero__buy">{{ hero.buy or "高価買取" }}</span>
         </h1>
-        {% if hero.regionalIllustration %}<div class="okayama-catch-row">{% endif %}<p class="lp-hero__catch">{{ (hero.catch or "今の愛車、いくらになる？") | safe }}</p>{% if hero.regionalIllustration %}<div class="okayama-hero-art"><img src="../assets/images/okayama-region/momotaro-peach-glossy.png" width="640" height="427" alt="大きな桃と、つるんと丸い桃太郎のイラスト"><span>岡山で、愛車の次の一歩を。</span></div></div>{% endif %}
+        {% if hero.regionalIllustration %}<div class="okayama-catch-row">{% endif %}<p class="lp-hero__catch">{{ (hero.catch or "今の愛車、いくらになる？") | safe }}</p>{% if hero.regionalIllustration %}<div class="okayama-hero-art">{% if v.region %}<img src="../{{ v.region.art }}" width="{{ v.region.width }}" height="{{ v.region.height }}" alt="{{ v.region.alt }}"><span>{{ v.region.short }}で、愛車の次の一歩を。</span>{% else %}<img src="../assets/images/okayama-region/momotaro-peach-glossy.png" width="640" height="427" alt="大きな桃と、つるんと丸い桃太郎のイラスト"><span>岡山で、愛車の次の一歩を。</span>{% endif %}</div></div>{% endif %}
         <p class="lp-hero__lead">{{ (hero.lead or "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。") | safe }}</p>
         {%- if hero.cta %}
         <a class="lp-btn lp-btn--gold lp-btn--next lp-hero__cta" href="#estimate" data-cta="hero">{{ hero.cta }}</a>
