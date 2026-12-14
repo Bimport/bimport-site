@@ -314,5 +314,8 @@
     "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
   },
   "theme": "draft-mercedes-benz-c-class",
-  "modelShort": "Cクラス"
+  "modelShort": "Cクラス",
+  "sitemap": {
+    "lastmod": "2026-12-14"
+  }
 }

@@ -189,5 +189,8 @@
     "lineText": "LINEで相談する"
   },
   "theme": "draft-mercedes-benz-g-class",
-  "modelShort": "Gクラス"
+  "modelShort": "Gクラス",
+  "sitemap": {
+    "lastmod": "2026-12-14"
+  }
 }
