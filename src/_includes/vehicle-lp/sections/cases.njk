@@ -50,7 +50,10 @@
         <button type="button" class="lp-cases__arrow" data-cases-next aria-label="次の買取実績">›</button>
       </div>
       {%- endif %}
-      <p class="lp-center"><a class="lp-btn lp-btn--outline lp-btn--small" href="../">その他の車種の買取実績を見る</a></p>
+      <p class="lp-center"><a class="lp-btn lp-btn--outline lp-btn--small" href="../{% if v.readingLinks %}#cases{% endif %}">その他の車種の買取実績を見る</a></p>{% if v.readingLinks %}
+      <nav class="lp-center" aria-label="この車種の関連情報" style="display:grid;gap:12px;max-width:560px;margin:18px auto 0">
+        {% for reading in v.readingLinks %}<p style="margin:0"><a class="lp-btn lp-btn--outline lp-btn--small lp-btn--block" href="{{ reading.href | escape }}">{{ reading.label | escape }}</a></p>{% endfor %}
+      </nav>{% endif %}
     </div>
   </section>
 {%- elif v.casesEmpty %}

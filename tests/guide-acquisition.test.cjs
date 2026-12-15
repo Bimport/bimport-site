@@ -88,10 +88,12 @@ test('guide: fixed truthful dates agree in visible text, WebPage data and sitema
         const row = urls.find(el => el.querySelector('loc').textContent === `https://bimport.jp/${model}/`);
         assert.equal(row.querySelector('lastmod').textContent, '2026-12-14');
       }
-      // No newly prepared draft receives a fabricated publication/update date.
+      // PR #89 published these three existing LP updates on 2026-12-14.
+      // Keep this expectation aligned with that actual publication, not the
+      // earlier state in which these pages were still review candidates.
       for (const model of ['tesla-model-3', 'alfa-romeo-stelvio', 'audi-a7']) {
         const row = urls.find(el => el.querySelector('loc').textContent === `https://bimport.jp/${model}/`);
-        assert.notEqual(row.querySelector('lastmod')?.textContent, '2026-12-14');
+        assert.equal(row.querySelector('lastmod').textContent, '2026-12-14');
       }
     } finally { xml.window.close(); }
   } finally { dom.window.close(); }

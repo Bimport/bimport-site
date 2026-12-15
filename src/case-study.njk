@@ -1,0 +1,59 @@
+---
+pagination:
+  data: caseStudyPages
+  size: 1
+  alias: story
+permalink: "stories/{{ story.slug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ story.title | escape }}</title>
+<meta name="description" content="{{ story.description | escape }}">
+<link rel="canonical" href="{{ story.url }}">
+{% if story.draft %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bimport">
+<meta property="og:title" content="{{ story.title | escape }}">
+<meta property="og:description" content="{{ story.description | escape }}">
+<meta property="og:url" content="{{ story.url }}">
+<meta property="og:image" content="{{ site.siteUrl }}/{{ story.record.image }}">
+<meta property="og:image:width" content="{{ story.record.imageWidth or 1200 }}">
+<meta property="og:image:height" content="{{ story.record.imageHeight or 900 }}">
+<meta property="og:image:alt" content="公開済みの買取実績：{{ story.record.maker | escape }} {{ story.record.model | escape }} {{ story.record.grade | escape }}">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+{% include "fonts.njk" %}
+{% if not story.draft %}{% include "ga4.njk" %}{% endif %}
+<style>
+:root{color-scheme:light;--ink:#1d292d;--muted:#536168;--line:#d9ddd8;--accent:#725b36}*{box-sizing:border-box}body{margin:0;background:#f6f5f1;color:var(--ink);font:16px/1.9 "Noto Sans JP",sans-serif;overflow-wrap:anywhere}a{color:#68502d;text-underline-offset:.2em}a:focus-visible{outline:3px solid #976b26;outline-offset:4px}.skip{position:absolute;left:-10000px}.skip:focus{left:10px;top:10px;background:white;padding:12px;z-index:5}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.preview{background:#f3e2b8;color:#49340d;padding:10px 20px;text-align:center;font-size:.85rem}header{padding:24px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;font-size:1.4rem;text-decoration:none;color:var(--ink)}header nav{font-size:.9rem;display:flex;flex-wrap:wrap;gap:12px 24px}.crumb{font-size:.8rem;padding:22px 0;display:flex;gap:6px 14px;flex-wrap:wrap}h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.5;margin:0 0 24px;letter-spacing:.03em}h2{font-size:1.5rem;line-height:1.6;margin:0 0 18px}p{margin:0 0 18px}.eyebrow{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.09em}.intro{max-width:820px;margin-bottom:32px}.record{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start;margin:32px 0 52px}.record img{display:block;max-width:100%;width:100%;height:auto;border-radius:4px}.record figure{margin:0}.record figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}.facts{padding:24px;background:white;border:1px solid var(--line);border-radius:4px}.facts h2{font-size:1.2rem}.facts dl{margin:0}.facts dl>div{display:grid;grid-template-columns:6em 1fr;gap:14px;border-top:1px solid var(--line);padding:10px 0}.facts dt{font-weight:700}.facts dd{margin:0}.facts ul{padding-left:1.25em;margin:12px 0 0}.text{max-width:820px}.text section{margin-bottom:44px;scroll-margin-top:20px}.note{font-size:.9rem;color:var(--muted)}.context{border-left:3px solid var(--accent);padding:18px 24px;background:white}.checklist{padding-left:1.4em}.checklist li+li{margin-top:12px}.contact{background:#e9ede7;padding:28px;border-radius:5px;margin:44px 0}.button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #253a32;background:#253a32;color:white;padding:14px 22px;min-height:48px;border-radius:4px;text-decoration:none;line-height:1.65;font-weight:700;max-width:100%;text-align:center}.links{display:flex;gap:16px;flex-wrap:wrap}.source{border-top:1px solid var(--line);padding:24px 0;margin-top:40px}footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:.85rem}@media(max-width:700px){body{font-size:15px}.wrap{width:calc(100% - 32px)}header{align-items:flex-start;padding:20px 0;gap:12px}header nav{justify-content:flex-end;max-width:190px;gap:8px 12px}.record{grid-template-columns:1fr;gap:22px;margin-bottom:36px}.facts{padding:20px}.facts dl>div{grid-template-columns:5.5em 1fr;gap:12px}.context{padding:18px}.contact{padding:22px}.button{width:100%}h2{font-size:1.3rem}}
+</style>
+<script type="application/ld+json">{{ story.pageData | safe }}</script>
+<script type="application/ld+json">{{ story.breadcrumbData | safe }}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+{% if story.draft %}<div class="preview">公開前の下書きです。実績の取引は、元の車種ページに掲載済みです。</div>{% endif %}
+<header class="wrap"><a class="brand" href="../../">Bimport</a><nav aria-label="サイト"><a href="../../cars/">車種から探す</a><a href="../../guides/okayama-import-car-selling/">売却ガイド</a></nav></header>
+<main class="wrap" id="main">
+<nav class="crumb" aria-label="パンくず"><a href="../../">Bimport</a><span aria-hidden="true">／</span><a href="../../{{ story.vehicleSlug }}/">{{ story.vehicle.maker }} {{ story.vehicle.model }}</a><span aria-hidden="true">／</span><span aria-current="page">掲載事例の解説</span></nav>
+<div class="intro"><p class="eyebrow">掲載済み買取事例の読み方</p><h1>{{ story.heading | escape }}</h1><p>{{ story.intro | escape }}</p><p class="note">この事例は過去の個別取引です。現在のお車の買取金額は、車両の仕様・状態と相談時点の条件を確認してご案内します。</p><div class="links"><a data-cta="case-study-contact" data-cta-type="estimate" href="../../{{ story.vehicleSlug }}/#estimate">{{ story.vehicle.maker }} {{ story.vehicle.model }}を相談する</a><a href="#record">事例の掲載条件を見る</a></div></div>
+{% set c = story.record %}
+<div class="record" id="record">
+<figure><img src="../../{{ c.image }}" alt="買取実績：{{ c.maker | escape }} {{ c.model | escape }} {{ c.grade | escape }}" width="{{ c.imageWidth or 1200 }}" height="{{ c.imageHeight or 900 }}" fetchpriority="high"><figcaption>元の車種ページに掲載されている実績写真です。</figcaption></figure>
+<section class="facts" aria-labelledby="record-title"><h2 id="record-title">掲載されている取引条件</h2><dl><div><dt>メーカー</dt><dd>{{ c.maker | escape }}</dd></div><div><dt>車種</dt><dd>{{ c.model | escape }}</dd></div><div><dt>グレード</dt><dd>{{ c.grade | escape }}</dd></div><div><dt>年式</dt><dd>{{ c.year | escape }}</dd></div><div><dt>走行距離</dt><dd>{{ c.mileage | escape }}</dd></div><div><dt>買取金額</dt><dd>{{ c.price }}{{ c.priceUnit or "万円" }}</dd></div><div><dt>買取時期</dt><dd>{{ c.purchasedAt | escape }}</dd></div><div><dt>取引地域</dt><dd>{{ c.area | escape }}</dd></div></dl><h3>掲載されている装備・状態</h3><ul>{% for detail in c.details %}<li>{{ detail | escape }}</li>{% endfor %}</ul></section>
+</div>
+<div class="text">
+{% for section in story.sections %}<section><h2>{{ section.heading | escape }}</h2>{% for paragraph in section.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</section>{% endfor %}
+<section class="context"><h2>ご自身の車と比較する前に</h2><p>同じ車名でも、年式・仕様・走行距離・状態・取引時期が異なります。掲載金額は現在の相場表や最低買取額を示すものではなく、特定の装備や傷の加減額を示す記録でもありません。</p></section>
+<section><h2>相談するときに分かるとよい情報</h2><ul class="checklist">{% for item in story.checklist %}<li>{{ item | escape }}</li>{% endfor %}</ul><p>すべてがそろっていなくても、ご相談いただけます。車種ページの「わからない」「その他・わからない」を選び、分かる情報からお知らせください。写真や詳しい資料は後から追加できます。</p></section>
+<section class="contact" id="contact"><h2>{{ story.vehicle.maker }} {{ story.vehicle.model }}の売却を相談する</h2><p>車種ページのフォームへ進むと、この車種の相談を始められます。正式な買取金額の提示までは無料です。出張や引取りの条件は個別にご確認ください。</p><p><a class="button" data-cta="case-study-contact" data-cta-type="estimate" href="../../{{ story.vehicleSlug }}/#estimate">{{ story.vehicle.maker }} {{ story.vehicle.model }}の相談フォームへ</a></p><div class="links"><a data-cta="case-study-contact" data-cta-type="tel" href="{{ site.phoneHref }}">電話 {{ site.phoneDisplay }}</a><a data-cta="case-study-contact" data-cta-type="line" href="{{ site.lineUrl }}">公式LINEで相談</a></div></section>
+<section class="source"><h2>掲載情報の参照元</h2><p><a href="../../{{ story.vehicleSlug }}/#cases">{{ story.vehicle.maker }} {{ story.vehicle.model }}の元の実績カード</a>に掲載されている取引条件・写真・装備・状態を使用しています。この解説は、個別の査定判断の内訳を示すものではありません。</p><p><a href="../../guides/okayama-import-car-selling/">相談先の比較・費用・契約の確認ガイド</a> ／ <a href="../../{{ story.vehicleSlug }}/">車種の査定ポイント・FAQを見る</a></p></section>
+</div>
+</main>
+<footer class="wrap"><p><a href="../../#company">店舗・会社情報</a> · <a href="../../privacy.html">プライバシーポリシー</a></p><p>© Bimport / Bgroup株式会社</p></footer>
+</body>
+</html>

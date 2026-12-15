@@ -35,4 +35,14 @@ eleventyExcludeFromCollections: true
   </url>
 {%- endif %}
 {%- endfor %}
+{%- for story in caseStudyPages %}
+{%- if not story.draft %}
+  <url>
+    <loc>{{ story.url }}</loc>
+    {%- if story.sitemap and story.sitemap.lastmod %}
+    <lastmod>{{ story.sitemap.lastmod }}</lastmod>
+    {%- endif %}
+  </url>
+{%- endif %}
+{%- endfor %}
 </urlset>
