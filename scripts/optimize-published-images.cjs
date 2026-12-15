@@ -9,10 +9,29 @@ function files(dir) {
 function optimize(root=process.cwd()) {
   const dist=path.join(root,'dist');
   const mappings=new Map();
+  // Limit only matched AI illustrations in the LINE panel, never hero or actual case photos.
+  const retired=new Set();
+  function compactLine(picture) {
+    const pair=picture.match(/srcset="((?:\.\.\/|\/)?(assets\/images\/[a-z0-9-]+\/line-(?:image-)?ai-))1000\.webp 1000w, \1(?:1536\.webp) 1536w"/);
+    if (!pair) return picture;
+    const [,prefix,asset]=pair;
+    const small=prefix+'1000.webp', large=prefix+'1536.webp';
+    if (!picture.includes('src="'+large+'"')) return picture;
+    if (!fs.existsSync(path.join(dist,asset+'1000.webp'))) throw Error('Missing LINE image: '+small);
+    retired.add(asset+'1536.webp');
+    return picture.replace(pair[0], 'srcset="'+small+' 1000w"')
+                  .replace('src="'+large+'"','src="'+small+'"');
+  }
   function walk(value) {
     if (!value || typeof value !== 'object') return;
     if (Array.isArray(value.webp) && value.webp.length) {
-      const best=[...value.webp].sort((a,b)=>(b.width||0)-(a.width||0))[0];
+      let best=[...value.webp].sort((a,b)=>(b.width||0)-(a.width||0))[0];
+      // On repeat runs the larger LINE artwork may already have been removed.
+      if (/^assets\/images\/[a-z0-9-]+\/line-(?:image-)?ai-1536\.webp$/.test(best.src)
+          && !fs.existsSync(path.join(dist,best.src))) {
+        const small=best.src.replace('-1536.webp','-1000.webp');
+        best=value.webp.find(item=>item.width===1000 && item.src===small) || best;
+      }
       for (const key of ['src','fallback']) {
         const original=value[key];
         if (typeof original==='string' && /^assets\/images\/[^?#]+\.jpg$/.test(original) && /^assets\/images\/[^?#]+\.webp$/.test(best.src||'')) {
@@ -32,12 +51,15 @@ function optimize(root=process.cwd()) {
   for (const [p,original] of texts) {
     let output=original;
     output=output.replace(/assets\/images\/[^\s\"'<>),;]+\.jpg/g, from=>mappings.get(from)||from);
+    if (p.endsWith('.html')) {
+      output=output.replace(/<picture class="lp-line__photo">[\s\S]*?<\/picture>/g, compactLine);
+    }
     if(output!==original) {fs.writeFileSync(p,output);changedFiles++;}
     texts.set(p,output);
   }
   const combined=[...texts.values()].join('\n');
   let removedFiles=0, removedBytes=0;
-  for (const from of mappings.keys()) {
+  for (const from of [...mappings.keys(),...retired]) {
     const p=path.join(dist,from);
     if(fs.existsSync(p) && !combined.includes(from)) {removedBytes+=fs.statSync(p).size;fs.unlinkSync(p);removedFiles++;}
   }
