@@ -1,0 +1,222 @@
+{
+  "slug": "tokyo-audi-a3",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "AUDI",
+  "makerJa": "アウディ",
+  "model": "A3",
+  "modelShort": "A3",
+  "nameJa": "アウディ A3",
+  "seo": {
+    "title": "東京都のアウディ A3買取・査定｜LINEで写真査定｜Bimport",
+    "description": "東京都でアウディ A3の売却をお考えの方へ。世田谷区・港区・八王子市などから、LINEで写真査定をご相談いただけます。A3の側面とリアまわりを確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/audi-a3/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-a3/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-a3/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アウディ A3のAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/audi-a3/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-a3/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-a3/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アウディ A3のAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/audi-a3/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "東京都にお住まいのA3オーナー様へ",
+    "buy": "東京都の買取・査定",
+    "catch": "東京で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "スポーツバックも、セダンも。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "東京から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1997,
+    "yearOlderLabel": "1996年以前",
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "GY",
+        "label": "GY",
+        "grades": [
+          "30 TFSI advanced",
+          "30 TFSI S line",
+          "40 TFSI quattro advanced",
+          "40 TFSI quattro S line",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "8V",
+        "label": "8V",
+        "grades": [
+          "1.4 TFSI",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "8P",
+        "label": "8P",
+        "grades": [
+          "1.4 TFSI",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ]
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するA3の買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "A3は、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "ボディタイプと仕様",
+        "text": "SportbackとSedanを区別し、モデル年と車検証の情報から仕様を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "駆動方式と装備",
+        "text": "駆動方式や変速機、実際に装着されている純正装備を照合します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "運転支援・快適装備",
+        "text": "カメラや運転支援、シートやオーディオなどの装備と作動状態を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "東京都からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "A3の写真はどこを撮ればいいですか？",
+      "a": "A3の側面とリアまわりに加え、走行距離がわかるメーターの写真もお願いします。ボディの形に加え、エンブレムやシートの写真があると、駆動方式や装備の確認に役立ちます。また、立体駐車場で気になるホイールの擦り傷やドアの縁の状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームの「型式」は、モデルを区別する通称です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "S3・RS3もこのフォームで相談できますか？",
+      "a": "このページはA3向けです。S3・RS3は別モデルのため、LINEで車検証や車両情報をお知らせください。"
+    },
+    {
+      "q": "quattroやオプション装備も確認しますか？",
+      "a": "はい。駆動方式やモデル年を照合し、装着されている装備とその作動状態を確認します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">A3</span>、<br>まずは写真で概算査定。",
+    "lead": "東京から、まずは写真でご相談。<br>A3の側面とリアまわりの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "AUDI A3",
+    "title": "東京で、A3を<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "東京都",
+    "short": "東京",
+    "en": "TOKYO",
+    "cities": "世田谷区・港区・八王子市",
+    "note": "立体駐車場で気になるホイールの擦り傷やドアの縁の状態",
+    "art": "assets/images/c-class-regions/tokyo.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "東京都の赤いタワーとパンダのイラスト"
+  }
+}

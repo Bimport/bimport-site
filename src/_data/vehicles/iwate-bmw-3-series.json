@@ -1,0 +1,284 @@
+{
+  "slug": "iwate-bmw-3-series",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "3 SERIES",
+  "modelShort": "3シリーズ",
+  "nameJa": "3シリーズ",
+  "seo": {
+    "title": "岩手県のBMW 3シリーズ買取・査定｜LINEで写真査定｜Bimport",
+    "description": "岩手県でBMW 3シリーズの売却をお考えの方へ。盛岡・一関・宮古などから、LINEで写真査定をご相談いただけます。3シリーズの外観と運転席を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-3-series/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-3-series/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-3-series/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "石畳の旧市街に停まる青のBMW 3シリーズ セダン",
+      "width": 1536,
+      "height": 1024,
+      "position": "35% 60%",
+      "positionPc": "40% 58%"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/bmw-3-series/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-3-series/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/bmw-3-series/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まる白のBMW 3シリーズ セダン",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/bmw-3-series/hero-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "岩手県にお住まいの3シリーズオーナー様へ",
+    "buy": "岩手県の買取・査定",
+    "catch": "岩手で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "走りを楽しんだ一台の、次の一歩。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "岩手から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "G20/G21",
+        "label": "G20/G21",
+        "grades": [
+          "318i",
+          "320i",
+          "320d xDrive",
+          "330i",
+          "330e",
+          "M340i xDrive",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F30/F31",
+        "label": "F30/F31",
+        "grades": [
+          "318i",
+          "320i",
+          "320d",
+          "328i",
+          "330i",
+          "330e",
+          "335i",
+          "340i",
+          "アクティブハイブリッド3",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "E90系",
+        "label": "E90系",
+        "grades": [
+          "320i",
+          "323i",
+          "325i",
+          "330i",
+          "335i",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2005,
+    "yearOlderLabel": "2004年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-bmw-3-series-320d-sedan.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "BMW",
+      "model": "3シリーズ",
+      "grade": "320d xDrive Mスポーツ",
+      "year": "2020年",
+      "mileage": "66,789km",
+      "price": "215",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "福岡",
+      "details": [
+        "ブラックレザーシート",
+        "純正OP19インチAW",
+        "木目調トリム",
+        "ファストトラックPKG",
+        "ハイラインPKG",
+        "コンフォートPKG",
+        "ドアミラーキズ"
+      ]
+    },
+    {
+      "image": "assets/images/cases/case-bmw-3-series-320d-touring.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "BMW",
+      "model": "3シリーズ",
+      "grade": "320d xDrive ツーリング Mスポーツ",
+      "year": "2022年",
+      "mileage": "27,985km",
+      "price": "296",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "愛知",
+      "details": [
+        "ファスト・トラック・パッケージ",
+        "アダプティブMサスペンション",
+        "Mスポーツ・ブレーキ",
+        "19インチMライトアロイホイール",
+        "シートヒーター",
+        "パワーシート",
+        "ホイールキズ"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "世代・ボディ・グレードで価値が変わる3シリーズ。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "generation",
+        "title": "世代",
+        "text": "G20・F30・E90など、世代ごとの相場を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "GENERATION"
+      },
+      {
+        "key": "body",
+        "title": "ボディ",
+        "text": "セダン・ツーリング（ワゴン）などボディの違いを確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "BODY"
+      },
+      {
+        "key": "grade",
+        "title": "グレード・駆動",
+        "text": "320i・320d・M340iなどの仕様とxDriveの有無を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE / xDRIVE"
+      },
+      {
+        "key": "m-sport",
+        "title": "Mスポーツ",
+        "text": "Mスポーツなどの内外装パッケージを確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "package",
+        "title": "パッケージオプション",
+        "text": "ファストトラック・ハイライン・コンフォートなどを確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション",
+        "text": "レザーシート・サンルーフ・純正ホイールなどを確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じ3シリーズでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>3シリーズに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "岩手県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "3シリーズの写真はどこを撮ればいいですか？",
+      "a": "3シリーズの外観と運転席に加え、走行距離がわかるメーターの写真もお願いします。ツーリングの場合は荷室も、Mスポーツなどの仕様が不明な場合はハンドルとシートもお見せください。また、峠道での走行を支えたタイヤやブレーキの交換歴もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームの「型式」は、モデルを区別する通称です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "ツーリング（ワゴン）も査定できますか？",
+      "a": "はい、ご相談いただけます。セダン以外のボディも、年式や仕様を確認したうえで査定します。"
+    },
+    {
+      "q": "ディーゼルの320dやM340iなどは査定額に影響しますか？",
+      "a": "グレードや装備の内容によっては評価の対象になります。どの程度影響するかは、車両の状態や相場によって異なるため、実際の内容を確認したうえでご案内します。"
+    },
+    {
+      "q": "ファストトラックパッケージなどのオプションは評価されますか？",
+      "a": "パッケージオプションや純正オプションの内容も確認したうえでご案内します。車検証や装備がわかる資料があれば、あわせてお知らせください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの3シリーズ、<br>まずは写真で概算査定。",
+    "lead": "岩手から、まずは写真でご相談。<br>3シリーズの外観と運転席の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW 3 SERIES",
+    "title": "岩手で、3シリーズを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "岩手県",
+    "short": "岩手",
+    "en": "IWATE",
+    "cities": "盛岡・一関・宮古",
+    "note": "峠道での走行を支えたタイヤやブレーキの交換歴",
+    "art": "assets/images/c-class-regions/iwate.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "岩手県のわんこそばと山のイラスト"
+  },
+  "casesIntro": "掲載しているのは福岡・愛知での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}
