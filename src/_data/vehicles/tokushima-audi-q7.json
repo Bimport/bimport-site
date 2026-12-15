@@ -1,0 +1,286 @@
+{
+  "slug": "tokushima-audi-q7",
+  "draft": false,
+  "maker": "AUDI",
+  "makerJa": "アウディ",
+  "model": "Q7",
+  "nameJa": "アウディQ7",
+  "seo": {
+    "title": "徳島県のアウディ Q7買取・査定｜LINEで写真査定｜Bimport",
+    "description": "徳島県でアウディ Q7の売却をお考えの方へ。徳島・鳴門・阿南などから、LINEで写真査定をご相談いただけます。後方の座席と収納部分を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/audi-q7/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-q7/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-q7/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "Q7の外観イメージ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/audi-q7/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/audi-q7/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-q7/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-q7/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "白壁のショールームに停まる実績車両のアウディQ7",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "徳島県にお住まいのQ7オーナー様へ",
+    "buy": "徳島県の買取・査定",
+    "catch": "徳島で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "みんなで乗った広さも魅力の一台。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "徳島から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2006,
+    "yearOlderLabel": "2005年以前",
+    "bodyTypes": [
+      {
+        "label": "4MCVMS",
+        "value": "4MCVMS",
+        "grades": [
+          "50TDIクワトロ(ディーゼル)"
+        ]
+      },
+      {
+        "label": "4MCVMA",
+        "value": "4MCVMA",
+        "grades": [
+          "ブラックスタイルプラス(ディーゼル)",
+          "50TDIクワトロ Sライン(ディーゼル)"
+        ]
+      },
+      {
+        "label": "F7DCBA",
+        "value": "F7DCBA",
+        "grades": [
+          "55TFSIクワトロ Sライン"
+        ]
+      },
+      {
+        "label": "4MDCBS",
+        "value": "4MDCBS",
+        "grades": [
+          "55TFSIクワトロ"
+        ]
+      },
+      {
+        "label": "4MDCBA",
+        "value": "4MDCBA",
+        "grades": [
+          "55TFSIクワトロ Sライン"
+        ]
+      },
+      {
+        "label": "4MCYRA",
+        "value": "4MCYRA",
+        "grades": [
+          "アーバンブラック",
+          "ブラックスタイリング",
+          "45 Sラインリミテッド"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "AUDI",
+      "model": "Q7",
+      "year": "2017年",
+      "mileage": "72,769km",
+      "price": 190,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "千葉",
+      "details": [
+        "Sラインパッケージ",
+        "ブラックフルレザーシート",
+        "20インチAW",
+        "シートヒーター",
+        "カーテシーライト"
+      ],
+      "grade": "3.0TFSIクワトロ Sラインパッケージ",
+      "image": "assets/images/cases/case-audi-q7-489.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "AUDI",
+      "model": "Q7",
+      "grade": "2.0TFSIクワトロ Sラインパッケージ",
+      "year": "2017年",
+      "mileage": "69,600km",
+      "price": 184,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "岡山",
+      "details": [
+        "デジタルインナーミラー",
+        "バーチャルコクピット",
+        "アダプティブクルーズコントロール",
+        "ブラックレザーシート",
+        "シートヒーター",
+        "純正18インチAW",
+        "エンジンオイルにじみ"
+      ],
+      "image": "assets/images/cases/case-audi-q7-34.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "アウディ Q7は仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "エンジン・駆動方式",
+        "text": "年式やエンジン、駆動方式の仕様を照合",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "シート・荷室",
+        "text": "シートや荷室の使われ方と状態を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "快適装備・外装",
+        "text": "ルーフや外装用品、ホイールの状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・補修の状態",
+        "text": "キズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "純正オプションや取り外した部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じQ7でも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>装備や状態を細かく確認する査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "徳島県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "Q7の写真はどこを撮ればいいですか？",
+      "a": "後方の座席と収納部分に加え、走行距離がわかるメーターの写真もお願いします。最後列のシートを使っている場合は座面や背もたれも写してください。また、海沿いで乗っていた場合のボディや下回りの状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "Q7のグレードがわからなくても相談できますか？",
+      "a": "はい、フォームでは「その他・わからない」をお選びください。車検証や車両の写真などをもとに仕様を確認します。"
+    },
+    {
+      "q": "社外パーツやカスタムがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。外装や足回りなどの変更内容と、純正部品が残っているかを確認したうえでご案内します。"
+    },
+    {
+      "q": "年式が古い・走行距離が多いQ7でも相談できますか？",
+      "a": "はい、ご相談いただけます。走行距離や整備履歴、修復歴や不具合を含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのQ7、<br>まずは写真で概算査定。",
+    "lead": "徳島から、まずは写真でご相談。<br>後方の座席と収納部分の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "AUDI Q7",
+    "title": "徳島で、Q7を<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "theme": "okayama-c-class-b",
+  "modelShort": "Q7",
+  "regionalLanding": true,
+  "region": {
+    "name": "徳島県",
+    "short": "徳島",
+    "en": "TOKUSHIMA",
+    "cities": "徳島・鳴門・阿南",
+    "note": "海沿いで乗っていた場合のボディや下回りの状態",
+    "art": "assets/images/c-class-regions/tokushima.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "徳島県の阿波踊りの踊り手と渦潮のイラスト"
+  },
+  "casesIntro": "掲載しているのは千葉・岡山での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

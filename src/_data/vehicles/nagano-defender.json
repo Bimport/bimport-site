@@ -1,0 +1,342 @@
+{
+  "slug": "nagano-defender",
+  "draft": false,
+  "maker": "LAND ROVER",
+  "makerJa": "ランドローバー",
+  "model": "DEFENDER",
+  "nameJa": "ディフェンダー",
+  "seo": {
+    "title": "長野県のランドローバー ディフェンダー買取・査定｜LINEで写真査定｜Bimport",
+    "description": "長野県でランドローバー ディフェンダーの売却をお考えの方へ。長野・松本・軽井沢などから、LINEで写真査定をご相談いただけます。ルーフと背面タイヤ周辺を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/cases/case-landrover-defender.jpg",
+      "alt": "ランドローバー ディフェンダー 90",
+      "width": 1200,
+      "height": 896
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/defender/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/defender/line-photo-1672.webp",
+          "width": 1672
+        }
+      ],
+      "fallback": "assets/images/defender/line-photo-1672.jpg",
+      "alt": "海沿いの道を走る白いランドローバー ディフェンダー",
+      "width": 1672,
+      "height": 941
+    },
+    "final": {
+      "src": "assets/images/cases/case-landrover-defender.jpg"
+    }
+  },
+  "hero": {
+    "label": "長野県のディフェンダーオーナー様へ",
+    "buy": "長野県の買取・査定",
+    "catch": "長野で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "冒険の跡も、選んだ装備も。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "長野から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypes": [
+      {
+        "value": "LE",
+        "label": "LE",
+        "grades": [
+          "90 S",
+          "90 SE",
+          "90 HSE",
+          "90 X-Dynamic SE",
+          "90 X-Dynamic HSE",
+          "90 X",
+          "90 V8",
+          "90 First Edition",
+          "110 S",
+          "110 SE",
+          "110 HSE",
+          "110 X-Dynamic SE",
+          "110 X-Dynamic HSE",
+          "110 X",
+          "110 V8",
+          "110 OCTA",
+          "110 First Edition",
+          "130 SE",
+          "130 HSE",
+          "130 X-Dynamic SE",
+          "130 X-Dynamic HSE",
+          "130 X",
+          "130 Outbound",
+          "130 V8",
+          "130 First Edition",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2020,
+    "yearOlderLabel": "2019年以前（旧型を含む）",
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-landrover-defender-white-wall.jpg",
+      "maker": "LAND ROVER",
+      "model": "DEFENDER 90",
+      "grade": "イースナーエディション",
+      "year": "R.5（2023）年",
+      "mileage": "17,780km",
+      "price": "550",
+      "priceUnit": "万円",
+      "purchasedAt": "令和8年08月",
+      "area": "東京",
+      "details": [
+        "エアサスペンション",
+        "マットブラックラッピング",
+        "MERIDIANサウンド",
+        "純正20AW",
+        "ルーム内うす汚れ・小傷あり"
+      ],
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "maker": "LAND ROVER",
+      "model": "ディフェンダー",
+      "grade": "110 P300",
+      "year": "2021年",
+      "mileage": "40,000km",
+      "price": 510,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "大分",
+      "details": [
+        "エアサスペンション",
+        "Apple CarPlay",
+        "ハンドルヒーター・シートヒーター",
+        "純正ナビ・360°カメラ",
+        "3列シート（7人乗り）",
+        "LEDヘッドライト"
+      ],
+      "image": "assets/images/cases/case-defender-4.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "LAND ROVER",
+      "model": "ディフェンダー",
+      "grade": "110 X-DYNAMIC SE D300",
+      "year": "2021年",
+      "mileage": "69,264km",
+      "price": 510,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "山形",
+      "details": [
+        "ワンオーナー",
+        "エアサス",
+        "サンルーフ",
+        "MERIDIANスピーカー",
+        "ブラックレザーシート",
+        "純正20インチAW",
+        "シートヒーター"
+      ],
+      "image": "assets/images/cases/case-defender-51.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "LAND ROVER",
+      "model": "ディフェンダー",
+      "grade": "110 X-DYNAMIC SE D350",
+      "year": "2025年",
+      "mileage": "4,943km",
+      "price": 840,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "栃木",
+      "details": [
+        "ワンオーナー",
+        "MERIDIANスピーカー",
+        "ブラックレザーシート",
+        "エアサス"
+      ],
+      "image": "assets/images/cases/case-defender-167.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "LAND ROVER",
+      "model": "ディフェンダー",
+      "grade": "90 SE",
+      "year": "2022年",
+      "mileage": "30,316km",
+      "price": 500,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "神奈川",
+      "details": [
+        "ワンオーナー",
+        "ベージュレザーシート",
+        "MERIDIANスピーカー",
+        "純正20インチAW",
+        "デジタルインナーミラー",
+        "背面タイヤカバーキズ"
+      ],
+      "image": "assets/images/cases/case-defender-195.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "LAND ROVER",
+      "model": "ディフェンダー",
+      "grade": "110 X-DYNAMIC SE",
+      "year": "2024年",
+      "mileage": "11,685km",
+      "price": 857,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "福岡",
+      "details": [
+        "エアサスペンション",
+        "ブラックエクステリアパック",
+        "カルパチアングレー",
+        "3ゾーンクライメントコントロール",
+        "12way電動フロントシート",
+        "MERIDIANサウンド"
+      ],
+      "image": "assets/images/cases/case-defender-754.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "仕様によって価値が大きく変わるディフェンダー。<br>詳しいスタッフが、1台ごとに確認して査定します。",
+    "items": [
+      {
+        "key": "90",
+        "title": "90",
+        "text": "コンパクトで人気の高いショートボディ",
+        "placeholderLabel": "SHORT BODY",
+        "image": null,
+        "icon": "car"
+      },
+      {
+        "key": "110",
+        "title": "110",
+        "text": "需要が高く、相場の動きも大きい5ドア",
+        "placeholderLabel": "5-DOOR",
+        "image": null,
+        "icon": "car"
+      },
+      {
+        "key": "130",
+        "title": "130",
+        "text": "3列シートの希少なロングボディ",
+        "placeholderLabel": "LONG BODY",
+        "image": null,
+        "icon": "car"
+      },
+      {
+        "key": "interior",
+        "title": "内装・オプション",
+        "text": "状態や装備の充実度を細かく確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      },
+      {
+        "key": "wheel",
+        "title": "ホイール・外装",
+        "text": "純正オプションやカラーも評価",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      },
+      {
+        "key": "limited",
+        "title": "限定モデル",
+        "text": "特別仕様車・限定車も適正に評価",
+        "image": null,
+        "icon": "badge",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "グレード",
+      "年式",
+      "走行距離",
+      "エンジン / パワートレイン",
+      "ボディカラー",
+      "純正装備",
+      "カスタム内容"
+    ]
+  },
+  "faq": [
+    {
+      "q": "長野県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "ディフェンダーの写真はどこを撮ればいいですか？",
+      "a": "ルーフと背面タイヤ周辺に加え、走行距離がわかるメーターの写真もお願いします。ルーフラックやサイドステップの装着状況も確認します。また、雪道で使った冬用タイヤやルーフキャリアの有無もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "90・110・130やグレードが不明でも相談できますか？",
+      "a": "はい。購入書類や車検証で確認できる名称、分かる範囲の装備をお知らせください。型式が不明な場合は「わからない」を選べます。90・110・130の呼び方と車検証の型式は分けて確認し、外観だけで仕様を決めません。"
+    },
+    {
+      "q": "アウトドアでの使用や追加装備は、何を伝えればよいですか？",
+      "a": "ルーフラックや牽引関連などの追加装備、タイヤ・足回りの交換、整備記録を分けてお知らせください。傷や腐食、気になる症状も確認します。下回りの撮影のために車体下へ潜る必要はありません。安全に確認できる情報からご相談ください。"
+    }
+  ],
+  "modelShort": "ディフェンダー",
+  "line": {
+    "title": "あなたのディフェンダー、<br>分かる範囲からご相談を。",
+    "ctaText": "LINEで相談する",
+    "lead": "長野から、まずは写真でご相談。<br>ルーフと背面タイヤ周辺の写真をお送りください。"
+  },
+  "final": {
+    "label": "ランドローバー ディフェンダー",
+    "title": "長野で、ディフェンダーを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "theme": "okayama-c-class-b",
+  "regionalLanding": true,
+  "region": {
+    "name": "長野県",
+    "short": "長野",
+    "en": "NAGANO",
+    "cities": "長野・松本・軽井沢",
+    "note": "雪道で使った冬用タイヤやルーフキャリアの有無",
+    "art": "assets/images/c-class-regions/nagano.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "長野県の温泉の猿とりんごのイラスト"
+  },
+  "casesIntro": "掲載しているのは東京・大分・山形・栃木・神奈川・福岡での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

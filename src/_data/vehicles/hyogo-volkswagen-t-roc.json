@@ -1,0 +1,211 @@
+{
+  "slug": "hyogo-volkswagen-t-roc",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "VOLKSWAGEN",
+  "makerJa": "フォルクスワーゲン",
+  "model": "T-ROC",
+  "modelShort": "T-Roc",
+  "nameJa": "フォルクスワーゲン T-Roc",
+  "seo": {
+    "title": "兵庫県のフォルクスワーゲン T-Roc買取・査定｜LINEで写真査定｜Bimport",
+    "description": "兵庫県でフォルクスワーゲン T-Rocの売却をお考えの方へ。神戸・姫路・豊岡などから、LINEで写真査定をご相談いただけます。ルーフと車体側面を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/volkswagen-t-roc/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volkswagen-t-roc/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volkswagen-t-roc/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "フォルクスワーゲン T-RocのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/volkswagen-t-roc/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volkswagen-t-roc/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volkswagen-t-roc/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "フォルクスワーゲン T-RocのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/volkswagen-t-roc/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "兵庫県にお住まいのT-Rocオーナー様へ",
+    "buy": "兵庫県の買取・査定",
+    "catch": "兵庫で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "選んだ色も装備も、一つずつ。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "兵庫から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "A1",
+        "label": "A1",
+        "grades": [
+          "TSI Active",
+          "TSI Style",
+          "TDI 4MOTION Style",
+          "TDI 4MOTION R-Line",
+          "T-Roc R TSI 4MOTION",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2020,
+    "yearOlderLabel": "2019年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するT-Rocの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "T-Rocは、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "エンジンと駆動方式",
+        "text": "TSI・TDI・Rを分け、モデル年と車検証から駆動系を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "外装の仕様とホイール",
+        "text": "ルーフの配色や外装、ホイールなどの純正装備と状態を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "整備・作動の状態",
+        "text": "変速機や運転支援の作動、警告表示と整備・修理の記録を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "兵庫県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "T-Rocの写真はどこを撮ればいいですか？",
+      "a": "ルーフと車体側面に加え、走行距離がわかるメーターの写真もお願いします。ツートーンの配色やルーフレールの有無を確認します。また、坂道を走る機会が多い場合のブレーキの交換歴もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "TSIとTDIで相談先は変わりますか？",
+      "a": "どちらもこのフォームから相談できます。分からない場合は車検証の写真から確認します。"
+    },
+    {
+      "q": "T-Roc Rも相談できますか？",
+      "a": "はい。型式を選び、グレード欄でRの仕様を選んでください。通常モデルとは装備と駆動系を分けて確認します。"
+    },
+    {
+      "q": "特別仕様車はどう入力すればよいですか？",
+      "a": "該当する型式を選び、グレードは「限定車・特別仕様車」または「その他・わからない」を選択してください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">T-Roc</span>、<br>まずは写真で概算査定。",
+    "lead": "兵庫から、まずは写真でご相談。<br>ルーフと車体側面の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "VOLKSWAGEN T-ROC",
+    "title": "兵庫で、T-Rocを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "兵庫県",
+    "short": "兵庫",
+    "en": "HYOGO",
+    "cities": "神戸・姫路・豊岡",
+    "note": "坂道を走る機会が多い場合のブレーキの交換歴",
+    "art": "assets/images/c-class-regions/hyogo.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "兵庫県の赤い港の塔と白いお城のイラスト"
+  }
+}

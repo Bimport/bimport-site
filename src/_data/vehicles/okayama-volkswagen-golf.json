@@ -1,0 +1,269 @@
+{
+  "slug": "okayama-volkswagen-golf",
+  "draft": false,
+  "maker": "VOLKSWAGEN",
+  "makerJa": "フォルクスワーゲン",
+  "model": "GOLF",
+  "nameJa": "フォルクスワーゲンゴルフ",
+  "seo": {
+    "title": "岡山県のフォルクスワーゲン ゴルフ買取・査定｜岡山市の輸入車買取店｜Bimport",
+    "description": "岡山県でフォルクスワーゲン ゴルフの売却をお考えの方へ。岡山市中区のBimportが、倉敷市や津山市など県内からのご相談を承ります。リアゲートと荷室を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/volkswagen-golf/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volkswagen-golf/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volkswagen-golf/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ゴルフの外観イメージ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/volkswagen-golf/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/volkswagen-golf/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volkswagen-golf/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volkswagen-golf/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "白壁のショールームに停まる実績車両のフォルクスワーゲンゴルフ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "岡山県にお住まいのゴルフオーナー様へ",
+    "buy": "岡山県の買取・査定",
+    "catch": "岡山で乗った、その一台。<br>手放すときも、<br>岡山のBimportへ。",
+    "lead": "毎日の走りを支えた一台に。<br>岡山市のBimportへご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "岡山から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1990,
+    "yearOlderLabel": "1989年以前",
+    "bodyTypes": [
+      {
+        "label": "CDDXD",
+        "value": "CDDXD",
+        "grades": [
+          "eTSIスタイル",
+          "eTSIアクティブ",
+          "eTSI Rライン",
+          "eTSIアクティブベーシック"
+        ]
+      },
+      {
+        "label": "CDDTT",
+        "value": "CDDTT",
+        "grades": [
+          "TDIスタイル(ディーゼル)",
+          "TDI Rライン(ディーゼル)",
+          "TDIアクティブベーシック(ディーゼル)",
+          "TDIアクティブアドバンス(ディーゼル)"
+        ]
+      },
+      {
+        "label": "CDDLA",
+        "value": "CDDLA",
+        "grades": [
+          "eTSIアクティブ",
+          "eTSIアクティブベーシック",
+          "eTSIアクティブ プラチナムエディション"
+        ]
+      },
+      {
+        "label": "CDDFY",
+        "value": "CDDFY",
+        "grades": [
+          "eTSIスタイル",
+          "eTSI Rライン",
+          "eTSIスタイル プラチナムエディション",
+          "eTSI Rライン プラチナムエディション"
+        ]
+      },
+      {
+        "label": "CDDTS",
+        "value": "CDDTS",
+        "grades": [
+          "TDIスタイル(ディーゼル)",
+          "TDI Rライン(ディーゼル)",
+          "TDIアクティブベーシック(ディーゼル)",
+          "TDIアクティブアドバンス(ディーゼル)"
+        ]
+      },
+      {
+        "label": "AUCJZ",
+        "value": "AUCJZ",
+        "grades": [
+          "ラウンジ",
+          "オールスター",
+          "TSIトレンドライン",
+          "40thエディション"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "VOLKSWAGEN",
+      "model": "ゴルフ",
+      "year": "2013年",
+      "mileage": "43,424km",
+      "price": 40,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "岐阜",
+      "details": [
+        "女性ワンオーナー",
+        "アダプティブクルコン",
+        "2ゾーンフルオートエアコン",
+        "リアビューカメラ",
+        "マルチファンクションステアリング",
+        "16インチホイール",
+        "フォグランプ",
+        "シートカバー切れ"
+      ],
+      "grade": "TSIコンフォートライン ブルーモーションテクノロジー",
+      "image": "assets/images/cases/case-volkswagen-golf-609.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "フォルクスワーゲン ゴルフは仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "世代・エンジン",
+        "text": "型式と年式、エンジンの仕様を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "変速機・整備",
+        "text": "変速機の状態と整備履歴を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "内装・便利装備",
+        "text": "シートやナビ、カメラなどの装備を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・補修の状態",
+        "text": "キズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "純正オプションや取り外した部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じゴルフでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>装備や状態を細かく確認する査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "岡山県内なら、どこから相談できますか？",
+      "a": "岡山市・倉敷市・津山市をはじめ、岡山県内のお客様からご相談を受け付けています。現車確認やお引き取りの場所・日時は、お住まいの市町村と車両の状態を伺って個別に調整します。まずは電話・LINE・フォームからご連絡ください。"
+    },
+    {
+      "q": "岡山市の拠点へ直接行っても大丈夫ですか？",
+      "a": "ご来訪の前に、電話またはLINEでご連絡ください。ご相談内容を伺い、日時や現車確認の場所をご案内します。所在地だけを見て、お車をお持ち込みいただく必要はありません。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "ゴルフの写真はどこを撮ればいいですか？",
+      "a": "リアゲートと荷室に加え、走行距離がわかるメーターの写真もお願いします。荷室の床と開口部の擦れ、後席を倒したときの状態を確認します。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "ゴルフのグレードがわからなくても相談できますか？",
+      "a": "はい、フォームでは「その他・わからない」をお選びください。車検証や車両の写真などをもとに仕様を確認します。"
+    },
+    {
+      "q": "社外パーツやカスタムがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。外装や足回りなどの変更内容と、純正部品が残っているかを確認したうえでご案内します。"
+    },
+    {
+      "q": "年式が古い・走行距離が多いゴルフでも相談できますか？",
+      "a": "はい、ご相談いただけます。走行距離や整備履歴、修復歴や不具合を含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのゴルフ、<br>まずは写真で概算査定。",
+    "lead": "岡山から、まずは写真でご相談。<br>リアゲートと荷室の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "VOLKSWAGEN GOLF",
+    "title": "岡山で、ゴルフを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "theme": "okayama-c-class-b",
+  "modelShort": "ゴルフ",
+  "regionalLanding": true,
+  "casesIntro": "掲載しているのは岐阜での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

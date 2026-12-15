@@ -1,0 +1,291 @@
+{
+  "slug": "gifu-mini",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "MINI",
+  "makerJa": "MINI",
+  "model": "MINI",
+  "modelShort": "MINI",
+  "nameJa": "MINI",
+  "seo": {
+    "title": "岐阜県のMINI買取・査定｜LINEで写真査定｜Bimport",
+    "description": "岐阜県でMINIの売却をお考えの方へ。岐阜・大垣・高山などから、LINEで写真査定をご相談いただけます。ルーフとミラーを確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/mini/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mini/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mini/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ロンドンの街角に停まるシルバーのMINI",
+      "width": 1536,
+      "height": 1024,
+      "position": "35% 60%",
+      "positionPc": "40% 58%"
+    },
+    "final": {
+      "src": "assets/images/mini/hero-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/mini/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mini/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/mini/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まるMINI",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "岐阜県にお住まいのMINIオーナー様へ",
+    "buy": "岐阜県の買取・査定",
+    "catch": "岐阜で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "小さな一台に詰め込んだ個性まで。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "岐阜から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "F56",
+        "label": "F56",
+        "grades": [
+          "ONE",
+          "クーパー",
+          "クーパーS",
+          "クーパーD",
+          "ジョン・クーパー・ワークス",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F55",
+        "label": "F55",
+        "grades": [
+          "ONE",
+          "クーパー",
+          "クーパーS",
+          "クーパーD",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F60",
+        "label": "F60",
+        "grades": [
+          "クーパーD",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F54",
+        "label": "F54",
+        "grades": [
+          "クーパー",
+          "クーパーS",
+          "クーパーD",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F57",
+        "label": "F57",
+        "grades": [
+          "クーパー",
+          "クーパーS",
+          "ジョン・クーパー・ワークス",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "R56",
+        "label": "R56",
+        "grades": []
+      },
+      {
+        "value": "R55",
+        "label": "R55",
+        "grades": []
+      },
+      {
+        "value": "R57",
+        "label": "R57",
+        "grades": []
+      },
+      {
+        "value": "R60",
+        "label": "R60",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2002,
+    "yearOlderLabel": "2001年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-mini-424.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "MINI",
+      "model": "MINI",
+      "grade": "クーパー（5ドア）",
+      "year": "2019年",
+      "mileage": "23,421km",
+      "price": 94.5,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "福岡",
+      "details": [
+        "純正ナビ・バックカメラ",
+        "純正15インチアルミホイール",
+        "アンビエントライト",
+        "障害物センサー",
+        "ホワイトルーフ・ミラーカバー",
+        "Bluetooth接続",
+        "ホイールキズ"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "仕様・装備・コンディションで価値が変わるMINI。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "body",
+        "title": "ボディ",
+        "text": "3ドア・5ドア・クロスオーバーなどの違いを確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "BODY"
+      },
+      {
+        "key": "grade",
+        "title": "グレード",
+        "text": "クーパー・クーパーS・JCWなどを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "generation",
+        "title": "世代",
+        "text": "年式や世代ごとの相場を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "GENERATION"
+      },
+      {
+        "key": "m-pkg",
+        "title": "パッケージ・内外装",
+        "text": "スポーツ系パッケージや内外装の仕様を確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "safety",
+        "title": "運転支援・快適装備",
+        "text": "装備の有無や作動、警告表示を確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション",
+        "text": "レザーシート・サンルーフ・純正ホイールなどを確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じMINIでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>MINIに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "岐阜県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "MINIの写真はどこを撮ればいいですか？",
+      "a": "ルーフとミラーに加え、走行距離がわかるメーターの写真もお願いします。ボディとの配色やステッカー、後付けパーツの有無を確認します。また、山間部への移動に使ったタイヤや足回りの整備歴もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "グレードが選択肢にない場合はどうすればいいですか？",
+      "a": "「その他・わからない」をお選びください。車検証の情報などから、担当者が確認してご案内します。"
+    },
+    {
+      "q": "走行距離が多い・キズがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。走行距離や車両の状態も含めて確認したうえでご案内します。"
+    },
+    {
+      "q": "社外パーツなどのカスタムをしていても査定できますか？",
+      "a": "はい、ご相談いただけます。カスタムの内容や、純正部品が残っているかどうかも確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのMINI、<br>まずは写真で概算査定。",
+    "lead": "岐阜から、まずは写真でご相談。<br>ルーフとミラーの写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MINI",
+    "title": "岐阜で、MINIを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "岐阜県",
+    "short": "岐阜",
+    "en": "GIFU",
+    "cities": "岐阜・大垣・高山",
+    "note": "山間部への移動に使ったタイヤや足回りの整備歴",
+    "art": "assets/images/c-class-regions/gifu.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "岐阜県の合掌造りの家と鵜のイラスト"
+  },
+  "casesIntro": "掲載しているのは福岡での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}
