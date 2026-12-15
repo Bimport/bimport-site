@@ -76,22 +76,22 @@ test('guide: fixed truthful dates agree in visible text, WebPage data and sitema
     const doc = dom.window.document;
     const data = JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
     assert.equal(data.datePublished, '2026-12-14');
-    assert.equal(data.dateModified, '2026-12-14');
-    assert.deepEqual([...doc.querySelectorAll('time')].map(el => el.dateTime), ['2026-12-14']);
+    assert.equal(data.dateModified, '2026-12-15');
+    assert.deepEqual([...doc.querySelectorAll('time')].map(el => el.dateTime), ['2026-12-15']);
     const xml = new JSDOM(read('dist/sitemap.xml'), { contentType: 'text/xml' });
     try {
       const urls = [...xml.window.document.querySelectorAll('url')];
       const guide = urls.find(el => el.querySelector('loc').textContent === `https://bimport.jp/${slug}/`);
       assert.equal(guide.querySelector('lastmod').textContent, data.dateModified);
-      const updated = ['mercedes-benz-c-class', 'mercedes-benz-g-class', 'porsche-911', 'ford-mustang', 'defender', 'alpine-a110', 'bmw-m3', 'jaguar-xk', 'jeep-avenger'];
+      const updated = ['mercedes-benz-c-class', 'mercedes-benz-g-class', 'porsche-911', 'ford-mustang', 'defender', 'alpine-a110', 'jaguar-xk', 'jeep-avenger'];
       for (const model of updated) {
         const row = urls.find(el => el.querySelector('loc').textContent === `https://bimport.jp/${model}/`);
         assert.equal(row.querySelector('lastmod').textContent, '2026-12-14');
       }
-      // No newly prepared draft receives a fabricated publication/update date.
-      for (const model of ['tesla-model-3', 'alfa-romeo-stelvio', 'audi-a7']) {
+      // These four existing LPs were updated again with the approved editorial release.
+      for (const model of ['bmw-m3', 'tesla-model-3', 'alfa-romeo-stelvio', 'audi-a7']) {
         const row = urls.find(el => el.querySelector('loc').textContent === `https://bimport.jp/${model}/`);
-        assert.notEqual(row.querySelector('lastmod')?.textContent, '2026-12-14');
+        assert.equal(row.querySelector('lastmod').textContent, '2026-12-15');
       }
     } finally { xml.window.close(); }
   } finally { dom.window.close(); }

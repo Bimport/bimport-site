@@ -6,7 +6,7 @@
 <title>岡山で輸入車を売る前に｜査定・比較・引渡しの確認ガイド｜Bimport</title>
 <meta name="description" content="岡山で外車・輸入車の売却相談先を選ぶための確認ガイド。車種・装備の照合、同じ条件での査定比較、出張費用、契約・入金・名義変更を整理。Bimportの公開済み買取事例と車種別の相談窓口もご案内します。">
 <link rel="canonical" href="{{ site.siteUrl }}/guides/okayama-import-car-selling/">
-{% if not importSellingGuide.published %}<meta name="robots" content="noindex, nofollow">{% endif %}
+{% if not importSellingGuide.published or editorialPreview %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Bimport">
 <meta property="og:locale" content="ja_JP">
@@ -30,14 +30,14 @@
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-{% if not importSellingGuide.published %}<div class="preview">確認用の下書きです。公開前の内容を表示しています。</div>{% endif %}
+{% if not importSellingGuide.published or editorialPreview %}<div class="preview">確認用の下書きです。公開前の内容を表示しています。</div>{% endif %}
 <header><a class="brand" href="../../">Bimport</a><nav aria-label="サイト"><a href="../../cars/">車種から探す</a><a href="../../#company">店舗・会社情報</a></nav></header>
 <main class="wrap" id="main">
 <div class="hero">
-  <div><p class="eyebrow">岡山の輸入車売却ガイド</p><h1>輸入車を売る前に。<br>比べる条件を、そろえる。</h1><p>岡山で外車・輸入車の相談先を選ぶときは、<strong>仕様の確認、同じ条件での査定、費用・契約、相談窓口</strong>を比較しましょう。車名と年式だけでは伝わりにくい装備や履歴も、分かる範囲から整理できます。</p><p class="byline">作成：Bimport（運営：Bgroup株式会社）<br>公開・更新：<time datetime="{{ importSellingGuide.lastModified }}">2026年12月14日</time></p></div>
+  <div><p class="eyebrow">岡山の輸入車売却ガイド</p><h1>輸入車を売る前に。<br>比べる条件を、そろえる。</h1><p>岡山で外車・輸入車の相談先を選ぶときは、<strong>仕様の確認、同じ条件での査定、費用・契約、相談窓口</strong>を比較しましょう。車名と年式だけでは伝わりにくい装備や履歴も、分かる範囲から整理できます。</p><p class="byline">作成：Bimport（運営：Bgroup株式会社）<br>公開：2026年12月14日／更新：<time datetime="{{ importSellingGuide.lastModified }}">2026年12月15日</time></p></div>
   <aside aria-label="相談前の要点"><h2>最初から、全部そろわなくても大丈夫。</h2><ol><li>グレード・型式が不明なら「わからない」で相談。</li><li>写真や詳しい資料は、相談後に追加できます。</li><li>概算と、現車確認後の正式金額を分けて比較。</li></ol></aside>
 </div>
-<nav class="toc" aria-label="このページの目次"><ol><li><a href="#compare">相談先の比較</a></li><li><a href="#prepare">準備する情報</a></li><li><a href="#models">車種別の確認と実績</a></li><li><a href="#handover">契約・引渡し</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#contact">Bimportの相談窓口</a></li></ol></nav>
+<nav class="toc" aria-label="このページの目次"><ol><li><a href="#compare">相談先の比較</a></li><li><a href="#prepare">準備する情報</a></li><li><a href="#models">車種別の確認と実績</a></li>{% if caseStudyPages.length %}<li><a href="#stories">事例の詳しい読み方</a></li>{% endif %}<li><a href="#handover">契約・引渡し</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#contact">Bimportの相談窓口</a></li></ol></nav>
 <section id="compare"><h2>岡山で相談先を比較するときの4項目</h2><p class="intro">店名の知名度や表示された金額だけで決めず、ご自身の車と売却予定に合う条件を確認します。次の質問は、複数の相談先に同じように聞くことができます。</p><div class="comparison">
 <article><h3>01　仕様の確認方法</h3><p>グレード、純正オプション、交換部品を何の資料で照合するか。AMG等のモデル名を、外観やエンブレムだけで判断していないか。</p></article>
 <article><h3>02　金額の前提</h3><p>写真・入力情報による概算か、現車確認後の金額か。走行距離、傷・不具合、付属品、引渡し予定を各社へ同じ条件で伝えたか。</p></article>
@@ -53,7 +53,11 @@
 <a href="../../{{ v.slug }}/">{{ v.nameJa }}の実績・FAQ・査定相談を見る</a>{% if v.slug == "mercedes-benz-c-class" %}<p><a href="../../okayama-mercedes-benz-c-class/">岡山県版Cクラスの査定相談ページ</a></p>{% endif %}</article>
 {% endif %}{% endfor %}
 </div><p class="note">掲載事例の装備や状態の詳細は、リンク先の実績カードで確認できます。事例の金額から、特定の装備の加算額を推定することはできません。</p><p><a href="../../cars/">ほかの車種から探す</a></p></section>
-<section id="handover"><h2>契約から引渡しまでに確認すること</h2><ol class="steps"><li><strong>正式金額と条件を確認</strong>現車確認後の金額、金額が変わる条件、費用、提示の有効期限を確認します。分からない項目は契約前に聞いておきます。</li><li><strong>日程と支払方法を確認</strong>車両・鍵・書類を渡す日と、入金予定日・支払方法を確認します。ローン残債や車検証上の所有者に確認事項があれば先に相談します。</li><li><strong>手続きの完了を確認</strong>名義変更の担当・期限・完了連絡、必要書類、契約後の問い合わせ窓口を確認し、契約書と連絡記録を保管します。</li></ol><p class="note">これは比較・確認のための項目です。個々の契約条件は、相談先が提示する書面でご確認ください。</p></section>
+{% if caseStudyPages.length %}<section id="stories"><h2>事例の条件を詳しく読む・車種の情報を確認する</h2><p class="intro">年式や走行距離、装備、傷・不具合、付属品の有無を一緒に確認するための解説です。装備ごとの加算額や、現在のお車の買取金額を示すものではありません。</p><div class="models">
+{% for story in caseStudyPages %}<article class="model"><h3>{{ story.vehicle.maker }} {{ story.vehicle.model }}</h3><p>{{ story.intro | escape }}</p><p><a href="../../stories/{{ story.slug }}/">掲載事例の条件と詳しい解説を読む</a></p><a href="../../{{ story.vehicleSlug }}/">{{ story.vehicle.maker }} {{ story.vehicle.model }}の査定ポイント・相談へ</a></article>{% endfor %}
+<article class="model"><h3>アルファロメオ ステルヴィオ</h3><p>エンジン・駆動方式・グレードと、整備や修理の記録を分けて確認します。車種ページの公開実績とFAQもご覧いただけます。</p><a href="../../alfa-romeo-stelvio/">ステルヴィオの実績・査定ポイント・相談へ</a></article>
+</div><p><a href="../../jaguar-xk/">ジャガーXKはボディ・仕様とFAQから相談</a> ／ <a href="../../jeep-avenger/">ジープ アベンジャーは動力方式・状態から相談</a></p><p class="note">XKとアベンジャーの車種ページは現在実績未掲載のため、仕様の確認事項とFAQをご案内しています。</p></section>
+{% endif %}<section id="handover"><h2>契約から引渡しまでに確認すること</h2><ol class="steps"><li><strong>正式金額と条件を確認</strong>現車確認後の金額、金額が変わる条件、費用、提示の有効期限を確認します。分からない項目は契約前に聞いておきます。</li><li><strong>日程と支払方法を確認</strong>車両・鍵・書類を渡す日と、入金予定日・支払方法を確認します。ローン残債や車検証上の所有者に確認事項があれば先に相談します。</li><li><strong>手続きの完了を確認</strong>名義変更の担当・期限・完了連絡、必要書類、契約後の問い合わせ窓口を確認し、契約書と連絡記録を保管します。</li></ol><p class="note">これは比較・確認のための項目です。個々の契約条件は、相談先が提示する書面でご確認ください。</p></section>
 <section class="faq" id="faq"><h2>売却相談でよくある質問</h2>
 <details><summary>出張査定は、どこまで無料ですか？</summary><p>Bimportでは、正式な買取金額の提示までは無料です。出張の対応可否は、お車の所在地・状態・移動条件を確認して個別にご案内します。引取りや契約後に発生する費用の有無も契約前にご確認ください。金額に納得できない場合はお断りいただけます。</p></details>
 <details><summary>岡山市外でも相談できますか？</summary><p>まずは車のある市区町村と希望時期をお知らせください。車両情報と移動条件を確認し、対応可否と進め方を個別にご案内します。来店をご希望の場合も、事前に担当者へご確認ください。</p></details>

@@ -53,7 +53,7 @@
   "hero": {
     "label": "テスラ モデル3 買取・査定",
     "catch": "そのモデル3、本当の価値まで<br>評価されていますか？",
-    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。",
+    "lead": "グレード・付属品・気になる状態から確認。<br>分かる情報で、モデル3の売却をご相談ください。",
     "cta": "60秒で概算査定"
   },
   "form": {
@@ -116,11 +116,11 @@
     }
   ],
   "points": {
-    "lead": "テスラ モデル3は仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "lead": "駆動方式や装備、充電時の状態、付属品を分けて確認。<br>航続距離の表示や写真だけでバッテリーの状態を決めつけません。",
     "items": [
       {
         "key": "spec0",
-        "title": "年式・駆動方式",
+        "title": "年式・駆動",
         "text": "製造時期や駆動方式による仕様の違いを確認",
         "image": null,
         "icon": "car",
@@ -128,23 +128,23 @@
       },
       {
         "key": "spec1",
-        "title": "バッテリー・充電",
-        "text": "充電時の状態や警告表示・付属品を確認",
+        "title": "充電・警告",
+        "text": "普段の充電で気になる点や警告表示を、分かる範囲で確認",
         "image": null,
         "icon": "badge",
         "placeholderLabel": "GRADE"
       },
       {
         "key": "spec2",
-        "title": "内装・ソフトウェア",
-        "text": "シートや画面、車両に紐づく機能を確認",
+        "title": "機能・画面",
+        "text": "購入時の装備明細と車両画面で、確認できる機能名を照合",
         "image": null,
         "icon": "form",
         "placeholderLabel": "EQUIPMENT"
       },
       {
         "key": "condition0",
-        "title": "内外装・補修の状態",
+        "title": "内外装の状態",
         "text": "キズや補修、シートやトリムの状態を確認",
         "image": null,
         "icon": "search",
@@ -152,7 +152,7 @@
       },
       {
         "key": "condition1",
-        "title": "整備・走行履歴",
+        "title": "整備・走行歴",
         "text": "整備内容や走行距離の履歴を確認",
         "image": null,
         "icon": "doc",
@@ -160,8 +160,8 @@
       },
       {
         "key": "condition2",
-        "title": "純正部品・付属品",
-        "text": "純正オプションや取り外した部品の有無を確認",
+        "title": "付属品",
+        "text": "充電ケーブル等の有無を確認。欠品がある場合も、その状態を伝えて相談できます",
         "image": null,
         "icon": "seat",
         "tone": "dark"
@@ -215,6 +215,16 @@
   "theme": "draft-tesla-model-3",
   "modelShort": "モデル3",
   "sitemap": {
-    "lastmod": "2026-12-14"
-  }
+    "lastmod": "2026-12-15"
+  },
+  "readingLinks": [
+    {
+      "href": "../stories/tesla-model-3-2021/",
+      "label": "充電ケーブル欠品を含むモデル3の掲載事例を読む"
+    },
+    {
+      "href": "../guides/okayama-import-car-selling/",
+      "label": "費用・比較・契約の確認ガイドを読む"
+    }
+  ]
 }
