@@ -1,0 +1,208 @@
+{
+  "slug": "yamaguchi-volkswagen-sharan",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "VOLKSWAGEN",
+  "makerJa": "フォルクスワーゲン",
+  "model": "SHARAN",
+  "modelShort": "シャラン",
+  "nameJa": "フォルクスワーゲン シャラン",
+  "seo": {
+    "title": "山口県のフォルクスワーゲン シャラン買取・査定｜LINEで写真査定｜Bimport",
+    "description": "山口県でフォルクスワーゲン シャランの売却をお考えの方へ。山口・下関・周南などから、LINEで写真査定をご相談いただけます。シャランのスライドドアと後席を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/volkswagen-sharan/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volkswagen-sharan/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volkswagen-sharan/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "フォルクスワーゲン シャランのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/volkswagen-sharan/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volkswagen-sharan/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volkswagen-sharan/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "フォルクスワーゲン シャランのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/volkswagen-sharan/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "山口県にお住まいのシャランオーナー様へ",
+    "buy": "山口県の買取・査定",
+    "catch": "山口で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "家族を乗せた一列ずつを丁寧に。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "山口から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "7NCZD",
+        "label": "7NCZD",
+        "grades": [
+          "TSI Trendline",
+          "TSI Comfortline",
+          "TSI Highline"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1997,
+    "yearOlderLabel": "1996年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するシャランの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "シャランの仕様と状態を照合して査定します。<br>車検証と写真から、一台ずつ確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "スライドドアの動作",
+        "text": "左右のスライドドアやテールゲートの動作、車体まわりのキズ・損傷を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "シートと室内の使われ方",
+        "text": "シートの格納や調整、室内や荷室の使用状態と付属品を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "エンジンと純正装備",
+        "text": "車検証から型式を照合し、点検記録や警告表示、ナビなどの純正装備を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "山口県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "シャランの写真はどこを撮ればいいですか？",
+      "a": "シャランのスライドドアと後席に加え、走行距離がわかるメーターの写真もお願いします。ドアの内側と乗り降りする段差の状態を確認します。開閉で気になる点があればお伝えください。また、高速走行時に気になるフロントガラスやボンネットの状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "一覧にない古い型やグレードも相談できますか？",
+      "a": "はい。選択肢は国内資料で確認できた一部の仕様です。一覧にない型式は「わからない」、グレードは「その他・わからない」を選択してください。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "ディーゼルや旧型のシャランも相談できますか？",
+      "a": "はい。今回の型式ボタンは7NCZDの一部ガソリン仕様向けです。ディーゼルや旧型など、一覧にない仕様は「わからない」「その他・わからない」を選び、車検証の写真からご相談ください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">SHARAN</span>、<br>まずは写真で概算査定。",
+    "lead": "山口から、まずは写真でご相談。<br>シャランのスライドドアと後席の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "VOLKSWAGEN SHARAN",
+    "title": "山口で、シャランを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "山口県",
+    "short": "山口",
+    "en": "YAMAGUCHI",
+    "cities": "山口・下関・周南",
+    "note": "高速走行時に気になるフロントガラスやボンネットの状態",
+    "art": "assets/images/c-class-regions/yamaguchi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "山口県のフグとアーチ橋のイラスト"
+  }
+}

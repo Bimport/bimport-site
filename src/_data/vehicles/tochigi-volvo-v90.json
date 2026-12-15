@@ -1,0 +1,268 @@
+{
+  "slug": "tochigi-volvo-v90",
+  "draft": false,
+  "maker": "VOLVO",
+  "makerJa": "ボルボ",
+  "model": "V90",
+  "nameJa": "ボルボV90",
+  "seo": {
+    "title": "栃木県のボルボ V90買取・査定｜LINEで写真査定｜Bimport",
+    "description": "栃木県でボルボ V90の売却をお考えの方へ。宇都宮・小山・日光などから、LINEで写真査定をご相談いただけます。V90の荷室とリアゲートの内側を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/volvo-v90/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volvo-v90/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volvo-v90/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "V90の外観イメージ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/volvo-v90/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/volvo-v90/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volvo-v90/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volvo-v90/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "白壁のショールームに停まる実績車両のボルボV90",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "栃木県にお住まいのV90オーナー様へ",
+    "buy": "栃木県の買取・査定",
+    "catch": "栃木で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "大切な荷物を運んできた一台に。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "栃木から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1990,
+    "yearOlderLabel": "1989年以前",
+    "bodyTypes": [
+      {
+        "label": "PB420TM2",
+        "value": "PB420TM2",
+        "grades": [
+          "アルティメット B5"
+        ]
+      },
+      {
+        "label": "PB420TM",
+        "value": "PB420TM",
+        "grades": [
+          "B5 モメンタム",
+          "アルティメット B5",
+          "B6 AWD Rデザイン",
+          "B6 AWD インスクリプション"
+        ]
+      },
+      {
+        "label": "PB420TMA",
+        "value": "PB420TMA",
+        "grades": [
+          "B5 モメンタム エアサスペンション装着車"
+        ]
+      },
+      {
+        "label": "PB420",
+        "value": "PB420",
+        "grades": [
+          "T5 モメンタム",
+          "T6 AWD Rデザイン",
+          "T6 AWD インスクリプション",
+          "90thアニバーサリーエディション"
+        ]
+      },
+      {
+        "label": "PB420A",
+        "value": "PB420A",
+        "grades": [
+          "T5 モメンタム エアサスペンション装着車"
+        ]
+      },
+      {
+        "label": "PD4204T",
+        "value": "PD4204T",
+        "grades": [
+          "D4 モメンタム(ワゴン / ディーゼル)",
+          "D4 インスクリプション(ワゴン / ディーゼル)"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "VOLVO",
+      "model": "V90",
+      "year": "2021年",
+      "mileage": "19,765km",
+      "price": 350,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "愛知",
+      "details": [
+        "サンルーフ",
+        "Bowers & Wilkinsサウンドシステム",
+        "エアサスペンション",
+        "ホワイトレザー",
+        "純正TV",
+        "シートヒーター・ベンチレーション"
+      ],
+      "grade": "B6 AWD インスクリプション",
+      "image": "assets/images/cases/case-volvo-v90-779.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "ボルボ V90は仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "エンジン・駆動方式",
+        "text": "エンジンや電動システム、駆動方式を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "シート・オーディオ",
+        "text": "シートやオーディオなどの装備を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "荷室・ルーフ用品",
+        "text": "荷室やルーフ用品の仕様と状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・補修の状態",
+        "text": "キズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "純正オプションや取り外した部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じV90でも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>装備や状態を細かく確認する査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "栃木県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "V90の写真はどこを撮ればいいですか？",
+      "a": "V90の荷室とリアゲートの内側に加え、走行距離がわかるメーターの写真もお願いします。長い荷物が当たりやすい後席の背面、荷室のレールやネットの状態も確認します。また、山道を走る機会が多い場合のブレーキやタイヤの整備歴もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "V90のグレードがわからなくても相談できますか？",
+      "a": "はい、フォームでは「その他・わからない」をお選びください。車検証や車両の写真などをもとに仕様を確認します。"
+    },
+    {
+      "q": "社外パーツやカスタムがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。外装や足回りなどの変更内容と、純正部品が残っているかを確認したうえでご案内します。"
+    },
+    {
+      "q": "年式が古い・走行距離が多いV90でも相談できますか？",
+      "a": "はい、ご相談いただけます。走行距離や整備履歴、修復歴や不具合を含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのV90、<br>まずは写真で概算査定。",
+    "lead": "栃木から、まずは写真でご相談。<br>V90の荷室とリアゲートの内側の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "VOLVO V90",
+    "title": "栃木で、V90を<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "theme": "okayama-c-class-b",
+  "modelShort": "V90",
+  "regionalLanding": true,
+  "region": {
+    "name": "栃木県",
+    "short": "栃木",
+    "en": "TOCHIGI",
+    "cities": "宇都宮・小山・日光",
+    "note": "山道を走る機会が多い場合のブレーキやタイヤの整備歴",
+    "art": "assets/images/c-class-regions/tochigi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "栃木県のいちごと餃子のイラスト"
+  },
+  "casesIntro": "掲載しているのは愛知での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

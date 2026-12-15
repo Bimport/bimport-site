@@ -1,0 +1,553 @@
+{
+  "mini-clubman": {
+    "source": "src/_data/vehicles/mini-clubman.json",
+    "codes": "national"
+  },
+  "mini-countryman": {
+    "source": "src/_data/vehicles/mini-countryman.json",
+    "codes": "national"
+  },
+  "mini-convertible": {
+    "source": "src/_data/vehicles/mini-convertible.json",
+    "codes": "national"
+  },
+  "peugeot-208": {
+    "source": "https://www.goo-net.com/catalog/PEUGEOT/208/",
+    "codes": {
+      "P21HN09": [
+        "GTハイブリッド",
+        "アリュールハイブリッド",
+        "GTハイブリッド ブラックエディション"
+      ],
+      "P21HN05": [
+        "GT",
+        "スタイル",
+        "アリュール",
+        "GTライン"
+      ],
+      "P24HN09": [
+        "GTハイブリッド"
+      ],
+      "A9HM01": [
+        "シエロ",
+        "スタイル",
+        "エンヴィ",
+        "プレミアム"
+      ],
+      "A9HN01": [
+        "スタイル",
+        "アリュール",
+        "GTライン",
+        "シグネチャー"
+      ],
+      "A9C5G04": [
+        "GTi"
+      ]
+    }
+  },
+  "peugeot-2008": {
+    "source": "src/_data/vehicles/peugeot-2008.json",
+    "codes": "national"
+  },
+  "peugeot-308": {
+    "source": "src/_data/vehicles/peugeot-308.json",
+    "codes": "national"
+  },
+  "peugeot-5008": {
+    "source": "src/_data/vehicles/peugeot-5008.json",
+    "codes": "national"
+  },
+  "citroen-berlingo": {
+    "source": "src/_data/vehicles/citroen-berlingo.json",
+    "codes": "national"
+  },
+  "citroen-c3": {
+    "source": "src/_data/vehicles/citroen-c3.json",
+    "codes": "national"
+  },
+  "renault-twingo": {
+    "source": "src/_data/vehicles/renault-twingo.json",
+    "codes": "national"
+  },
+  "renault-lutecia": {
+    "source": "src/_data/vehicles/renault-lutecia.json",
+    "codes": "national"
+  },
+  "renault-captur": {
+    "source": "src/_data/vehicles/renault-captur.json",
+    "codes": "national"
+  },
+  "fiat-500x": {
+    "source": "src/_data/vehicles/fiat-500x.json",
+    "codes": "national"
+  },
+  "fiat-panda": {
+    "source": "src/_data/vehicles/fiat-panda.json",
+    "codes": "national"
+  },
+  "abarth-695": {
+    "source": "src/_data/vehicles/abarth-695.json",
+    "codes": "national"
+  },
+  "alfa-romeo-stelvio": {
+    "source": "https://www.goo-net.com/catalog/ALFA_ROMEO/STELVIO/",
+    "codes": {
+      "94920": [
+        "GT ジュニア",
+        "2.0ターボ Q4",
+        "ファーストエディション",
+        "ヴィスコンティエディション"
+      ],
+      "94922": [
+        "エディツィオーネ ルッソ(ディーゼル)",
+        "2.2ターボ ディーゼルQ4(ディーゼル)",
+        "2.2ターボ ディーゼルQ4TI(ディーゼル)",
+        "2.2ターボ ディーゼルQ4スプリント(ディーゼル)"
+      ],
+      "94929": [
+        "クアドリフォリオ",
+        "クアドリフォリオ コレッツィオーネ",
+        "クアドリフォリオ スーペル スポルト",
+        "クアドリフォリオ F1 トリビュート"
+      ]
+    }
+  },
+  "alfa-romeo-giulia": {
+    "source": "src/_data/vehicles/alfa-romeo-giulia.json",
+    "codes": "national"
+  },
+  "alfa-romeo-giulietta": {
+    "source": "src/_data/vehicles/alfa-romeo-giulietta.json",
+    "codes": "national"
+  },
+  "volkswagen-passat": {
+    "source": "src/_data/vehicles/volkswagen-passat.json",
+    "codes": "national"
+  },
+  "volkswagen-sharan": {
+    "source": "src/_data/vehicles/volkswagen-sharan.json",
+    "codes": "national"
+  },
+  "volkswagen-up": {
+    "source": "src/_data/vehicles/volkswagen-up.json",
+    "codes": "national"
+  },
+  "volkswagen-arteon": {
+    "source": "src/_data/vehicles/volkswagen-arteon.json",
+    "codes": "national"
+  },
+  "mercedes-benz-cls-class": {
+    "source": "https://www.goo-net.com/catalog/MERCEDES_BENZ/CLSCLASS/",
+    "codes": {
+      "218301": [
+        "CLS220d AMGライン(ディーゼル)"
+      ],
+      "218359": [
+        "CLS350 AMGスポーツパッケージ",
+        "CLS350 スポーツ AMGスポーツパッケージ"
+      ],
+      "218361": [
+        "CLS400"
+      ],
+      "218373": [
+        "CLS550",
+        "CLS550 ブルーエフィシェンシー"
+      ],
+      "218374": [
+        "CLS63 AMG"
+      ],
+      "218375": [
+        "CLS63 AMG S"
+      ]
+    }
+  },
+  "mercedes-benz-gls": {
+    "source": "src/_data/vehicles/mercedes-benz-gls.json",
+    "codes": "national"
+  },
+  "mercedes-benz-sl": {
+    "source": "src/_data/vehicles/mercedes-benz-sl.json",
+    "codes": "national"
+  },
+  "mercedes-benz-slk": {
+    "source": "src/_data/vehicles/mercedes-benz-slk.json",
+    "codes": "national"
+  },
+  "bmw-7-series": {
+    "source": "src/_data/vehicles/bmw-7-series.json",
+    "codes": "national"
+  },
+  "bmw-x4": {
+    "source": "src/_data/vehicles/bmw-x4.json",
+    "codes": "national"
+  },
+  "bmw-x6": {
+    "source": "src/_data/vehicles/bmw-x6.json",
+    "codes": "national"
+  },
+  "bmw-x7": {
+    "source": "src/_data/vehicles/bmw-x7.json",
+    "codes": "national"
+  },
+  "bmw-m3": {
+    "source": "src/_data/vehicles/bmw-m3.json",
+    "codes": "national"
+  },
+  "bmw-m4": {
+    "source": "https://www.goo-net.com/catalog/BMW/M4/",
+    "codes": {
+      "52AZ30": [
+        "M4 CS",
+        "M4クーペ ",
+        "M4 CSL"
+      ],
+      "3C30": [
+        "M4クーペ",
+        "M4クーペ ",
+        "M4 CS ",
+        "M4 GTS "
+      ]
+    }
+  },
+  "audi-a7": {
+    "source": "src/_data/vehicles/audi-a7.json",
+    "codes": "national"
+  },
+  "audi-q8": {
+    "source": "src/_data/vehicles/audi-q8.json",
+    "codes": "national"
+  },
+  "audi-tt": {
+    "source": "src/_data/vehicles/audi-tt.json",
+    "codes": "national"
+  },
+  "audi-s3": {
+    "source": "src/_data/vehicles/audi-s3.json",
+    "codes": "national"
+  },
+  "volvo-v90": {
+    "source": "https://www.goo-net.com/catalog/VOLVO/V90/",
+    "codes": {
+      "PB420TM2": [
+        "アルティメット B5"
+      ],
+      "PB420TM": [
+        "B5 モメンタム",
+        "アルティメット B5",
+        "B6 AWD Rデザイン",
+        "B6 AWD インスクリプション"
+      ],
+      "PB420TMA": [
+        "B5 モメンタム エアサスペンション装着車"
+      ],
+      "PB420": [
+        "T5 モメンタム",
+        "T6 AWD Rデザイン",
+        "T6 AWD インスクリプション",
+        "90thアニバーサリーエディション"
+      ],
+      "PB420A": [
+        "T5 モメンタム エアサスペンション装着車"
+      ],
+      "PD4204T": [
+        "D4 モメンタム(ワゴン / ディーゼル)",
+        "D4 インスクリプション(ワゴン / ディーゼル)"
+      ]
+    }
+  },
+  "volvo-v70": {
+    "source": "src/_data/vehicles/volvo-v70.json",
+    "codes": "national"
+  },
+  "jaguar-f-pace": {
+    "source": "src/_data/vehicles/jaguar-f-pace.json",
+    "codes": "national"
+  },
+  "jaguar-f-type": {
+    "source": "https://www.goo-net.com/catalog/JAGUAR/FTYPE/",
+    "codes": {
+      "J60MC": [
+        "Rクーペ",
+        "ZPエディション"
+      ],
+      "J60XC": [
+        "クーペ"
+      ],
+      "J60XB": [
+        "クーペ"
+      ],
+      "J608A": [
+        "クーペ",
+        "Sクーペ",
+        "MTクーペ",
+        "AWDクーペ"
+      ],
+      "J60MA": [
+        "Rクーペ",
+        "SVRクーペ",
+        "R AWDクーペ",
+        "V8 S(オープン・カブリオレ・コンバーチブル)"
+      ]
+    }
+  },
+  "jeep-commander": {
+    "source": "https://www.goo-net.com/catalog/CHRYSLER_JEEP/JEEP_COMMANDER/",
+    "codes": {
+      "H620": [
+        "リミテッド(ディーゼル)",
+        "オーバーランド(ディーゼル)",
+        "ロンジチュード(ディーゼル)",
+        "トラックエディション(ディーゼル)"
+      ],
+      "XH47": [
+        "リミテッド4.7",
+        "リミテッド4.7 リアDVDパッケージ"
+      ],
+      "XH57": [
+        "リミテッド5.7 HEMI",
+        "リミテッド5.7 HEMI リアDVDパッケージ"
+      ]
+    }
+  },
+  "jeep-cherokee": {
+    "source": "https://www.goo-net.com/catalog/CHRYSLER_JEEP/JEEP_CHEROKEE/",
+    "codes": {
+      "KL20L": [
+        "リミテッド",
+        "S−モデル",
+        "トレイルホーク",
+        "80thアニバーサリーエディション"
+      ],
+      "KL24": [
+        "ロンジチュード",
+        "ナイトイーグル",
+        "ロンジチュード ローンチエディション"
+      ],
+      "KL32L": [
+        "リミテッド",
+        "ウォーリアー",
+        "ナイトイーグル",
+        "トレイルホーク"
+      ],
+      "KL32": [
+        "リミテッド",
+        "リミテッド ラグジュアリーパッケージ"
+      ],
+      "KL24P": [
+        "ロンジチュード"
+      ],
+      "KK37": [
+        "スポーツ",
+        "リミテッド",
+        "サン&ホイール",
+        "スポーツクロス"
+      ]
+    }
+  },
+  "ford-explorer": {
+    "source": "https://www.goo-net.com/catalog/FORD/EXPLORER/",
+    "codes": {
+      "1FM5KT": [
+        "タイタニアム"
+      ],
+      "1FM5KH": [
+        "XLT エコブースト"
+      ],
+      "1FM5K8": [
+        "XLT",
+        "リミテッド"
+      ],
+      "1FMHK9": [
+        "XLT エコブースト",
+        "リミテッド エコブースト",
+        "XLT エコブースト エクスクルーシブ"
+      ],
+      "1FMHK8": [
+        "XLT",
+        "リミテッド",
+        "4WD XLT エクスクルーシブ"
+      ],
+      "1FMEU74": [
+        "XLT",
+        "リミテッド",
+        "アクアフィール",
+        "ホワイトエッジ"
+      ]
+    }
+  },
+  "ford-mustang": {
+    "source": "https://www.goo-net.com/catalog/FORD/MUSTANG/",
+    "codes": {
+      "1FARWP4": [
+        "Gクーペ",
+        "G−スペシャル"
+      ],
+      "1FARW4": [
+        "G−プレミアム"
+      ],
+      "1FAF1P4": [
+        "GTクーペ"
+      ],
+      "1FAV2P4": [
+        "コブラ"
+      ],
+      "1FARW40": [
+        "Sクーペ",
+        "Gクーペ",
+        "Gリミテッド"
+      ],
+      "1FAF142": [
+        "GT",
+        "GTクーペ"
+      ]
+    }
+  },
+  "chevrolet-camaro": {
+    "source": "https://www.goo-net.com/catalog/CHEVROLET/CHEVROLET_CAMARO/",
+    "codes": {
+      "A1XCE": [
+        "SS"
+      ],
+      "A1XC": [
+        "LT RS"
+      ],
+      "CF43A": [
+        "クーペ",
+        "スポーツクーペ",
+        "RSパッケージ"
+      ],
+      "CF45E": [
+        "Z28"
+      ],
+      "CF45B": [
+        "Z28",
+        "F1パッケージ"
+      ],
+      "CF43F": [
+        "スポーツクーペ"
+      ]
+    }
+  },
+  "chevrolet-corvette": {
+    "source": "https://www.goo-net.com/catalog/CHEVROLET/CHEVROLET_CORVETTE/",
+    "codes": {
+      "Y2XC": [
+        "2LT",
+        "3LT"
+      ],
+      "X245A": [
+        "Z06"
+      ],
+      "X245S": [
+        "クーペ",
+        "S−リミテッド"
+      ],
+      "X245": [
+        "クーペ"
+      ],
+      "CY25E": [
+        "クーペ",
+        "Z51",
+        "ベースグレード"
+      ],
+      "CY15B": [
+        "ベースグレード"
+      ]
+    }
+  },
+  "cadillac-escalade": {
+    "source": "https://www.goo-net.com/catalog/CADILLAC/CADILLAC_ESCALADE/",
+    "codes": {
+      "T1UL": [
+        "エスカレード スポーツ",
+        "エスカレード プレミアム",
+        "エスカレード プラチナム",
+        "エスカレード ノアールエディション"
+      ]
+    }
+  },
+  "porsche-cayman": {
+    "source": "https://www.goo-net.com/catalog/PORSCHE/CAYMAN/",
+    "codes": {
+      "98720": [
+        "ケイマン"
+      ],
+      "98721": [
+        "ケイマンS",
+        "ケイマンS ポルシェデザインエディション1"
+      ],
+      "981MA122": [
+        "ケイマン"
+      ],
+      "981MA123": [
+        "ケイマンS",
+        "ケイマンGTS"
+      ],
+      "981DBX": [
+        "ケイマンGT4"
+      ],
+      "987MA120": [
+        "ケイマン"
+      ]
+    }
+  },
+  "porsche-718-boxster": {
+    "source": "https://www.goo-net.com/catalog/PORSCHE/718_BOXSTER/",
+    "codes": {
+      "982M20G": [
+        "718ボクスター",
+        "718ボクスターT",
+        "718ボクスタースタイルエディション"
+      ],
+      "982SA": [
+        "718ボクスタースタイルエディション"
+      ],
+      "982M25G": [
+        "718ボクスターS"
+      ],
+      "982M40": [
+        "ボクスター25イヤーズ",
+        "718ボクスターGTS 4.0"
+      ],
+      "982PA": [
+        "718ボクスター",
+        "718ボクスターT"
+      ],
+      "982PB": [
+        "718ボクスターS"
+      ]
+    }
+  },
+  "porsche-taycan": {
+    "source": "https://www.goo-net.com/catalog/PORSCHE/TAYCAN/",
+    "codes": {
+      "J1VM1": [
+        "タイカン",
+        "タイカン ブラックエディション"
+      ],
+      "J1VM2": [
+        "タイカン 4",
+        "タイカン 4 ブラックエディション"
+      ],
+      "J1VN": [
+        "タイカン 4S",
+        "タイカンGTS",
+        "タイカン 4S ブラックエディション"
+      ],
+      "J1VO": [
+        "タイカン ターボ",
+        "タイカン ターボS",
+        "タイカン ターボGT",
+        "タイカン ターボGT ウィズ ヴァイザッハパッケージ"
+      ],
+      "J1SM11": [
+        "タイカン",
+        "タイカン ブラックエディション"
+      ],
+      "J1SM21": [
+        "タイカン 4",
+        "タイカン 4 ブラックエディション"
+      ]
+    }
+  }
+}

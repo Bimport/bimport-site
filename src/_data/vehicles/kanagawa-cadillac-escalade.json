@@ -1,0 +1,235 @@
+{
+  "slug": "kanagawa-cadillac-escalade",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "CADILLAC",
+  "makerJa": "キャデラック",
+  "model": "ESCALADE",
+  "modelShort": "エスカレード",
+  "nameJa": "キャデラックエスカレード",
+  "seo": {
+    "title": "神奈川県のキャデラック エスカレード買取・査定｜LINEで写真査定｜Bimport",
+    "description": "神奈川県でキャデラック エスカレードの売却をお考えの方へ。横浜・川崎・藤沢などから、LINEで写真査定をご相談いただけます。エスカレードの側面全体とメーターを確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/cadillac-escalade/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/cadillac-escalade/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/cadillac-escalade/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "夜の川沿いに停まる黒のキャデラックエスカレード",
+      "width": 1536,
+      "height": 1024,
+      "position": "40% 55%",
+      "positionPc": "40% 55%"
+    },
+    "final": {
+      "src": "assets/images/cadillac-escalade/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/cadillac-escalade/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/cadillac-escalade/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/cadillac-escalade/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ロゴのない白壁のショールームに停まるキャデラック エスカレード",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "神奈川県のエスカレードオーナー様へ",
+    "buy": "神奈川県の買取・査定",
+    "catch": "神奈川で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "広さも仕様も、一台ずつ確認。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "神奈川から<br>ご相談",
+    "regionalIllustration": true,
+    "compactModel": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1999,
+    "yearOlderLabel": "1998年以前",
+    "bodyTypes": [
+      {
+        "label": "T1UL",
+        "value": "T1UL",
+        "grades": [
+          "エスカレード スポーツ",
+          "エスカレード プレミアム",
+          "エスカレード プラチナム",
+          "エスカレード ノアールエディション"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "CADILLAC",
+      "model": "ESCALADE",
+      "year": "2016年",
+      "mileage": "不明（メーター改ざん車）",
+      "price": "330",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年2月",
+      "area": "愛媛",
+      "details": [
+        "3列シート",
+        "KMC社外ホイール",
+        "パワーバックドア",
+        "Panasonicナビ",
+        "バックカメラ",
+        "メーター改ざん車（並行車）",
+        "空気圧警告ランプ点灯",
+        "ステップキズ",
+        "外品ホイールキズ",
+        "ボンネット引っかかりあり",
+        "下廻り一部サビ"
+      ],
+      "grade": "ESV",
+      "image": "assets/images/cases/case-cadillac-escalade-30.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "キャデラック エスカレードは仕様・装備・状態で価値が変わる車。<br>詳しいスタッフが一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "世代・ボディ仕様",
+        "text": "標準ボディとESVの違いやモデル年を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "輸入区分・履歴",
+        "text": "正規輸入・並行輸入の別やメーターの履歴を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "室内・快適装備",
+        "text": "シート配置や電動装備、オーディオの状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装の状態",
+        "text": "ボディのキズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正オプション",
+        "text": "内外装の純正オプションや付属品を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じエスカレードでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>エスカレードに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "神奈川県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "エスカレードの写真はどこを撮ればいいですか？",
+      "a": "エスカレードの側面全体とメーターに加え、走行距離がわかるメーターの写真もお願いします。ESVなどの仕様や走行距離の単位を確認します。メーターの交換や表示に関する記録があればお伝えください。また、海沿いを走った後のボディのお手入れや、コーティングの記録もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "ESVなどの並行輸入車も相談できますか？",
+      "a": "はい、ご相談いただけます。ボディ仕様、輸入時の資料、メーターの履歴などを確認したうえでご案内します。フォームに該当するグレードがない場合は「その他・わからない」をお選びください。"
+    },
+    {
+      "q": "メーター交換車でも査定できますか？",
+      "a": "ご相談いただけます。交換記録や現在の表示、車両の状態を確認します。交換歴や走行距離が不明な場合も、そのままお知らせください。"
+    },
+    {
+      "q": "売却するか決めていなくても相談できますか？",
+      "a": "はい、売却時期が決まっていなくてもご相談いただけます。まずは車両情報をお知らせください。概算査定をご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">エスカレード</span>、<br>まずは写真で概算査定。",
+    "lead": "神奈川から、まずは写真でご相談。<br>エスカレードの側面全体とメーターの写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "CADILLAC ESCALADE",
+    "title": "神奈川で、エスカレードを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "神奈川県",
+    "short": "神奈川",
+    "en": "KANAGAWA",
+    "cities": "横浜・川崎・藤沢",
+    "note": "海沿いを走った後のボディのお手入れや、コーティングの記録",
+    "art": "assets/images/c-class-regions/kanagawa.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "神奈川県の赤レンガ倉庫と帆船のイラスト"
+  },
+  "casesIntro": "掲載しているのは愛媛での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

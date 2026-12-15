@@ -1,0 +1,209 @@
+{
+  "slug": "kanagawa-alfa-romeo-giulia",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "ALFA ROMEO",
+  "makerJa": "アルファロメオ",
+  "model": "GIULIA",
+  "modelShort": "ジュリア",
+  "nameJa": "アルファロメオ ジュリア",
+  "seo": {
+    "title": "神奈川県のアルファロメオ ジュリア買取・査定｜LINEで写真査定｜Bimport",
+    "description": "神奈川県でアルファロメオ ジュリアの売却をお考えの方へ。横浜・川崎・藤沢などから、LINEで写真査定をご相談いただけます。ジュリアのホイールとブレーキを確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/alfa-romeo-giulia/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/alfa-romeo-giulia/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/alfa-romeo-giulia/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アルファロメオ ジュリアのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/alfa-romeo-giulia/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/alfa-romeo-giulia/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/alfa-romeo-giulia/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アルファロメオ ジュリアのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/alfa-romeo-giulia/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "神奈川県のジュリアオーナー様へ",
+    "buy": "神奈川県の買取・査定",
+    "catch": "神奈川で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "一台ごとの足元の違いまで。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "神奈川から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "95220",
+        "label": "95220",
+        "grades": [
+          "2.0 TURBO VELOCE"
+        ]
+      },
+      {
+        "value": "95229",
+        "label": "95229",
+        "grades": [
+          "2.9 V6 BI-TURBO QUADRIFOGLIO"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2017,
+    "yearOlderLabel": "2016年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するGIULIAの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "GIULIAの仕様と状態を照合して査定します。<br>車検証と写真から、一台ずつ確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "エンジンとグレード",
+        "text": "車検証と写真でエンジンやグレードを照合し、車両ごとの仕様を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "足まわりとブレーキ",
+        "text": "ホイールやタイヤ、ブレーキなどの装着状態と損傷、交換・整備の記録を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "シートと追加した用品",
+        "text": "シートの仕様や使用状態、追加した用品と保管している純正部品を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "神奈川県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "ジュリアの写真はどこを撮ればいいですか？",
+      "a": "ジュリアのホイールとブレーキに加え、走行距離がわかるメーターの写真もお願いします。ホイール越しにキャリパーが見える角度と、タイヤ側面のサイズ表示があると役立ちます。また、海沿いを走った後のボディのお手入れや、コーティングの記録もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "一覧にない古い型やグレードも相談できますか？",
+      "a": "はい。選択肢は国内資料で確認できた一部の仕様です。一覧にない型式は「わからない」、グレードは「その他・わからない」を選択してください。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">GIULIA</span>、<br>まずは写真で概算査定。",
+    "lead": "神奈川から、まずは写真でご相談。<br>ジュリアのホイールとブレーキの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "ALFA ROMEO GIULIA",
+    "title": "神奈川で、ジュリアを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "神奈川県",
+    "short": "神奈川",
+    "en": "KANAGAWA",
+    "cities": "横浜・川崎・藤沢",
+    "note": "海沿いを走った後のボディのお手入れや、コーティングの記録",
+    "art": "assets/images/c-class-regions/kanagawa.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "神奈川県の赤レンガ倉庫と帆船のイラスト"
+  }
+}

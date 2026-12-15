@@ -1,0 +1,255 @@
+{
+  "slug": "kochi-bmw-m3",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "M3",
+  "modelShort": "M3",
+  "nameJa": "M3",
+  "seo": {
+    "title": "高知県のBMW M3買取・査定｜LINEで写真査定｜Bimport",
+    "description": "高知県でBMW M3の売却をお考えの方へ。高知・南国・四万十などから、LINEで写真査定をご相談いただけます。M3のシフトと運転席を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-m3/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-m3/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-m3/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "森の中のワインディングに停まる赤のBMW M3 クーペ",
+      "width": 1536,
+      "height": 1024,
+      "position": "35% 60%",
+      "positionPc": "40% 58%"
+    },
+    "final": {
+      "src": "assets/images/bmw-m3/hero-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/bmw-m3/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-m3/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/bmw-m3/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まるBMW M3",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "高知県にお住まいのM3オーナー様へ",
+    "buy": "高知県の買取・査定",
+    "catch": "高知で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "走りを楽しんだ一台の履歴まで。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "高知から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "G80/G81",
+        "label": "G80/G81",
+        "grades": [
+          "M3 コンペティション",
+          "M3 コンペティション M xDrive",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F80",
+        "label": "F80",
+        "grades": [
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "E90/E92/E93",
+        "label": "E9x",
+        "grades": [
+          "M3 クーペ",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "E46",
+        "label": "E46",
+        "grades": [
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1987,
+    "yearOlderLabel": "1986年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-bmw-m3-633.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "BMW",
+      "model": "M3",
+      "grade": "クーペ スペシャルエディション（限定12台）",
+      "year": "2010年",
+      "mileage": "79,015km",
+      "price": 501,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "和歌山",
+      "details": [
+        "限定12台スペシャルエディション",
+        "アルピンホワイト",
+        "サンルーフ",
+        "黒革シート",
+        "6速MT",
+        "純正19インチAW",
+        "ドアミラーキズ"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "世代・ミッション・仕様で価値が変わるM3。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "generation",
+        "title": "世代",
+        "text": "G80・F80・E9x・E46など、世代ごとの相場を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "GENERATION"
+      },
+      {
+        "key": "body",
+        "title": "ボディ",
+        "text": "セダン・クーペ・カブリオレ・ツーリングの違いを確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "BODY"
+      },
+      {
+        "key": "transmission",
+        "title": "ミッション",
+        "text": "MT・DCT・ATなどトランスミッションの違いを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "MT / DCT"
+      },
+      {
+        "key": "limited",
+        "title": "限定車・特別仕様",
+        "text": "コンペティション・CS・GTS・限定車などを確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "maintenance",
+        "title": "整備・コンディション",
+        "text": "整備記録や消耗品の状態を確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション・カスタム",
+        "text": "レザーシート・カーボンパーツ・純正部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "左ハンドル・右ハンドル",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じM3でも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>M3に詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "高知県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "M3の写真はどこを撮ればいいですか？",
+      "a": "M3のシフトと運転席に加え、走行距離がわかるメーターの写真もお願いします。変速機の種類とシートの仕様を確認します。足回りを変更している場合は整備記録も役立ちます。また、強い日差しにさらされやすいルーフや内装の状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "MT車や左ハンドル車も査定できますか？",
+      "a": "はい、ご相談いただけます。ミッションやハンドル位置も含めて、車両の仕様を確認したうえでご案内します。"
+    },
+    {
+      "q": "限定車やコンペティションは査定額に影響しますか？",
+      "a": "グレードや限定車であることは評価の対象になる場合があります。どの程度影響するかは、車両の状態や相場によって異なるため、実際の内容を確認したうえでご案内します。"
+    },
+    {
+      "q": "走行距離が多い・年式が古いM3でも査定できますか？",
+      "a": "はい、ご相談いただけます。整備記録や車両の状態も含めて確認したうえでご案内します。"
+    },
+    {
+      "q": "M3とMスポーツの区別や、装備の名称が分からない場合は？",
+      "a": "外観やエンブレムだけで車両を特定せず、購入時の書類、車検証、装備明細で確認できる情報を照合します。フォームは「わからない」「その他・わからない」で相談できます。交換したホイールや排気系などは、純正品と分けてお知らせください。 <a href=\"../guides/okayama-import-car-selling/\">査定・比較・引渡しの確認ガイド</a>もご覧いただけます。"
+    }
+  ],
+  "line": {
+    "title": "あなたのM3、<br>まずは写真で概算査定。",
+    "lead": "高知から、まずは写真でご相談。<br>M3のシフトと運転席の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW M3",
+    "title": "高知で、M3を<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "高知県",
+    "short": "高知",
+    "en": "KOCHI",
+    "cities": "高知・南国・四万十",
+    "note": "強い日差しにさらされやすいルーフや内装の状態",
+    "art": "assets/images/c-class-regions/kochi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "高知県のカツオと鳴子のイラスト"
+  },
+  "casesIntro": "掲載しているのは和歌山での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

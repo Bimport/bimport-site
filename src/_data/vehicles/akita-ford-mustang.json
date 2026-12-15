@@ -1,0 +1,270 @@
+{
+  "slug": "akita-ford-mustang",
+  "draft": false,
+  "maker": "FORD",
+  "makerJa": "フォード",
+  "model": "MUSTANG",
+  "nameJa": "フォードマスタング",
+  "seo": {
+    "title": "秋田県のフォード マスタング買取・査定｜LINEで写真査定｜Bimport",
+    "description": "秋田県でフォード マスタングの売却をお考えの方へ。秋田・横手・大館などから、LINEで写真査定をご相談いただけます。マスタングの運転席と後部の外観を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/ford-mustang/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/ford-mustang/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/ford-mustang/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "マスタングの外観イメージ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/ford-mustang/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/ford-mustang/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/ford-mustang/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/ford-mustang/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "白壁のショールームに停まる実績車両のフォードマスタング",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "秋田県のマスタングオーナー様へ",
+    "buy": "秋田県の買取・査定",
+    "catch": "秋田で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "こだわって選んだ仕様まで。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "秋田から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1990,
+    "yearOlderLabel": "1989年以前",
+    "bodyTypes": [
+      {
+        "label": "1FARWP4",
+        "value": "1FARWP4",
+        "grades": [
+          "Gクーペ",
+          "G−スペシャル"
+        ]
+      },
+      {
+        "label": "1FARW4",
+        "value": "1FARW4",
+        "grades": [
+          "G−プレミアム"
+        ]
+      },
+      {
+        "label": "1FAF1P4",
+        "value": "1FAF1P4",
+        "grades": [
+          "GTクーペ"
+        ]
+      },
+      {
+        "label": "1FAV2P4",
+        "value": "1FAV2P4",
+        "grades": [
+          "コブラ"
+        ]
+      },
+      {
+        "label": "1FARW40",
+        "value": "1FARW40",
+        "grades": [
+          "Sクーペ",
+          "Gクーペ",
+          "Gリミテッド"
+        ]
+      },
+      {
+        "label": "1FAF142",
+        "value": "1FAF142",
+        "grades": [
+          "GT",
+          "GTクーペ"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "FORD",
+      "model": "マスタング",
+      "year": "2016年",
+      "mileage": "12,020km",
+      "price": 395,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "石川",
+      "details": [
+        "純正19インチAW",
+        "ブラックレザーシート",
+        "シートクーラー・シートヒーター",
+        "純正ディスプレイオーディオ",
+        "Panasonicナビ・TV",
+        "Pioneerカーオーディオ",
+        "ホイールキズ"
+      ],
+      "grade": "50イヤーズエディション",
+      "image": "assets/images/cases/case-ford-mustang-541.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "フォード マスタングは仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "モデル年・エンジン",
+        "text": "初度登録とモデル年、エンジンを照合",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "特別仕様・内装",
+        "text": "専用の内外装とシートの状態を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "吸排気・足回り",
+        "text": "マフラーやホイール、足回りの変更を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・補修の状態",
+        "text": "キズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "純正オプションや取り外した部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じマスタングでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>装備や状態を細かく確認する査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "秋田県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "マスタングの写真はどこを撮ればいいですか？",
+      "a": "マスタングの運転席と後部の外観に加え、走行距離がわかるメーターの写真もお願いします。ハンドル位置とメーターの単位がわかる写真をお願いします。並行輸入の場合はモデル年もお知らせください。また、冬場の保管状況や、融雪剤の影響を受けやすい下回りの状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "マスタングのグレードがわからなくても相談できますか？",
+      "a": "はい、フォームでは「その他・わからない」をお選びください。車検証や車両の写真などをもとに仕様を確認します。"
+    },
+    {
+      "q": "マスタングのモデル年と車検証の初度登録が違う場合は？",
+      "a": "モデル年と日本での初度登録は分けてお知らせください。購入時の書類や輸入・整備記録で確認できる範囲を伺います。年式や輸入経路を推測して埋める必要はありません。不明な項目は「わからない」で相談できます。"
+    },
+    {
+      "q": "メーターがマイル表示、またはカスタムがある車も相談できますか？",
+      "a": "はい。表示の数値と単位、分かればメーター交換の履歴をお知らせください。ホイール・排気系・足回り等の変更箇所は、施工記録や純正部品の有無も分けて確認します。取扱条件や金額は、車両情報と状態を確認したうえで個別にご案内します。"
+    },
+    {
+      "q": "年式が古い・走行距離が多いマスタングでも相談できますか？",
+      "a": "はい、ご相談いただけます。走行距離や整備履歴、修復歴や不具合を含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのマスタング、<br>まずは写真で概算査定。",
+    "lead": "秋田から、まずは写真でご相談。<br>マスタングの運転席と後部の外観の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "FORD MUSTANG",
+    "title": "秋田で、マスタングを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "theme": "okayama-c-class-b",
+  "modelShort": "マスタング",
+  "regionalLanding": true,
+  "region": {
+    "name": "秋田県",
+    "short": "秋田",
+    "en": "AKITA",
+    "cities": "秋田・横手・大館",
+    "note": "冬場の保管状況や、融雪剤の影響を受けやすい下回りの状態",
+    "art": "assets/images/c-class-regions/akita.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "秋田県の秋田犬と稲穂のイラスト"
+  },
+  "casesIntro": "掲載しているのは石川での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}
