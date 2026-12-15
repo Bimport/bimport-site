@@ -15,11 +15,13 @@ module.exports = () => definitions
       if (record[field] === undefined || record[field] === '') throw new Error('Missing public case field: ' + field);
     }
     const sourceCaseSHA256 = createHash('sha256').update(JSON.stringify(record)).digest('hex');
-    if (story.sourceCaseSHA256 !== sourceCaseSHA256) throw new Error('Public case changed; recheck the draft explanation: ' + story.slug);
+    if (story.sourceCaseSHA256 !== sourceCaseSHA256) throw new Error('Public case changed; recheck the explanation: ' + story.slug);
+    if (!story.draft && (!/^\d{4}-\d{2}-\d{2}$/.test(story.publishedOn || '') || !/^\d{4}-\d{2}-\d{2}$/.test(story.sitemap?.lastmod || ''))) throw new Error('Published case explanation requires explicit publication dates: ' + story.slug);
     const url = site.siteUrl + '/stories/' + story.slug + '/';
     return { ...story, vehicle, record, sourceCaseSHA256, url,
       pageData: safeJSON({ '@context': 'https://schema.org', '@type': 'WebPage', name: story.title, url, inLanguage: 'ja',
         isBasedOn: site.siteUrl + '/' + vehicle.slug + '/#cases',
+        ...(!story.draft ? { datePublished: story.publishedOn, dateModified: story.sitemap.lastmod } : {}),
         publisher: { '@type': 'Organization', name: 'Bimport', url: site.siteUrl + '/' } }),
       breadcrumbData: safeJSON({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Bimport', item: site.siteUrl + '/' },

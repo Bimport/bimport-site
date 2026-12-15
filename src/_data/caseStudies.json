@@ -1,7 +1,7 @@
 [
   {
     "slug": "bmw-m3-manual-2010",
-    "draft": true,
+    "draft": false,
     "vehicleSlug": "bmw-m3",
     "caseIndex": 0,
     "title": "6速MTのBMW M3買取事例｜2010年・79,015kmの掲載条件｜Bimport",
@@ -29,11 +29,15 @@
       "特別仕様や純正装備を確認できる書類",
       "傷・不具合、交換部品と元部品の保管状況"
     ],
-    "sourceCaseSHA256": "900f48c80234a307b95554e759d28f29fd7eb0644fddbbd186f9703468096ed1"
+    "sourceCaseSHA256": "900f48c80234a307b95554e759d28f29fd7eb0644fddbbd186f9703468096ed1",
+    "publishedOn": "2026-12-15",
+    "sitemap": {
+      "lastmod": "2026-12-15"
+    }
   },
   {
     "slug": "tesla-model-3-2021",
-    "draft": true,
+    "draft": false,
     "vehicleSlug": "tesla-model-3",
     "caseIndex": 0,
     "title": "モデル3の買取事例｜2021年・充電ケーブル欠品を含む掲載条件｜Bimport",
@@ -61,11 +65,15 @@
       "充電ケーブルや付属品の有無",
       "気になる充電時の状態・警告表示、確認できる機能名"
     ],
-    "sourceCaseSHA256": "6eb7ee42787308bf3bc794264770636998b51f70e8948caa436cf9fbe11315e9"
+    "sourceCaseSHA256": "6eb7ee42787308bf3bc794264770636998b51f70e8948caa436cf9fbe11315e9",
+    "publishedOn": "2026-12-15",
+    "sitemap": {
+      "lastmod": "2026-12-15"
+    }
   },
   {
     "slug": "audi-a7-s-line-2018",
-    "draft": true,
+    "draft": false,
     "vehicleSlug": "audi-a7",
     "caseIndex": 0,
     "title": "A7のSライン買取事例｜2018年・装備とタイヤの状態を確認｜Bimport",
@@ -93,6 +101,10 @@
       "S line等の装備が確認できる明細",
       "タイヤ・ホイール・内装の状態と交換歴"
     ],
-    "sourceCaseSHA256": "49c1b6a60a54b82f207dbfe0c12414212d1814e09ae1168b732e22579c6a0df1"
+    "sourceCaseSHA256": "49c1b6a60a54b82f207dbfe0c12414212d1814e09ae1168b732e22579c6a0df1",
+    "publishedOn": "2026-12-15",
+    "sitemap": {
+      "lastmod": "2026-12-15"
+    }
   }
 ]

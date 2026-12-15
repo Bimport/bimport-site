@@ -12,11 +12,18 @@ function inMode(preview, callback) {
   try { return callback(); } finally { if (before === undefined) delete process.env.LP_PREVIEW; else process.env.LP_PREVIEW = before; }
 }
 
-test('new case explanations stay drafts and produce no normal production pages', () => {
+test('approved case explanations produce exactly three indexable production pages', () => {
   assert.equal(stories.length, 3);
-  assert(stories.every(s => s.draft === true));
-  inMode(false, () => assert.deepEqual(pages(), []));
-  assert.equal(fs.existsSync(path.join(root, 'dist/stories')), false);
+  assert(stories.every(s => s.draft === false));
+  inMode(false, () => assert.equal(pages().length, 3));
+  for (const story of stories) {
+    const dom = new JSDOM(fs.readFileSync(path.join(root, 'dist/stories', story.slug, 'index.html'), 'utf8'));
+    try {
+      assert.equal(dom.window.document.querySelector('meta[name="robots"]'), null);
+      assert.equal(dom.window.document.querySelector('link[rel="canonical"]').href, `https://bimport.jp/stories/${story.slug}/`);
+      assert.equal(dom.window.document.querySelector('time').dateTime, story.publishedOn);
+    } finally { dom.window.close(); }
+  }
 });
 
 test('each explanation retains the complete original public case, including condition and missing accessories', () => {
@@ -34,36 +41,41 @@ test('each explanation retains the complete original public case, including cond
   });
 });
 
-test('unpublished historical case metadata does not become a current offer, rating or dated publication', () => {
+test('historical case metadata uses fixed publication dates without becoming a current offer or rating', () => {
   inMode(true, () => {
     for (const story of pages()) {
       const data = JSON.parse(story.pageData), crumbs = JSON.parse(story.breadcrumbData);
       assert.equal(data['@type'], 'WebPage');
       assert.equal(data.isBasedOn, `https://bimport.jp/${story.vehicleSlug}/#cases`);
-      for (const key of ['datePublished', 'dateModified', 'offers', 'aggregateRating', 'review', 'price']) assert.equal(data[key], undefined);
+      assert.equal(data.datePublished, '2026-12-15');
+      assert.equal(data.dateModified, '2026-12-15');
+      for (const key of ['offers', 'aggregateRating', 'review', 'price']) assert.equal(data[key], undefined);
       assert.equal(crumbs.itemListElement.at(-1).item, story.url);
     }
   });
 });
 
-test('the four model draft overrides retain the published facts, forms, SEO and actual update dates', () => {
+test('approved model links target published explanations and leave unrelated drafts unpublished', () => {
   for (const slug of ['bmw-m3', 'tesla-model-3', 'audi-a7', 'alfa-romeo-stelvio']) {
     const base = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/vehicles', slug + '.json')));
-    const draft = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/vehicleDraftOverrides', slug + '.json')));
-    assert.equal(draft.draft, true);
-    for (const key of ['cases', 'form', 'images', 'faq', 'seo', 'sitemap']) assert.deepEqual(draft[key], base[key]);
-    assert.notEqual(draft.hero.lead, base.hero.lead);
+    assert.equal(base.draft, false);
+    assert.equal(base.sitemap.lastmod, '2026-12-15');
+    assert(base.readingLinks.length > 0);
+    assert.equal(fs.existsSync(path.join(root, 'src/_data/vehicleDraftOverrides', slug + '.json')), false);
   }
+  assert.equal(fs.existsSync(path.join(root, 'dist/audi-a3-form-review/index.html')), false);
 });
 
-test('the normal guide remains indexable and has no links to unpublished explanations', () => {
+test('the production guide and sitemap expose the three public explanations', () => {
   const dom = new JSDOM(fs.readFileSync(path.join(root, 'dist/guides/okayama-import-car-selling/index.html'), 'utf8'));
   try {
     assert.equal(dom.window.document.querySelector('meta[name="robots"]'), null);
-    assert.equal(dom.window.document.querySelector('#stories'), null);
-    assert.equal(dom.window.document.querySelector('a[href*="/stories/"]'), null);
+    assert(dom.window.document.querySelector('#stories'));
     const sitemap = fs.readFileSync(path.join(root, 'dist/sitemap.xml'), 'utf8');
-    assert.equal(sitemap.includes('/stories/'), false);
+    for (const story of stories) {
+      assert(dom.window.document.querySelector(`a[href="../../stories/${story.slug}/"]`));
+      assert(sitemap.includes(`https://bimport.jp/stories/${story.slug}/`));
+    }
   } finally { dom.window.close(); }
 });
 
@@ -73,7 +85,7 @@ test('a rendered publication candidate records bounded consultation clicks and n
   const template = fs.readFileSync(path.join(root, 'src/case-study.njk'), 'utf8').split('---').slice(2).join('---');
   const site = require('../src/_data/site.json');
   const story = inMode(true, () => pages()[0]);
-  // This in-memory rendering does not promote any source draft or publish a file.
+  // In-memory analytics verification: no network or real submission.
   const html = env.renderString(template, { story: { ...story, draft: false }, site, page: { url: `/stories/${story.slug}/` } });
   const dom = new JSDOM(html, { url: `https://bimport.jp/stories/${story.slug}/?name=PRIVATE-DRAFT&phone=09000000000#private`, runScripts: 'outside-only' });
   try {
