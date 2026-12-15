@@ -1,0 +1,209 @@
+{
+  "slug": "chiba-audi-tt",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "AUDI",
+  "makerJa": "アウディ",
+  "model": "TT",
+  "modelShort": "TT",
+  "nameJa": "アウディ TT",
+  "seo": {
+    "title": "千葉県のアウディ TT買取・査定｜LINEで写真査定｜Bimport",
+    "description": "千葉県でアウディ TTの売却をお考えの方へ。千葉・船橋・木更津などから、LINEで写真査定をご相談いただけます。TTの屋根と背面の外観を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/audi-tt/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-tt/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-tt/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アウディ TTのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/audi-tt/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-tt/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-tt/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アウディ TTのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/audi-tt/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "千葉県にお住まいのTTオーナー様へ",
+    "buy": "千葉県の買取・査定",
+    "catch": "千葉で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "クーペもロードスターも丁寧に。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "千葉から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "FV",
+        "label": "FV",
+        "grades": [
+          "Coupé 40 TFSI",
+          "Coupé 45 TFSI quattro",
+          "Roadster 45 TFSI quattro",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1999,
+    "yearOlderLabel": "1998年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するTTの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "TTは、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式とボディの違い",
+        "text": "Coupé・Roadsterを区別し、型式やモデル年、駆動方式を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "ルーフと外装の状態",
+        "text": "ルーフの作動や外装、ホイールのキズ・損傷、補修の状態を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "装備と整備・使用履歴",
+        "text": "純正装備や保管部品、点検・修理の記録と車両の状態を照合します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "千葉県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "TTの写真はどこを撮ればいいですか？",
+      "a": "TTの屋根と背面の外観に加え、走行距離がわかるメーターの写真もお願いします。ロードスターの場合は幌の折り目、クーペの場合はリアガラスまわりも写してください。また、海辺で保管していた場合のボディや窓枠モールの状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "FVは一般に8Sと呼ばれるTTですか？",
+      "a": "はい。国内の車検証の型式は「ABA-FVDKZ」などのFVから始まります。8Sは通称コードです。分からない場合は「わからない」で受け付けます。"
+    },
+    {
+      "q": "初代や2代目、ロードスターも相談できますか？",
+      "a": "はい。表にない型式は「わからない」を選び、車検証と写真をご用意ください。Roadsterはルーフの作動状態も確認します。"
+    },
+    {
+      "q": "TTSやTT RSも同じ車種ですか？",
+      "a": "別モデルとして確認します。このページはTT向けです。TTS・TT RSはLINEで車両情報をお知らせください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">TT</span>、<br>まずは写真で概算査定。",
+    "lead": "千葉から、まずは写真でご相談。<br>TTの屋根と背面の外観の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "AUDI TT",
+    "title": "千葉で、TTを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "千葉県",
+    "short": "千葉",
+    "en": "CHIBA",
+    "cities": "千葉・船橋・木更津",
+    "note": "海辺で保管していた場合のボディや窓枠モールの状態",
+    "art": "assets/images/c-class-regions/chiba.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "千葉県の落花生と菜の花のイラスト"
+  }
+}

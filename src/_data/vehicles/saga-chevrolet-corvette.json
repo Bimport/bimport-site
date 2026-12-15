@@ -1,0 +1,285 @@
+{
+  "slug": "saga-chevrolet-corvette",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "CHEVROLET",
+  "makerJa": "シボレー",
+  "model": "CORVETTE",
+  "modelShort": "コルベット",
+  "nameJa": "シボレーコルベット",
+  "seo": {
+    "title": "佐賀県のシボレー コルベット買取・査定｜LINEで写真査定｜Bimport",
+    "description": "佐賀県でシボレー コルベットの売却をお考えの方へ。佐賀・唐津・鳥栖などから、LINEで写真査定をご相談いただけます。コルベットのルーフとメーターを確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/chevrolet-corvette/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/chevrolet-corvette/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/chevrolet-corvette/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "夕日の海沿いに停まる赤のシボレーコルベット",
+      "width": 1536,
+      "height": 1024,
+      "position": "40% 55%",
+      "positionPc": "40% 55%"
+    },
+    "final": {
+      "src": "assets/images/chevrolet-corvette/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/chevrolet-corvette/line-photo-1448.jpg",
+      "webp": [
+        {
+          "src": "assets/images/chevrolet-corvette/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/chevrolet-corvette/line-photo-1448.webp",
+          "width": 1448
+        }
+      ],
+      "alt": "ロゴのない白壁のショールームに停まるシボレー コルベット",
+      "width": 1448,
+      "height": 1086,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "佐賀県のコルベットオーナー様へ",
+    "buy": "佐賀県の買取・査定",
+    "catch": "佐賀で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "世代ごとの造形と履歴を大切に。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "佐賀から<br>ご相談",
+    "regionalIllustration": true,
+    "compactModel": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1953,
+    "yearOlderLabel": "1952年以前",
+    "bodyTypes": [
+      {
+        "label": "Y2XC",
+        "value": "Y2XC",
+        "grades": [
+          "2LT",
+          "3LT"
+        ]
+      },
+      {
+        "label": "X245A",
+        "value": "X245A",
+        "grades": [
+          "Z06"
+        ]
+      },
+      {
+        "label": "X245S",
+        "value": "X245S",
+        "grades": [
+          "クーペ",
+          "S−リミテッド"
+        ]
+      },
+      {
+        "label": "X245",
+        "value": "X245",
+        "grades": [
+          "クーペ"
+        ]
+      },
+      {
+        "label": "CY25E",
+        "value": "CY25E",
+        "grades": [
+          "クーペ",
+          "Z51",
+          "ベースグレード"
+        ]
+      },
+      {
+        "label": "CY15B",
+        "value": "CY15B",
+        "grades": [
+          "ベースグレード"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "CHEVROLET",
+      "model": "CORVETTE",
+      "year": "2016年",
+      "mileage": "40,667km",
+      "price": "960",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "兵庫",
+      "details": [
+        "カーボンセラミックブレーキ",
+        "ブレンボキャリパー",
+        "シートヒーター・シートクーラー",
+        "BOSEサウンド",
+        "ホイール飛び石キズ",
+        "ボディ一部ヒビ"
+      ],
+      "grade": "Z06",
+      "image": "assets/images/cases/case-chevrolet-corvette-14.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "CHEVROLET",
+      "model": "CORVETTE",
+      "year": "1999年",
+      "mileage": "158,876km",
+      "price": "40",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "神奈川",
+      "details": [
+        "左ハンドル",
+        "ETC",
+        "横滑りランプ点灯",
+        "ABSランプ点灯",
+        "エアコン運転席側冷えず",
+        "シート切れ",
+        "ダッシュボード浮き"
+      ],
+      "grade": "クーペ(C5)",
+      "image": "assets/images/cases/case-chevrolet-corvette-871.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "シボレー コルベットは仕様・装備・状態で価値が変わる車。<br>詳しいスタッフが一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "世代・グレード",
+        "text": "世代とZ51・Z06などの仕様を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "ボディ・変速機",
+        "text": "クーペ・コンバーチブルやAT・MTを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "足回り・制動装備",
+        "text": "ホイールやブレーキの仕様・状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装の状態",
+        "text": "ボディのキズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正オプション",
+        "text": "内外装の純正オプションや付属品を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じコルベットでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>コルベットに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "佐賀県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "コルベットの写真はどこを撮ればいいですか？",
+      "a": "コルベットのルーフとメーターに加え、走行距離がわかるメーターの写真もお願いします。取り外し式の屋根がある場合はパネルの保管状況もお知らせください。距離の単位も確認します。また、通勤に使ったお車の走行距離や定期点検の記録もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "Z06のブレーキやオプションも見てもらえますか？",
+      "a": "ブレーキ、ホイール、シートなどの仕様と状態を確認します。装備が分かる写真や資料もお送りいただけます。"
+    },
+    {
+      "q": "売却するか決めていなくても相談できますか？",
+      "a": "はい、売却時期が決まっていなくてもご相談いただけます。まずは車両情報をお知らせください。概算査定をご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">コルベット</span>、<br>まずは写真で概算査定。",
+    "lead": "佐賀から、まずは写真でご相談。<br>コルベットのルーフとメーターの写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "CHEVROLET CORVETTE",
+    "title": "佐賀で、コルベットを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "佐賀県",
+    "short": "佐賀",
+    "en": "SAGA",
+    "cities": "佐賀・唐津・鳥栖",
+    "note": "通勤に使ったお車の走行距離や定期点検の記録",
+    "art": "assets/images/c-class-regions/saga.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "佐賀県の熱気球と染付の器のイラスト"
+  },
+  "casesIntro": "掲載しているのは兵庫・神奈川での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}
