@@ -1,0 +1,732 @@
+{
+  "mini": {
+    "source": "src/_data/vehicles/mini.json",
+    "codes": "national"
+  },
+  "volkswagen-golf": {
+    "source": "https://www.goo-net.com/catalog/VOLKSWAGEN/GOLF/",
+    "codes": {
+      "CDDXD": [
+        "eTSIスタイル",
+        "eTSIアクティブ",
+        "eTSI Rライン",
+        "eTSIアクティブベーシック"
+      ],
+      "CDDTT": [
+        "TDIスタイル(ディーゼル)",
+        "TDI Rライン(ディーゼル)",
+        "TDIアクティブベーシック(ディーゼル)",
+        "TDIアクティブアドバンス(ディーゼル)"
+      ],
+      "CDDLA": [
+        "eTSIアクティブ",
+        "eTSIアクティブベーシック",
+        "eTSIアクティブ プラチナムエディション"
+      ],
+      "CDDFY": [
+        "eTSIスタイル",
+        "eTSI Rライン",
+        "eTSIスタイル プラチナムエディション",
+        "eTSI Rライン プラチナムエディション"
+      ],
+      "CDDTS": [
+        "TDIスタイル(ディーゼル)",
+        "TDI Rライン(ディーゼル)",
+        "TDIアクティブベーシック(ディーゼル)",
+        "TDIアクティブアドバンス(ディーゼル)"
+      ],
+      "AUCJZ": [
+        "ラウンジ",
+        "オールスター",
+        "TSIトレンドライン",
+        "40thエディション"
+      ]
+    }
+  },
+  "volkswagen-polo": {
+    "source": "https://www.goo-net.com/catalog/VOLKSWAGEN/POLO/",
+    "codes": {
+      "AWDLA": [
+        "TSIスタイル(ハッチバック)",
+        "エディション50(ハッチバック)",
+        "TSIアクティブ(ハッチバック)",
+        "TSI Rライン(ハッチバック)"
+      ],
+      "AWDKL": [
+        "TSIハイライン(ハッチバック)",
+        "TSIトレンドライン(ハッチバック)",
+        "TSIコンフォートライン(ハッチバック)"
+      ],
+      "AWDAD": [
+        "TSI Rライン(ハッチバック)"
+      ],
+      "AWCHZ": [
+        "TSIハイライン(ハッチバック)",
+        "TSIトレンドライン(ハッチバック)",
+        "TSIコンフォートライン(ハッチバック)",
+        "TSIコンフォートラインリミテッド(ハッチバック)"
+      ],
+      "6RCJZW": [
+        "クロスポロ(ハッチバック)"
+      ],
+      "6RCJZ": [
+        "ラウンジ(ハッチバック)",
+        "アクティブ(ハッチバック)",
+        "オリジナル(ハッチバック)",
+        "オールスター(ハッチバック)"
+      ]
+    }
+  },
+  "volkswagen-tiguan": {
+    "source": "src/_data/vehicles/volkswagen-tiguan.json",
+    "codes": "national"
+  },
+  "volkswagen-t-cross": {
+    "source": "src/_data/vehicles/volkswagen-t-cross.json",
+    "codes": "national"
+  },
+  "volkswagen-t-roc": {
+    "source": "src/_data/vehicles/volkswagen-t-roc.json",
+    "codes": "national"
+  },
+  "volkswagen-the-beetle": {
+    "source": "src/_data/vehicles/volkswagen-the-beetle.json",
+    "codes": "national"
+  },
+  "volkswagen-golf-touran": {
+    "source": "src/_data/vehicles/volkswagen-golf-touran.json",
+    "codes": "national"
+  },
+  "jeep-wrangler": {
+    "source": "src/_data/vehicles/jeep-wrangler.json",
+    "codes": "national"
+  },
+  "jeep-renegade": {
+    "source": "https://www.goo-net.com/catalog/CHRYSLER_JEEP/JEEP_RENEGADE/",
+    "codes": {
+      "BV15": [
+        "ノース スター エディション",
+        "アルティテュード e−ハイブリッド"
+      ],
+      "BV13PM": [
+        "リミテッド",
+        "ナイトイーグル",
+        "ロンジチュード",
+        "トレイルホーク"
+      ],
+      "BU13": [
+        "リミテッド",
+        "ロンジチュード",
+        "ナイトイーグル",
+        "トレイルホーク"
+      ],
+      "BU14": [
+        "リミテッド",
+        "ロンジチュード",
+        "ナイトイーグル",
+        "モハベエディション"
+      ],
+      "BU24": [
+        "マットグリーン",
+        "トレイルホーク",
+        "デザートホーク",
+        "トレイルホーク・ビーツ・エディション"
+      ]
+    }
+  },
+  "jeep-compass": {
+    "source": "https://www.goo-net.com/catalog/CHRYSLER_JEEP/JEEP_COMPASS/",
+    "codes": {
+      "J4UHN09": [
+        "サミット",
+        "アルティテュード",
+        "ザ ファースト エディション"
+      ],
+      "M624": [
+        "Sモデル",
+        "スポーツ",
+        "リミテッド",
+        "ロンジチュード"
+      ],
+      "MK4924": [
+        "ノース",
+        "スポーツ",
+        "リミテッド",
+        "75thアニバーサリーエディション"
+      ],
+      "MK49": [
+        "スポーツ",
+        "リミテッド",
+        "ブラックホーク",
+        "アルティテュード"
+      ]
+    }
+  },
+  "jeep-grand-cherokee": {
+    "source": "https://www.goo-net.com/catalog/CHRYSLER_JEEP/JEEP_GRAND_CHEROKEE/",
+    "codes": {
+      "WL20": [
+        "リミテッド",
+        "ファイナルエディション",
+        "リミテッド スペシャルエディション"
+      ],
+      "WK36P": [
+        "ラレード",
+        "S−リミテッド",
+        "リミテッド(エアサスペンション無し)",
+        "WK 10thアニバーサリーエディション"
+      ],
+      "WK36TA": [
+        "サミット",
+        "Sモデル",
+        "リミテッド",
+        "トレイルホーク"
+      ],
+      "WK36T": [
+        "ラレード",
+        "アップランド",
+        "クロームエディション"
+      ],
+      "WK64": [
+        "SRT8",
+        "トラックホーク"
+      ],
+      "WK57A": [
+        "サミット",
+        "SRT8",
+        "オーバーランド サミット"
+      ]
+    }
+  },
+  "defender": {
+    "source": "src/_data/vehicles/defender.json",
+    "codes": "national"
+  },
+  "land-rover-range-rover-evoque": {
+    "source": "https://www.goo-net.com/catalog/LAND_ROVER/RANGE_ROVER_EVOQUE/",
+    "codes": {
+      "LZ15TB": [
+        "S P300e",
+        "ダイナミック SE P300e",
+        "オートバイオグラフィ P300e",
+        "ダイナミック HSE P300e"
+      ],
+      "LZ2XA": [
+        "SE",
+        "S P200",
+        "SE P200",
+        "ベースグレード"
+      ],
+      "LZ2NB": [
+        "S(ディーゼル)",
+        "S D200(ディーゼル)",
+        "ベースグレード(ディーゼル)",
+        "R−ダイナミック S(ディーゼル)"
+      ],
+      "LZ2NA": [
+        "S(ディーゼル)",
+        "SE(ディーゼル)",
+        "ベースグレード(ディーゼル)",
+        "R−ダイナミック S(ディーゼル)"
+      ],
+      "LZ2XHA": [
+        "R−ダイナミック S",
+        "R−ダイナミック SE",
+        "R−ダイナミック HSE"
+      ],
+      "LZ2XAP": [
+        "ファーストエディション"
+      ]
+    }
+  },
+  "land-rover-range-rover-sport": {
+    "source": "https://www.goo-net.com/catalog/LAND_ROVER/RANGE_ROVER_SPORT/",
+    "codes": {
+      "L12449A": [
+        "SV P635",
+        "SVエディションツー",
+        "SVエディションワン",
+        "SVブラック P635"
+      ],
+      "L123WB": [
+        "S D300(ディーゼル)",
+        "バタシーエディション(ディーゼル)",
+        "ダイナミックSE D300(ディーゼル)",
+        "ダイナミックHSE D300(ディーゼル)"
+      ],
+      "L123UC": [
+        "ダイナミックSE P400",
+        "オートバイオグラフィー P400"
+      ],
+      "L1234B": [
+        "ダイナミックSE P550e",
+        "オートバイオグラフィー P550e"
+      ],
+      "L123WA": [
+        "S D300(ディーゼル)",
+        "S 300PS(ディーゼル)",
+        "サテンエディション(ディーゼル)",
+        "ダイナミックエディション(ディーゼル)"
+      ],
+      "L123UB": [
+        "ダイナミックSE P400",
+        "オートバイオグラフィー P400"
+      ]
+    }
+  },
+  "land-rover-range-rover": {
+    "source": "https://www.goo-net.com/catalog/LAND_ROVER/RANGE_ROVER/",
+    "codes": {
+      "LK9449E": [
+        "SVビスポークバルモラルエディション",
+        "ビスポークSV パティーナ エディション",
+        "SV P615 スタンダードホイールベース",
+        "SVブラック P615 スタンダードホイールベース"
+      ],
+      "LK934B": [
+        "SE P550e スタンダードホイールベース",
+        "HSE P550e スタンダードホイールベース"
+      ],
+      "LK934BP": [
+        "SV P550e スタンダードホイールベース"
+      ],
+      "LKB3WB": [
+        "HSE D350 ロングホイールベース(ディーゼル)"
+      ],
+      "LKB449E": [
+        "SVビスポーク1858エディション",
+        "SV P615 ロングホイールベース",
+        "SVブラック P615 ロングホイールベース",
+        "SVウルトラ P615 ロングホイールベース"
+      ],
+      "LK9449D": [
+        "55イヤーズエディション",
+        "HSE P530 スタンダードホイールベース"
+      ]
+    }
+  },
+  "porsche-911": {
+    "source": "src/_data/vehicles/porsche-911.json",
+    "codes": "national"
+  },
+  "porsche-macan": {
+    "source": "https://www.goo-net.com/catalog/PORSCHE/MACAN/",
+    "codes": {
+      "J1PT": [
+        "マカン",
+        "マカンT"
+      ],
+      "J1NU": [
+        "マカンS"
+      ],
+      "J1NUA": [
+        "マカンGTS"
+      ],
+      "J1NT": [
+        "マカン",
+        "マカンT"
+      ],
+      "J1M20": [
+        "マカン"
+      ],
+      "J1L29": [
+        "マカンGTS",
+        "マカン ターボ"
+      ]
+    }
+  },
+  "porsche-cayenne": {
+    "source": "https://www.goo-net.com/catalog/PORSCHE/CAYENNE/",
+    "codes": {
+      "E3RK": [
+        "カイエン",
+        "カイエン ブラックエディション"
+      ],
+      "E3RL": [
+        "カイエン E−ハイブリッド",
+        "カイエン E−ハイブリッド ブラックエディション"
+      ],
+      "E3RNA": [
+        "カイエンS E−ハイブリッド",
+        "カイエンS E−ハイブリッド ブラックエディション"
+      ],
+      "E3RM": [
+        "カイエンS"
+      ],
+      "E3PI": [
+        "カイエンGTS"
+      ],
+      "E3RRA": [
+        "カイエン ターボ E−ハイブリッド"
+      ]
+    }
+  },
+  "porsche-panamera": {
+    "source": "https://www.goo-net.com/catalog/PORSCHE/PANAMERA/",
+    "codes": {
+      "G3RA1": [
+        "パナメーラ"
+      ],
+      "G3SB": [
+        "パナメーラ 4 E−ハイブリッド"
+      ],
+      "G3SC": [
+        "パナメーラ 4S E−ハイブリッド"
+      ],
+      "G3SE": [
+        "パナメーラ ターボ E−ハイブリッド"
+      ],
+      "G3SF": [
+        "パナメーラ ターボS E−ハイブリッド"
+      ],
+      "G3SD": [
+        "パナメーラ GTS"
+      ]
+    }
+  },
+  "mercedes-benz-a-class": {
+    "source": "https://www.goo-net.com/catalog/MERCEDES_BENZ/ACLASS/",
+    "codes": {
+      "168032": [
+        "A190 アバンギャルド(ミニバン・ワンボックス)"
+      ],
+      "168033": [
+        "A160(ミニバン・ワンボックス)",
+        "A160リミテッド(ミニバン・ワンボックス)",
+        "A160 エレガンス(ミニバン・ワンボックス)"
+      ],
+      "168133": [
+        "A160L エレガンス(ミニバン・ワンボックス)",
+        "A160 エレガンスロング(ミニバン・ワンボックス)"
+      ],
+      "169032": [
+        "A180(ミニバン・ワンボックス)",
+        "A170(ミニバン・ワンボックス)",
+        "A180 エレガンス(ミニバン・ワンボックス)",
+        "A170 エレガンス(ミニバン・ワンボックス)"
+      ],
+      "169033": [
+        "A200 エレガンス(ミニバン・ワンボックス)"
+      ],
+      "176042": [
+        "A180(ハッチバック)",
+        "A180 スタイル(ハッチバック)",
+        "A180 スポーツ(ハッチバック)",
+        "A180 スタイルプラス(ハッチバック)"
+      ]
+    }
+  },
+  "mercedes-benz-b-class": {
+    "source": "src/_data/vehicles/mercedes-benz-b-class.json",
+    "codes": "national"
+  },
+  "mercedes-benz-cla-class": {
+    "source": "https://www.goo-net.com/catalog/MERCEDES_BENZ/CLACLASS/",
+    "codes": {
+      "117342": [
+        "CLA180",
+        "CLA180 スポーツ",
+        "CLA180 AMGライン",
+        "CLA180 AMG スタイル"
+      ],
+      "117344": [
+        "CLA250",
+        "CLA250 エディション1"
+      ],
+      "117346": [
+        "CLA250 4マチック"
+      ],
+      "117347": [
+        "CLA220 4マチック"
+      ],
+      "117351": [
+        "CLA250シュポルト 4マチック"
+      ],
+      "117352": [
+        "CLA45 AMG 4マチック"
+      ]
+    }
+  },
+  "mercedes-benz-gle": {
+    "source": "https://www.goo-net.com/catalog/MERCEDES_BENZ/GLE/",
+    "codes": {
+      "166024": [
+        "GLE350d 4マチック(ディーゼル)",
+        "GLE350d 4マチック クーペ(ディーゼル)",
+        "GLE350d 4マチックスポーツ(ディーゼル)",
+        "GLE350d 4マチック(本革仕様)(ディーゼル)"
+      ],
+      "167123": [
+        "GLE400d 4マチックスポーツ(ディーゼル)"
+      ],
+      "167133": [
+        "GLE450d 4マチックスポーツ(ディーゼル)"
+      ],
+      "167159": [
+        "GLE450 4マチックスポーツ"
+      ],
+      "167109C": [
+        "GLE300d 4マチック(ディーゼル)"
+      ],
+      "167119C": [
+        "GLE300d 4マチック(ディーゼル)"
+      ]
+    }
+  },
+  "mercedes-benz-s-class": {
+    "source": "src/_data/vehicles/mercedes-benz-s-class.json",
+    "codes": "national"
+  },
+  "mercedes-benz-v-class": {
+    "source": "src/_data/vehicles/mercedes-benz-v-class.json",
+    "codes": "national"
+  },
+  "bmw-1-series": {
+    "source": "src/_data/vehicles/bmw-1-series.json",
+    "codes": "national"
+  },
+  "bmw-2-series": {
+    "source": "src/_data/vehicles/bmw-2-series.json",
+    "codes": "national"
+  },
+  "bmw-4-series": {
+    "source": "https://www.goo-net.com/catalog/BMW/4_SERIES/",
+    "codes": {
+      "12AV20": [
+        "420iグランクーペ(セダン)",
+        "420iグランクーペ Mスポーツ(セダン)"
+      ],
+      "12AW30": [
+        "M440i xDriveグランクーペ(セダン)",
+        "M440i xDriveグランクーペ (セダン)"
+      ],
+      "12AP20": [
+        "420iクーペ(クーペ・スポーツ・スペシャリティ)"
+      ],
+      "4D20": [
+        "420iグランクーペ(セダン)",
+        "420iグランクーペ Mスポーツ(セダン)",
+        "430iグランクーペ Mスポーツ(セダン)",
+        "420iグランクーペ Mスピリット(セダン)"
+      ],
+      "4E30": [
+        "440iグランクーペ Mスポーツ (セダン)",
+        "440iグランクーペ ラグジュアリー (セダン)"
+      ],
+      "4A20": [
+        "420iグランクーペ(セダン)",
+        "420iグランクーペ Mスポーツ(セダン)",
+        "420i xDriveグランクーペ(セダン)",
+        "420iグランクーペ イン スタイル(セダン)"
+      ]
+    }
+  },
+  "bmw-x2": {
+    "source": "https://www.goo-net.com/catalog/BMW/X2/",
+    "codes": {
+      "22GM15": [
+        "sDrive 20i Mスポーツ",
+        "sDrive 20i オリジナル"
+      ],
+      "52GN20": [
+        "xDrive 20d Mスポーツ(ディーゼル)"
+      ],
+      "82GM20": [
+        "M35i xDrive"
+      ],
+      "42GM20": [
+        "xDrive 20i Mスポーツ"
+      ],
+      "YL20": [
+        "xDrive 20d MスポーツX(ディーゼル)"
+      ],
+      "YN20": [
+        "M35i"
+      ]
+    }
+  },
+  "bmw-x5": {
+    "source": "src/_data/vehicles/bmw-x5.json",
+    "codes": "national"
+  },
+  "bmw-z4": {
+    "source": "src/_data/vehicles/bmw-z4.json",
+    "codes": "national"
+  },
+  "audi-a1": {
+    "source": "src/_data/vehicles/audi-a1.json",
+    "codes": "national"
+  },
+  "audi-a4": {
+    "source": "src/_data/vehicles/audi-a4.json",
+    "codes": "national"
+  },
+  "audi-a5": {
+    "source": "src/_data/vehicles/audi-a5.json",
+    "codes": "national"
+  },
+  "audi-a6": {
+    "source": "src/_data/vehicles/audi-a6.json",
+    "codes": "national"
+  },
+  "audi-q2": {
+    "source": "src/_data/vehicles/audi-q2.json",
+    "codes": "national"
+  },
+  "audi-q5": {
+    "source": "src/_data/vehicles/audi-q5.json",
+    "codes": "national"
+  },
+  "audi-q7": {
+    "source": "https://www.goo-net.com/catalog/AUDI/Q7/",
+    "codes": {
+      "4MCVMS": [
+        "50TDIクワトロ(ディーゼル)"
+      ],
+      "4MCVMA": [
+        "ブラックスタイルプラス(ディーゼル)",
+        "50TDIクワトロ Sライン(ディーゼル)"
+      ],
+      "F7DCBA": [
+        "55TFSIクワトロ Sライン"
+      ],
+      "4MDCBS": [
+        "55TFSIクワトロ"
+      ],
+      "4MDCBA": [
+        "55TFSIクワトロ Sライン"
+      ],
+      "4MCYRA": [
+        "アーバンブラック",
+        "ブラックスタイリング",
+        "45 Sラインリミテッド"
+      ]
+    }
+  },
+  "volvo-xc40": {
+    "source": "https://www.goo-net.com/catalog/VOLVO/XC40/",
+    "codes": {
+      "XB420XC": [
+        "T4",
+        "T4 モメンタム",
+        "T4 AWD モメンタム",
+        "T4 AWD Rデザイン"
+      ]
+    }
+  },
+  "volvo-xc60": {
+    "source": "https://www.goo-net.com/catalog/VOLVO/XC60/",
+    "codes": {
+      "UB420XCP": [
+        "T8 ポールスターエンジニアード"
+      ],
+      "UB420XC": [
+        "T5 AWD モメンタム",
+        "T6 AWD Rデザイン",
+        "T5 AWD インスクリプション"
+      ],
+      "UB420XCA": [
+        "T5 AWD モメンタム エアサスペンション装着車"
+      ],
+      "DB420XC": [
+        "T5",
+        "T5 SE",
+        "T5 Rデザイン",
+        "T5 AWD クラシック"
+      ],
+      "DB525XC": [
+        "T5 AWD SE",
+        "T5 AWD Rデザイン"
+      ]
+    }
+  },
+  "volvo-xc90": {
+    "source": "src/_data/vehicles/volvo-xc90.json",
+    "codes": "national"
+  },
+  "volvo-v40": {
+    "source": "src/_data/vehicles/volvo-v40.json",
+    "codes": "national"
+  },
+  "volvo-v60": {
+    "source": "src/_data/vehicles/volvo-v60.json",
+    "codes": "national"
+  },
+  "fiat-500": {
+    "source": "https://www.goo-net.com/catalog/FIAT/500/",
+    "codes": {
+      "31209": [
+        "ペルラ",
+        "カルト",
+        "ペッレ",
+        "パンナ"
+      ],
+      "31212": [
+        "ミモザ",
+        "ルッソ",
+        "ミラー",
+        "プーラ"
+      ],
+      "31214": [
+        "1.4 ポップ",
+        "1.4 スポーツ",
+        "1.4 ラウンジ",
+        "バイ ディーゼル"
+      ]
+    }
+  },
+  "abarth-595": {
+    "source": "src/_data/vehicles/abarth-595.json",
+    "codes": "national"
+  },
+  "renault-kangoo": {
+    "source": "src/_data/vehicles/renault-kangoo.json",
+    "codes": "national"
+  },
+  "peugeot-3008": {
+    "source": "src/_data/vehicles/peugeot-3008.json",
+    "codes": "national"
+  },
+  "tesla-model-3": {
+    "source": "https://www.goo-net.com/catalog/TESLA/MODEL_3/",
+    "codes": {
+      "3L13T": [
+        "RWD",
+        "プレミアム RWD"
+      ],
+      "3L23T": [
+        "プレミアム ロングレンジ AWD",
+        "デュアルモーターAWD ロングレンジ"
+      ],
+      "3L24PT": [
+        "デュアルモーターAWD パフォーマンス"
+      ],
+      "3L13": [
+        "スタンダードレンジプラス"
+      ],
+      "3L23P": [
+        "デュアルモーターAWD パフォーマンス"
+      ]
+    }
+  },
+  "tesla-model-y": {
+    "source": "https://www.goo-net.com/catalog/TESLA/MODEL_Y/",
+    "codes": {
+      "YL1YT": [
+        "RWD",
+        "ベースグレード",
+        "プレミアム RWD"
+      ],
+      "YL3YT": [
+        "L プレミアム",
+        "ローンチシリーズ RWD",
+        "プレミアム ロングレンジ AWD",
+        "デュアルモーターAWD ロングレンジ"
+      ],
+      "YL3YPT": [
+        "パフォーマンス",
+        "デュアルモーターAWD パフォーマンス"
+      ]
+    }
+  }
+}

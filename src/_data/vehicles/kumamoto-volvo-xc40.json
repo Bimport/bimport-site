@@ -1,0 +1,229 @@
+{
+  "slug": "kumamoto-volvo-xc40",
+  "draft": true,
+  "maker": "VOLVO",
+  "makerJa": "ボルボ",
+  "model": "XC40",
+  "nameJa": "ボルボXC40",
+  "seo": {
+    "title": "熊本県のボルボ XC40買取・査定｜LINEで写真査定｜Bimport",
+    "description": "熊本県でボルボ XC40の売却をお考えの方へ。熊本・八代・阿蘇などから、LINEで写真査定をご相談いただけます。ルーフとドア内側の収納を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/volvo-xc40/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volvo-xc40/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volvo-xc40/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "XC40の外観イメージ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/volvo-xc40/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/volvo-xc40/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/volvo-xc40/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/volvo-xc40/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "白壁のショールームに停まる実績車両のボルボXC40",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "熊本県にお住まいのXC40オーナー様へ",
+    "buy": "熊本県の買取・査定",
+    "catch": "熊本で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "選んだ色と収納の工夫まで。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "熊本から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2018,
+    "yearOlderLabel": "2017年以前",
+    "bodyTypes": [
+      {
+        "label": "XB420XC",
+        "value": "XB420XC",
+        "grades": [
+          "T4",
+          "T4 モメンタム",
+          "T4 AWD モメンタム",
+          "T4 AWD Rデザイン"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "VOLVO",
+      "model": "XC40",
+      "year": "2018年",
+      "mileage": "54,552km",
+      "price": 192,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "愛知",
+      "details": [
+        "ERST製ワイドトレッドスペーサー",
+        "ERST製フロアマット",
+        "ブラウンレザーパワーシート",
+        "シートヒーター・ハンドルヒーター",
+        "harman/kardonサウンドシステム",
+        "Apple CarPlay"
+      ],
+      "grade": "T5 AWD インスクリプション",
+      "image": "assets/images/cases/case-volvo-xc40-767.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "ボルボ XC40は仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "パワートレーン",
+        "text": "エンジンや駆動方式の違いを確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "内装・安全装備",
+        "text": "シートや運転支援装備の内容を確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "カラー・ホイール",
+        "text": "カラーやホイールの仕様と状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・補修の状態",
+        "text": "キズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "純正オプションや取り外した部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じXC40でも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>装備や状態を細かく確認する査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "熊本県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "XC40の写真はどこを撮ればいいですか？",
+      "a": "ルーフとドア内側の収納に加え、走行距離がわかるメーターの写真もお願いします。内外装の組み合わせやドア下部の擦れを確認します。また、山道や長距離走行に備えた足回りの点検記録もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "XC40のグレードがわからなくても相談できますか？",
+      "a": "はい、フォームでは「その他・わからない」をお選びください。車検証や車両の写真などをもとに仕様を確認します。"
+    },
+    {
+      "q": "社外パーツやカスタムがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。外装や足回りなどの変更内容と、純正部品が残っているかを確認したうえでご案内します。"
+    },
+    {
+      "q": "年式が古い・走行距離が多いXC40でも相談できますか？",
+      "a": "はい、ご相談いただけます。走行距離や整備履歴、修復歴や不具合を含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのXC40、<br>まずは写真で概算査定。",
+    "lead": "熊本から、まずは写真でご相談。<br>ルーフとドア内側の収納の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "VOLVO XC40",
+    "title": "熊本で、XC40を<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "theme": "okayama-c-class-b",
+  "modelShort": "XC40",
+  "regionalLanding": true,
+  "region": {
+    "name": "熊本県",
+    "short": "熊本",
+    "en": "KUMAMOTO",
+    "cities": "熊本・八代・阿蘇",
+    "note": "山道や長距離走行に備えた足回りの点検記録",
+    "art": "assets/images/c-class-regions/kumamoto.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "熊本県の黒いお城と湧き水のイラスト"
+  },
+  "casesIntro": "掲載しているのは愛知での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

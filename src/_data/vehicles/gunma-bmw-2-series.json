@@ -1,0 +1,267 @@
+{
+  "slug": "gunma-bmw-2-series",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "2 SERIES",
+  "modelShort": "2シリーズ",
+  "nameJa": "2シリーズ",
+  "seo": {
+    "title": "群馬県のBMW 2シリーズ買取・査定｜LINEで写真査定｜Bimport",
+    "description": "群馬県でBMW 2シリーズの売却をお考えの方へ。前橋・高崎・太田などから、LINEで写真査定をご相談いただけます。ドアの数がわかる側面を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-2-series/hero-1672.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-2-series/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-2-series/hero-1672.webp",
+          "width": 1672
+        }
+      ],
+      "alt": "海沿いの道を走る紺色のBMW 2シリーズ グランクーペ",
+      "width": 1672,
+      "height": 941,
+      "position": "40% 60%",
+      "positionPc": "45% 58%"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/bmw-2-series/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-2-series/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/bmw-2-series/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まる白のBMW 2シリーズ クーペ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/bmw-2-series/hero-1672.jpg"
+    }
+  },
+  "hero": {
+    "label": "群馬県にお住まいの2シリーズオーナー様へ",
+    "buy": "群馬県の買取・査定",
+    "catch": "群馬で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "あなたに合う形を選んだ一台。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "群馬から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "G42",
+        "label": "G42",
+        "grades": [
+          "220i",
+          "M240i xDrive",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F22/F23",
+        "label": "F22/F23",
+        "grades": [
+          "218i",
+          "220i",
+          "M235i",
+          "M240i",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F44",
+        "label": "F44",
+        "grades": [
+          "218i",
+          "218d",
+          "M235i xDrive",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "U06",
+        "label": "U06",
+        "grades": [
+          "218i",
+          "218d",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "F45/F46",
+        "label": "F45/F46",
+        "grades": [
+          "218i",
+          "218d",
+          "220i",
+          "225i xDrive",
+          "225xe",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2014,
+    "yearOlderLabel": "2013年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-bmw-2-series-220i.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "BMW",
+      "model": "2シリーズ",
+      "grade": "220i クーペ スポーツ",
+      "year": "2015年",
+      "mileage": "77,906km",
+      "price": "25",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "愛知",
+      "details": [
+        "電動シート",
+        "モニター画面割れ",
+        "ホイール傷"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "型式・グレード・装備で価値が変わる2シリーズ。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "model-code",
+        "title": "型式・ボディ",
+        "text": "クーペ・グランクーペ・アクティブツアラーなど型式ごとの相場を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "MODEL CODE"
+      },
+      {
+        "key": "grade",
+        "title": "グレード",
+        "text": "218i・220i・M240i・M2など仕様の違いを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "drive",
+        "title": "駆動・パワートレイン",
+        "text": "xDriveの有無やディーゼル・PHEVなどの違いを確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "xDRIVE"
+      },
+      {
+        "key": "m-sport",
+        "title": "Mスポーツ",
+        "text": "Mスポーツなどの内外装パッケージを確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "safety",
+        "title": "運転支援・安全装備",
+        "text": "ドライビング・アシストなどの装備を確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション",
+        "text": "電動シート・レザーシート・純正ホイールなどを確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じ2シリーズでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>2シリーズに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "群馬県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "2シリーズの写真はどこを撮ればいいですか？",
+      "a": "ドアの数がわかる側面に加え、走行距離がわかるメーターの写真もお願いします。クーペやツアラーなどの違いを確認するため後ろ姿もお願いします。また、冬用タイヤの有無や、足回りのメンテナンス歴もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "アクティブツアラーやグランツアラーも査定できますか？",
+      "a": "はい、ご相談いただけます。クーペ以外のボディも、年式や仕様を確認したうえで査定します。"
+    },
+    {
+      "q": "M2やM240iなどのモデルは査定額に影響しますか？",
+      "a": "グレードや装備の内容によっては評価の対象になります。どの程度影響するかは、車両の状態や相場によって異なるため、実際の内容を確認したうえでご案内します。"
+    },
+    {
+      "q": "整備記録簿がなくても査定できますか？",
+      "a": "はい、ご相談いただけます。記録簿の有無も含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの2シリーズ、<br>まずは写真で概算査定。",
+    "lead": "群馬から、まずは写真でご相談。<br>ドアの数がわかる側面の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW 2 SERIES",
+    "title": "群馬で、2シリーズを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "群馬県",
+    "short": "群馬",
+    "en": "GUNMA",
+    "cities": "前橋・高崎・太田",
+    "note": "冬用タイヤの有無や、足回りのメンテナンス歴",
+    "art": "assets/images/c-class-regions/gunma.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "群馬県のだるまと温泉のイラスト"
+  },
+  "casesIntro": "掲載しているのは愛知での買取事例です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

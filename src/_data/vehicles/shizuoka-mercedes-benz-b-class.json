@@ -1,0 +1,208 @@
+{
+  "slug": "shizuoka-mercedes-benz-b-class",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "MERCEDES-BENZ",
+  "makerJa": "メルセデス・ベンツ",
+  "model": "B-CLASS",
+  "modelShort": "Bクラス",
+  "nameJa": "メルセデス・ベンツ Bクラス",
+  "seo": {
+    "title": "静岡県のベンツ Bクラス買取・査定｜LINEで写真査定｜Bimport",
+    "description": "静岡県でベンツ Bクラスの売却をお考えの方へ。静岡・浜松・沼津などから、LINEで写真査定をご相談いただけます。後席の足元と荷室を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/mercedes-benz-b-class/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-b-class/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mercedes-benz-b-class/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "メルセデス・ベンツ BクラスのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/mercedes-benz-b-class/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-b-class/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mercedes-benz-b-class/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "メルセデス・ベンツ BクラスのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/mercedes-benz-b-class/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "静岡県にお住まいのBクラスオーナー様へ",
+    "buy": "静岡県の買取・査定",
+    "catch": "静岡で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "使いやすさを選んだ一台に。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "静岡から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "W247",
+        "label": "W247",
+        "grades": [
+          "B 180 Urban Stars",
+          "B 200 d Urban Stars",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2006,
+    "yearOlderLabel": "2005年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するBクラスの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "Bクラスは、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式とエンジンの確認",
+        "text": "型式とモデル年を照合し、ガソリン・ディーゼルなどの仕様を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "シートと荷室の使われ方",
+        "text": "シートや荷室、ドアまわりのキズ・損傷と使用状態を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "装備と整備履歴",
+        "text": "運転支援や純正ナビなどの装備、警告表示と整備・修理の記録を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "静岡県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "Bクラスの写真はどこを撮ればいいですか？",
+      "a": "後席の足元と荷室に加え、走行距離がわかるメーターの写真もお願いします。シート背面の擦れや荷室カバーの有無もお知らせください。また、高速道路で付きやすいフロントの飛び石傷やガラスの補修歴もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "W247は車検証のどこで確認できますか？",
+      "a": "W247は通称型式です。車検証には「5AA-247084」などと記載されます。判別できなければ「わからない」で大丈夫です。"
+    },
+    {
+      "q": "旧型や以前のグレードも相談できますか？",
+      "a": "はい。表にない型式や仕様は「わからない」「その他・わからない」を選び、車検証やお車の写真をご用意ください。"
+    },
+    {
+      "q": "荷室やシートに損傷があっても相談できますか？",
+      "a": "はい。損傷の箇所が分かる写真と、気になる作動や症状をお知らせください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">Bクラス</span>、<br>まずは写真で概算査定。",
+    "lead": "静岡から、まずは写真でご相談。<br>後席の足元と荷室の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MERCEDES-BENZ B-CLASS",
+    "title": "静岡で、Bクラスを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "静岡県",
+    "short": "静岡",
+    "en": "SHIZUOKA",
+    "cities": "静岡・浜松・沼津",
+    "note": "高速道路で付きやすいフロントの飛び石傷やガラスの補修歴",
+    "art": "assets/images/c-class-regions/shizuoka.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "静岡県の富士山とお茶のイラスト"
+  }
+}

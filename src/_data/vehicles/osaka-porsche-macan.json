@@ -1,0 +1,353 @@
+{
+  "slug": "osaka-porsche-macan",
+  "draft": true,
+  "maker": "PORSCHE",
+  "makerJa": "ポルシェ",
+  "model": "MACAN",
+  "nameJa": "ポルシェマカン",
+  "seo": {
+    "title": "大阪府のポルシェ マカン買取・査定｜LINEで写真査定｜Bimport",
+    "description": "大阪府でポルシェ マカンの売却をお考えの方へ。大阪・堺・吹田などから、LINEで写真査定をご相談いただけます。ホイールとブレーキ周辺を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/porsche-macan/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/porsche-macan/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/porsche-macan/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "マカンの外観イメージ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/porsche-macan/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/porsche-macan/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/porsche-macan/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/porsche-macan/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "白壁のショールームに停まる実績車両のポルシェマカン",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "大阪府にお住まいのマカンオーナー様へ",
+    "buy": "大阪府の買取・査定",
+    "catch": "大阪で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "お気に入りの走りを次の人へ。<br>お住まいの地域からご相談ください。",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "大阪から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2014,
+    "yearOlderLabel": "2013年以前",
+    "bodyTypes": [
+      {
+        "label": "J1PT",
+        "value": "J1PT",
+        "grades": [
+          "マカン",
+          "マカンT"
+        ]
+      },
+      {
+        "label": "J1NU",
+        "value": "J1NU",
+        "grades": [
+          "マカンS"
+        ]
+      },
+      {
+        "label": "J1NUA",
+        "value": "J1NUA",
+        "grades": [
+          "マカンGTS"
+        ]
+      },
+      {
+        "label": "J1NT",
+        "value": "J1NT",
+        "grades": [
+          "マカン",
+          "マカンT"
+        ]
+      },
+      {
+        "label": "J1M20",
+        "value": "J1M20",
+        "grades": [
+          "マカン"
+        ]
+      },
+      {
+        "label": "J1L29",
+        "value": "J1L29",
+        "grades": [
+          "マカンGTS",
+          "マカン ターボ"
+        ]
+      },
+      {
+        "label": "わからない",
+        "value": "unknown",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "PORSCHE",
+      "model": "マカン",
+      "year": "2022年",
+      "mileage": "3,500km",
+      "price": 1035,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "大阪",
+      "details": [
+        "ワンオーナー",
+        "スポーツクロノパッケージ",
+        "スポーツエグゾーストシステム",
+        "パノラマサンルーフ",
+        "ハーフレザーシート",
+        "シートヒーター",
+        "21インチAW"
+      ],
+      "grade": "マカンGTS",
+      "image": "assets/images/cases/case-porsche-macan-219.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "PORSCHE",
+      "model": "マカン",
+      "year": "2024年",
+      "mileage": "8,621km",
+      "price": 910,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "茨城",
+      "details": [
+        "クレヨンカラー",
+        "スポーツクロノ",
+        "パノラマサンルーフ",
+        "純正21インチターボAW",
+        "エクステンデッドレザーPKG",
+        "アクティブエアサスペンション"
+      ],
+      "grade": "マカンS",
+      "image": "assets/images/cases/case-porsche-macan-63.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "PORSCHE",
+      "model": "マカン",
+      "year": "2024年",
+      "mileage": "8,255km",
+      "price": 855,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年8月",
+      "area": "山口",
+      "details": [
+        "ワンオーナー",
+        "パノラマルーフ",
+        "スポーツクロノ",
+        "スポーツエグゾースト",
+        "ステアリングヒーター",
+        "シートヒーター&ベンチレーション",
+        "メモリー付14way電動シート"
+      ],
+      "grade": "マカンT",
+      "image": "assets/images/cases/case-porsche-macan-368.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "PORSCHE",
+      "model": "マカン",
+      "year": "2015年",
+      "mileage": "94,123km",
+      "price": 45,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "埼玉",
+      "details": [
+        "空気圧ランプ点滅",
+        "ハンドルハゲ",
+        "シート切れ",
+        "天張りたるみ",
+        "ドアミラーキズ"
+      ],
+      "grade": "マカン",
+      "image": "assets/images/cases/case-porsche-macan-517.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    },
+    {
+      "maker": "PORSCHE",
+      "model": "マカン",
+      "year": "2023年",
+      "mileage": "29,710km",
+      "price": 760,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "大分",
+      "details": [
+        "スポーツクロノ・スポーツエグゾースト",
+        "レザーPKG",
+        "ブルメスターサラウンドサウンド",
+        "エアサスペンション・パノラマルーフ",
+        "純正20インチAW",
+        "メモリーPKG付コンフォートシート"
+      ],
+      "grade": "マカンS",
+      "image": "assets/images/cases/case-porsche-macan-903.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "ポルシェ マカンは仕様・装備・状態で価値が変わる車。<br>一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "年式・パワートレーン",
+        "text": "モデル年とエンジン、駆動方式を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "グレード・装備",
+        "text": "専用の内外装やオプションを照合",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "足回り・補修",
+        "text": "ホイールや足回り、補修の状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・補修の状態",
+        "text": "キズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "純正オプションや取り外した部品の有無を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じマカンでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>装備や状態を細かく確認する査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "大阪府からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "マカンの写真はどこを撮ればいいですか？",
+      "a": "ホイールとブレーキ周辺に加え、走行距離がわかるメーターの写真もお願いします。ホイールのサイズやキャリパーの仕様、リムの傷を確認します。また、駐車時に付いたバンパーの擦り傷や駐車支援装備の内容もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "車検証の型式でハイフンの後ろにある英数字を選んでください。掲載している型式は一部です。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "マカンのグレードがわからなくても相談できますか？",
+      "a": "はい、フォームでは「その他・わからない」をお選びください。車検証や車両の写真などをもとに仕様を確認します。"
+    },
+    {
+      "q": "社外パーツやカスタムがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。外装や足回りなどの変更内容と、純正部品が残っているかを確認したうえでご案内します。"
+    },
+    {
+      "q": "年式が古い・走行距離が多いマカンでも相談できますか？",
+      "a": "はい、ご相談いただけます。走行距離や整備履歴、修復歴や不具合を含めて車両の状態を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのマカン、<br>まずは写真で概算査定。",
+    "lead": "大阪から、まずは写真でご相談。<br>ホイールとブレーキ周辺の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "PORSCHE MACAN",
+    "title": "大阪で、マカンを<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。"
+  },
+  "theme": "okayama-c-class-b",
+  "modelShort": "マカン",
+  "regionalLanding": true,
+  "region": {
+    "name": "大阪府",
+    "short": "大阪",
+    "en": "OSAKA",
+    "cities": "大阪・堺・吹田",
+    "note": "駐車時に付いたバンパーの擦り傷や駐車支援装備の内容",
+    "art": "assets/images/c-class-regions/osaka.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "大阪府のたこ焼きとお城のイラスト"
+  },
+  "casesIntro": "大阪府でのマカンGTSの買取事例です。他地域の事例もあわせて掲載しています。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

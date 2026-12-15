@@ -1,0 +1,216 @@
+{
+  "slug": "miyazaki-audi-a4",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "AUDI",
+  "makerJa": "アウディ",
+  "model": "A4",
+  "modelShort": "A4",
+  "nameJa": "アウディ A4",
+  "seo": {
+    "title": "宮崎県のアウディ A4買取・査定｜LINEで写真査定｜Bimport",
+    "description": "宮崎県でアウディ A4の売却をお考えの方へ。宮崎・都城・延岡などから、LINEで写真査定をご相談いただけます。荷室と車体側面を確認し、現車確認の日程や場所は個別にご案内します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/audi-a4/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-a4/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-a4/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アウディ A4のAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/audi-a4/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-a4/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-a4/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "アウディ A4のAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/audi-a4/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "宮崎県にお住まいのA4オーナー様へ",
+    "buy": "宮崎県の買取・査定",
+    "catch": "宮崎で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "毎日の道をともにした一台。<br>お住まいの地域からご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "宮崎から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "8W",
+        "label": "8W",
+        "grades": [
+          "35 TFSI",
+          "35 TFSI advanced",
+          "35 TFSI S line",
+          "45 TFSI quattro advanced",
+          "45 TFSI quattro S line",
+          "限定車・特別仕様車"
+        ]
+      },
+      {
+        "value": "8K",
+        "label": "8K",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1995,
+    "yearOlderLabel": "1994年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するA4の買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "A4は、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "ボディとモデル年",
+        "text": "セダンやAvantなどのボディ、世代とモデル年を照合します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "エンジンと駆動方式",
+        "text": "エンジンやquattroの有無、車検証に記載された仕様を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "純正装備と整備履歴",
+        "text": "運転支援やシート、オーディオなどの装備と整備・修理の記録を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "宮崎県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "A4の写真はどこを撮ればいいですか？",
+      "a": "荷室と車体側面に加え、走行距離がわかるメーターの写真もお願いします。セダンとアバントの形状や荷室内の使用感を確認します。また、日差しを受けやすいボンネットやルーフの塗装状態もわかる範囲でお知らせください。"
+    },
+    {
+      "q": "車検証の型式が選択肢にありません。",
+      "a": "フォームには通称型式を掲載しています。車検証の表記と異なる場合や、お車に該当する選択肢がない場合は「わからない」をお選びください。"
+    },
+    {
+      "q": "Avantも同じページで相談できますか？",
+      "a": "はい。通常のセダンとAvantをこのページで受け付けます。車検証と車両写真からボディを確認します。"
+    },
+    {
+      "q": "S4やRS4もA4と同じ扱いですか？",
+      "a": "別モデルとして確認します。S4・RS4はLINEから車両情報をお知らせください。"
+    },
+    {
+      "q": "旧型やディーゼルのグレードが選択肢にありません。",
+      "a": "「その他・わからない」を選んでください。車検証や整備記録から仕様を照合します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">A4</span>、<br>まずは写真で概算査定。",
+    "lead": "宮崎から、まずは写真でご相談。<br>荷室と車体側面の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "AUDI A4",
+    "title": "宮崎で、A4を<br>気持ちよく手放すために。",
+    "lead": "売却未定でもOK。<br>まずは車両情報と写真からご相談ください。"
+  },
+  "regionalLanding": true,
+  "region": {
+    "name": "宮崎県",
+    "short": "宮崎",
+    "en": "MIYAZAKI",
+    "cities": "宮崎・都城・延岡",
+    "note": "日差しを受けやすいボンネットやルーフの塗装状態",
+    "art": "assets/images/c-class-regions/miyazaki.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "宮崎県のマンゴーとヤシの木のイラスト"
+  }
+}
