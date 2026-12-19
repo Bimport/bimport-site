@@ -8,6 +8,8 @@
  */
 const fs = require("fs");
 const path = require("path");
+const pageSchema = require("../../lib/vehicle-page-schema.cjs");
+const site = require("./site.json");
 
 const VEHICLE_DIR = path.join(__dirname, "vehicles");
 const REQUIRED = ["slug", "maker", "makerJa", "model", "nameJa", "seo.title", "seo.description", "form.gradeFallback", "form.yearFrom"];
@@ -39,6 +41,8 @@ module.exports = function () {
       }
       if (slugs.has(v.slug)) throw new Error(`[vehiclePages] slug "${v.slug}" が重複しています`);
       slugs.add(v.slug);
+      const serialized = pageSchema(v, site);
+      if (serialized) v.pageStructuredData = serialized;
       return v;
     })
     .filter((v) => preview || !v.draft);
