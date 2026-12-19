@@ -20,9 +20,16 @@
       <p class="lp-final__label">{{ fin.label or (v.maker + " " + v.model) }}</p>
       <h2 class="lp-final__title">{% if fin.title %}{{ fin.title | safe }}{% else %}今の{{ v.nameJa }}、<br>いくらになる？{% endif %}</h2>
       <p class="lp-final__lead">{{ (fin.lead or "売却未定でもOK。<br>まずは概算価格だけでもお気軽に。") | safe }}</p>
-      <div class="lp-final__actions">
+      {% if v.hero.regionalIllustration %}<div class="regional-final-row">
+      {% endif %}<div class="lp-final__actions">
         <a class="lp-btn lp-btn--gold lp-btn--lg lp-btn--next" href="#estimate" data-cta="final">{{ fin.formText or "60秒で概算査定" }}</a>
         <a class="lp-btn lp-btn--line-outline" href="{{ site.lineUrl }}" data-cta="final" data-cta-type="line">{{ lineMark() }}{{ fin.lineText or "LINEで写真査定" }}</a>
-      </div>
+      </div>{% if v.hero.regionalIllustration %}
+        {% if v.region %}
+        <img class="regional-final-art" src="../{{ v.region.art }}" width="{{ v.region.width }}" height="{{ v.region.height }}" alt="{{ v.region.alt }}" loading="lazy" decoding="async">
+        {% else %}
+        <img class="regional-final-art" src="../assets/images/okayama-region/momotaro-peach-glossy.png" width="640" height="427" alt="大きな桃と、つるんと丸い桃太郎のイラスト" loading="lazy" decoding="async">
+        {% endif %}
+      </div>{% endif %}
     </div>
   </section>
