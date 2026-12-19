@@ -109,7 +109,7 @@
   },
   {
     "slug": "alfa-romeo-stelvio-q4-veloce-2021",
-    "draft": true,
+    "draft": false,
     "vehicleSlug": "alfa-romeo-stelvio",
     "caseIndex": 0,
     "title": "ステルヴィオの買取事例｜2021年Q4ヴェローチェ・14,293km｜Bimport",
@@ -137,6 +137,10 @@
       "現車の装備と作動状態、交換部品の情報",
       "点検・修理の記録や、気になる警告表示・症状"
     ],
-    "sourceCaseSHA256": "dd9155fe763b853e98246c43bbf07cf67d6aa3c3284725679803d6dfcf0533a8"
+    "sourceCaseSHA256": "dd9155fe763b853e98246c43bbf07cf67d6aa3c3284725679803d6dfcf0533a8",
+    "publishedOn": "2026-12-19",
+    "sitemap": {
+      "lastmod": "2026-12-19"
+    }
   }
 ]

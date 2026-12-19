@@ -160,3 +160,5 @@ GitHub に push 済みのブランチ（未マージ・`draft: true`）：
 2026-11-28：第29弾100車種の下書き制作を再開。最新main f7c388c8を取り込んだcodex/import-lp-batch29で作業し、元作業場所の未コミット3ファイルを保全。全件draft:true・実績未掲載版。今回の依頼は下書き制作であり、公開・実送信・インデックス申請は行わない。対象・確認資料はdocs/vehicle-research/popular-import-batch29-2026-11-28.md。容量は完成時に実測し、公開前に1GB目安に対する余裕を再確認する。
 
 2026-11-29: Batch29 100 LPs approved for publication by user. Preserve previous unpublished drafts. Add published URLs to existing indexing queue after deployment verification.
+
+2026-12-19公開承認：M3・ステルヴィオのSEO説明/FAQとページ構造化データ、既存ステルヴィオ実績1件の解説、ガイド導線を公開対象へ変更。2件のoverrideは本体へ選択反映して削除し、実績・写真・フォーム・既存FAQを保持。既存3解説の公開日は保持。公開後はmainを正とする。次3車種の原稿・将来のEQE解説は今回対象外。詳細はdocs/search-intent-drafts-2026-12-19.md。

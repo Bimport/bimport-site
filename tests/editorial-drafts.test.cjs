@@ -12,11 +12,12 @@ function inMode(preview, callback) {
   try { return callback(); } finally { if (before === undefined) delete process.env.LP_PREVIEW; else process.env.LP_PREVIEW = before; }
 }
 
-test('approved case explanations produce exactly three indexable production pages', () => {
+test('approved case explanations produce exactly four approved indexable production pages', () => {
   const published = stories.filter(s => !s.draft);
-  assert.equal(published.length, 3);
+  assert.equal(published.length, 4);
   assert(published.every(s => s.draft === false));
-  inMode(false, () => assert.equal(pages().length, 3));
+  assert.deepEqual(published.map(s => s.slug).sort(), ['alfa-romeo-stelvio-q4-veloce-2021', 'audi-a7-s-line-2018', 'bmw-m3-manual-2010', 'tesla-model-3-2021']);
+  inMode(false, () => assert.equal(pages().length, 4));
   for (const story of published) {
     const dom = new JSDOM(fs.readFileSync(path.join(root, 'dist/stories', story.slug, 'index.html'), 'utf8'));
     try {
@@ -48,8 +49,8 @@ test('historical case metadata uses fixed publication dates without becoming a c
       const data = JSON.parse(story.pageData), crumbs = JSON.parse(story.breadcrumbData);
       assert.equal(data['@type'], 'WebPage');
       assert.equal(data.isBasedOn, `https://bimport.jp/${story.vehicleSlug}/#cases`);
-      assert.equal(data.datePublished, story.draft ? undefined : '2026-12-15');
-      assert.equal(data.dateModified, story.draft ? undefined : '2026-12-15');
+      assert.equal(data.datePublished, story.draft ? undefined : story.publishedOn);
+      assert.equal(data.dateModified, story.draft ? undefined : story.sitemap.lastmod);
       for (const key of ['offers', 'aggregateRating', 'review', 'price']) assert.equal(data[key], undefined);
       assert.equal(crumbs.itemListElement.at(-1).item, story.url);
     }
@@ -60,7 +61,7 @@ test('approved model links target published explanations and leave unrelated dra
   for (const slug of ['bmw-m3', 'tesla-model-3', 'audi-a7', 'alfa-romeo-stelvio']) {
     const base = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/vehicles', slug + '.json')));
     assert.equal(base.draft, false);
-    assert.equal(base.sitemap.lastmod, '2026-12-15');
+    assert.equal(base.sitemap.lastmod, ['bmw-m3', 'alfa-romeo-stelvio'].includes(slug) ? '2026-12-19' : '2026-12-15');
     assert(base.readingLinks.length > 0);
     const revisionFile = path.join(root, 'src/_data/vehicleDraftOverrides', slug + '.json');
     if (fs.existsSync(revisionFile)) {
@@ -72,7 +73,7 @@ test('approved model links target published explanations and leave unrelated dra
   assert.equal(fs.existsSync(path.join(root, 'dist/audi-a3-form-review/index.html')), false);
 });
 
-test('the production guide and sitemap expose the three public explanations', () => {
+test('the production guide and sitemap expose the four approved public explanations', () => {
   const dom = new JSDOM(fs.readFileSync(path.join(root, 'dist/guides/okayama-import-car-selling/index.html'), 'utf8'));
   try {
     assert.equal(dom.window.document.querySelector('meta[name="robots"]'), null);
@@ -125,13 +126,13 @@ test('case explanation visible dates follow the explicit record rather than a fi
   const template = fs.readFileSync(path.join(root, 'src/case-study.njk'), 'utf8').split('---').slice(2).join('---');
   const site = require('../src/_data/site.json');
   const source = inMode(true, () => pages().find(s => s.vehicleSlug === 'alfa-romeo-stelvio'));
-  // In-memory future publication fixture, not activation of this draft.
+  // Explicit date fixture rendered through the real shared template.
   const html = env.renderString(template, { story: { ...source, draft: false, publishedOn: '2026-12-19', publishedLabel: '2026年12月19日' }, site });
   const dom = new JSDOM(html);
   try {
     assert.equal(dom.window.document.querySelector('time').dateTime, '2026-12-19');
     assert.equal(dom.window.document.querySelector('time').textContent, '2026年12月19日');
     assert(!dom.window.document.querySelector('meta[name="robots"]'));
-    inMode(false, () => assert(pages().every(s => s.publishedLabel === '2026年12月15日')));
+    inMode(false, () => { for (const s of pages()) assert.equal(s.publishedLabel, s.vehicleSlug === 'alfa-romeo-stelvio' ? '2026年12月19日' : '2026年12月15日'); });
   } finally { dom.window.close(); }
 });
