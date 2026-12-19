@@ -76,8 +76,9 @@ test('guide: fixed truthful dates agree in visible text, WebPage data and sitema
     const doc = dom.window.document;
     const data = JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
     assert.equal(data.datePublished, '2026-12-14');
-    assert.equal(data.dateModified, '2026-12-15');
-    assert.deepEqual([...doc.querySelectorAll('time')].map(el => el.dateTime), ['2026-12-15']);
+    assert.equal(data.dateModified, '2026-12-19');
+    assert.deepEqual([...doc.querySelectorAll('time')].map(el => el.dateTime), ['2026-12-19']);
+    assert.equal(doc.querySelector('time').textContent, '2026年12月19日');
     const xml = new JSDOM(read('dist/sitemap.xml'), { contentType: 'text/xml' });
     try {
       const urls = [...xml.window.document.querySelectorAll('url')];
@@ -91,7 +92,7 @@ test('guide: fixed truthful dates agree in visible text, WebPage data and sitema
       // These four existing LPs were updated again with the approved editorial release.
       for (const model of ['bmw-m3', 'tesla-model-3', 'alfa-romeo-stelvio', 'audi-a7']) {
         const row = urls.find(el => el.querySelector('loc').textContent === `https://bimport.jp/${model}/`);
-        assert.equal(row.querySelector('lastmod').textContent, '2026-12-15');
+        assert.equal(row.querySelector('lastmod').textContent, ['bmw-m3', 'alfa-romeo-stelvio'].includes(model) ? '2026-12-19' : '2026-12-15');
       }
     } finally { xml.window.close(); }
   } finally { dom.window.close(); }

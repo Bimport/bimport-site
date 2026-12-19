@@ -28,7 +28,8 @@
 <meta property="og:image" content="{{ site.siteUrl }}/{{ ogImage }}">
 {%- endif %}
 <meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image">{% if v.pageStructuredData %}
+<script type="application/ld+json">{{ v.pageStructuredData | safe }}</script>{% endif %}
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
