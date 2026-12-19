@@ -13,10 +13,11 @@ function inMode(preview, callback) {
 }
 
 test('approved case explanations produce exactly three indexable production pages', () => {
-  assert.equal(stories.length, 3);
-  assert(stories.every(s => s.draft === false));
+  const published = stories.filter(s => !s.draft);
+  assert.equal(published.length, 3);
+  assert(published.every(s => s.draft === false));
   inMode(false, () => assert.equal(pages().length, 3));
-  for (const story of stories) {
+  for (const story of published) {
     const dom = new JSDOM(fs.readFileSync(path.join(root, 'dist/stories', story.slug, 'index.html'), 'utf8'));
     try {
       assert.equal(dom.window.document.querySelector('meta[name="robots"]'), null);
@@ -29,7 +30,7 @@ test('approved case explanations produce exactly three indexable production page
 test('each explanation retains the complete original public case, including condition and missing accessories', () => {
   inMode(true, () => {
     const actual = pages();
-    assert.equal(actual.length, 3);
+    assert.equal(actual.length, stories.length);
     for (const story of actual) {
       const original = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/vehicles', story.vehicleSlug + '.json'))).cases[story.caseIndex];
       assert.deepEqual(story.record, original);
@@ -47,8 +48,8 @@ test('historical case metadata uses fixed publication dates without becoming a c
       const data = JSON.parse(story.pageData), crumbs = JSON.parse(story.breadcrumbData);
       assert.equal(data['@type'], 'WebPage');
       assert.equal(data.isBasedOn, `https://bimport.jp/${story.vehicleSlug}/#cases`);
-      assert.equal(data.datePublished, '2026-12-15');
-      assert.equal(data.dateModified, '2026-12-15');
+      assert.equal(data.datePublished, story.draft ? undefined : '2026-12-15');
+      assert.equal(data.dateModified, story.draft ? undefined : '2026-12-15');
       for (const key of ['offers', 'aggregateRating', 'review', 'price']) assert.equal(data[key], undefined);
       assert.equal(crumbs.itemListElement.at(-1).item, story.url);
     }
@@ -61,7 +62,12 @@ test('approved model links target published explanations and leave unrelated dra
     assert.equal(base.draft, false);
     assert.equal(base.sitemap.lastmod, '2026-12-15');
     assert(base.readingLinks.length > 0);
-    assert.equal(fs.existsSync(path.join(root, 'src/_data/vehicleDraftOverrides', slug + '.json')), false);
+    const revisionFile = path.join(root, 'src/_data/vehicleDraftOverrides', slug + '.json');
+    if (fs.existsSync(revisionFile)) {
+      const revision = JSON.parse(fs.readFileSync(revisionFile));
+      assert.equal(revision.draft, true);
+      for (const key of ['cases', 'form', 'images', 'sitemap']) assert.deepEqual(revision[key], base[key]);
+    }
   }
   assert.equal(fs.existsSync(path.join(root, 'dist/audi-a3-form-review/index.html')), false);
 });
@@ -72,9 +78,14 @@ test('the production guide and sitemap expose the three public explanations', ()
     assert.equal(dom.window.document.querySelector('meta[name="robots"]'), null);
     assert(dom.window.document.querySelector('#stories'));
     const sitemap = fs.readFileSync(path.join(root, 'dist/sitemap.xml'), 'utf8');
-    for (const story of stories) {
+    for (const story of stories.filter(s => !s.draft)) {
       assert(dom.window.document.querySelector(`a[href="../../stories/${story.slug}/"]`));
       assert(sitemap.includes(`https://bimport.jp/stories/${story.slug}/`));
+    }
+    for (const story of stories.filter(s => s.draft)) {
+      assert.equal(dom.window.document.querySelector(`a[href="../../stories/${story.slug}/"]`), null);
+      assert.equal(sitemap.includes(`https://bimport.jp/stories/${story.slug}/`), false);
+      assert.equal(fs.existsSync(path.join(root, 'dist/stories', story.slug, 'index.html')), false);
     }
   } finally { dom.window.close(); }
 });
@@ -104,5 +115,23 @@ test('a rendered publication candidate records bounded consultation clicks and n
     assert.equal(config.page_location, `https://bimport.jp/stories/${story.slug}/`);
     const sent = JSON.stringify(calls);
     for (const value of ['PRIVATE-DRAFT', '09000000000', '#private']) assert.equal(sent.includes(value), false);
+  } finally { dom.window.close(); }
+});
+
+
+test('case explanation visible dates follow the explicit record rather than a fixed old publication day', () => {
+  const nunjucks = require('nunjucks');
+  const env = nunjucks.configure(path.join(root, 'src/_includes'), { autoescape: false });
+  const template = fs.readFileSync(path.join(root, 'src/case-study.njk'), 'utf8').split('---').slice(2).join('---');
+  const site = require('../src/_data/site.json');
+  const source = inMode(true, () => pages().find(s => s.vehicleSlug === 'alfa-romeo-stelvio'));
+  // In-memory future publication fixture, not activation of this draft.
+  const html = env.renderString(template, { story: { ...source, draft: false, publishedOn: '2026-12-19', publishedLabel: '2026年12月19日' }, site });
+  const dom = new JSDOM(html);
+  try {
+    assert.equal(dom.window.document.querySelector('time').dateTime, '2026-12-19');
+    assert.equal(dom.window.document.querySelector('time').textContent, '2026年12月19日');
+    assert(!dom.window.document.querySelector('meta[name="robots"]'));
+    inMode(false, () => assert(pages().every(s => s.publishedLabel === '2026年12月15日')));
   } finally { dom.window.close(); }
 });

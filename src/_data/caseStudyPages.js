@@ -19,6 +19,7 @@ module.exports = () => definitions
     if (!story.draft && (!/^\d{4}-\d{2}-\d{2}$/.test(story.publishedOn || '') || !/^\d{4}-\d{2}-\d{2}$/.test(story.sitemap?.lastmod || ''))) throw new Error('Published case explanation requires explicit publication dates: ' + story.slug);
     const url = site.siteUrl + '/stories/' + story.slug + '/';
     return { ...story, vehicle, record, sourceCaseSHA256, url,
+      publishedLabel: !story.draft ? story.publishedOn.split('-').map(Number).map((v, i) => v + ['年', '月', '日'][i]).join('') : undefined,
       pageData: safeJSON({ '@context': 'https://schema.org', '@type': 'WebPage', name: story.title, url, inLanguage: 'ja',
         isBasedOn: site.siteUrl + '/' + vehicle.slug + '/#cases',
         ...(!story.draft ? { datePublished: story.publishedOn, dateModified: story.sitemap.lastmod } : {}),
