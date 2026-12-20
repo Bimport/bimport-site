@@ -17,3 +17,11 @@
 3. 本番は検証用と別の配信設定を使う。最新mainから再ビルドし、cloudflare/_redirects のみを含める。preview-headers や noindex を本番に載せない。bimport.jp と www の転送、正規URL、404、画像、サイトマップ、計測、フォームを確認する。テスト送信は既定の個人宛て専用手順に限る。
 4. 障害時はWorkersの割り当てを外し、Cloudflare上で退避済みのGitHub Pages向けレコードを復元する。旧Pagesと証明書を保持し、必要なら事前保存したネームサーバーとDNSSEC構成へ戻す。DNSキャッシュにより反映には時間がかかる。
 5. 安定確認後に GitHub Actions の公開先をWorkersに一本化し、既存の1GB判定をWorkersのファイル数・単体サイズ検査へ置き換える。現段階で上限判定を解除しない。
+
+## 本番の自動公開設定（2026-12-20）
+
+- 本番は Workers の bimport-site。bimport.jp/* のルートは Cloudflare の管理画面で設定し、障害時は GitHub Pages へ退避する。www と確認用 TXT は変更しない。
+- Workers Builds の接続対象は Bimport/bimport-site の main、ルートはリポジトリ直下。非本番ブランチとプレビューの自動配信は無効にする。GitHub Pages の従来のワークフローは予備用に残す。
+- ビルドコマンドは `npm run build:workers`、デプロイは `npx --yes wrangler@4.176.0 deploy --config wrangler.jsonc`。Node.js 22.12 以上。依存パッケージはビルド前にインストールする。LP_PREVIEW は設定しない。
+- 新しいチェックアウトでのみ実行する。GitHub Pages の 1 GB 判定は予備配信にのみ適用する。上限超過後は予備サイトが古くなるため、ロールバック時は Workers の直前の正常な版を優先する。
+- 連携後、main のコミットと Workers のビルド結果・稼働バージョンを照合する。GitHub Actions の成功だけでは本番反映を判定できない。HTTPS、代表LP、画像、サイトマップ、robots.txt と /privacy.html を確認する。通知テストは自動化しない。
