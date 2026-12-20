@@ -22,3 +22,5 @@ npm-debug.log*
 # Local Cloudflare emulator
 .wrangler/
 dist-workers-preview/
+
+/dist-workers/
