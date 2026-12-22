@@ -1,0 +1,205 @@
+{
+  "slug": "shimane-bmw-z3",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "Z3",
+  "modelShort": "Z3",
+  "nameJa": "BMW Z3",
+  "seo": {
+    "title": "島根県のBMW Z3買取・査定｜LINEで写真査定｜Bimport",
+    "description": "島根県でBMW Z3の売却をお考えの方へ。松江・出雲・浜田などから、ルーフの後端とリアウインドウの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-z3/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-z3/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-z3/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMW Z3のAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/bmw-z3/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-z3/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-z3/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMW Z3のAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/bmw-z3/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "島根県のZ3オーナー様へ",
+    "buy": "島根県の買取・査定",
+    "catch": "島根で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "屋根を開けて走った日の、その先へ。<br>島根から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "島根から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1996,
+    "yearOlderLabel": "1995年以前",
+    "bodyTypes": [
+      {
+        "value": "CN22",
+        "label": "CN22",
+        "grades": [
+          "2.2i"
+        ]
+      },
+      {
+        "value": "CH19",
+        "label": "CH19",
+        "grades": [
+          "ベースグレード"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するZ3の買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "Z3は、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "ロードスター・クーペの違い",
+        "text": "車検証や車両の書類と実車を照合し、モデル年ごとの仕様や装備を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "ルーフとシール類",
+        "text": "開閉時の作動や異音、シール類の状態、保管している付属品を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "内外装と整備履歴",
+        "text": "点検記録や修理明細から、整備・交換の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "島根県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "島根県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "松江や出雲と浜田方面を行き来していた車は、直近の点検記録と現在の走行距離を一緒にお送りください。"
+    },
+    {
+      "q": "Z3はどこを撮影するとよいですか？",
+      "a": "ルーフの後端とリアウインドウがおすすめです。ロードスターは幌を閉じて、縫い目と後ろの窓を一緒に撮ってください。クーペならリアゲート周辺を、ハードトップを保管中ならその写真もお願いします。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式をハイフン以降の英数字で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">Z3</span>、<br>まずは写真で概算査定。",
+    "lead": "島根からの写真査定には、<br>ルーフの後端とリアウインドウの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW Z3",
+    "title": "島根で、Z3を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "島根県",
+    "short": "島根",
+    "en": "SHIMANE",
+    "cities": "松江・出雲・浜田",
+    "note": "長距離の移動を支えたタイヤやオイルの交換記録",
+    "art": "assets/images/c-class-regions/shimane.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "島根県の大きなしめ縄と鳥居のイラスト"
+  },
+  "regionalLanding": true
+}
