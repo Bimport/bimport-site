@@ -47,3 +47,5 @@ PR #97までの132車種を除外し、全国版のある輸入車を国内中�
 - [JA2NA ＸＥ（JAGUAR）ＸＥ プレステージ（2018年10月）](https://www.goo-net.com/catalog/JAGUAR/XE/10119165/)
 - [166024 Ｍクラス（MERCEDES_BENZ）ＭＬ３５０ ブルーテック ４マチック（2014年4月）](https://www.goo-net.com/catalog/MERCEDES_BENZ/MCLASS/10089412/)
 - [164186 Ｍクラス（MERCEDES_BENZ）ＭＬ３５０ ４マチック（2006年10月）](https://www.goo-net.com/catalog/MERCEDES_BENZ/MCLASS/10036417/)
+
+2026年12月22日、買取LPの停止ボタン削除と上記940件の公開を承認。公開対象に切り替え。
