@@ -1,0 +1,123 @@
+# 地域別買取LP 100車種の下書き
+
+PR #105 の公開版から地域版未作成の輸入車を選定。国内での流通見込み、価格帯、実績、国内型式資料の有無を重視。統計上の保有台数順位ではない。29ブランド、各47地域、計4,700件。すべて draft のまま。全国版の画像・実績を継承し、車種別に撮影案内、地域別に引き渡しや現車確認の相談内容を作成。
+
+本番データから全件除外を確認。全件のcanonical・noindex・査定フォーム・電話・LINE・画像参照と一覧のリンクを検査。100車種の各1地域をChromeの320、375、1440pxで確認。実送信なし。公開時は本体2,200件・地域側2,500件追加見込み。公開前に再ビルドする。
+
+## 型式の追加確認
+全国版に型式の選択肢がない車種は国内カタログに基づきハイフン以降を表示。確認できた一部のみ。グレードを特定できない場合は「その他・わからない」で受ける。
+
+- [BMW i7](https://www.goo-net.com/catalog/BMW/i7/type.html)　52EJ89
+- [BMW iX](https://www.goo-net.com/catalog/BMW/iX/)　12CF89A、22CF89A、31CF93A、12CF89S
+- [BMW iX2](https://www.goo-net.com/catalog/BMW/iX2/)　72GM67
+- [BMW M8](https://www.goo-net.com/catalog/BMW/M8/)　AE44M、GV44M
+- [BMW X3 M](https://www.goo-net.com/catalog/BMW/X3_M/)　TS30
+- [BMW X4 M](https://www.goo-net.com/catalog/BMW/X4_M/)　TS30
+- [BMW X5 M](https://www.goo-net.com/catalog/BMW/X5_M/)　12ET44、JU44M、KT44
+- [BMW X6 M](https://www.goo-net.com/catalog/BMW/X6_M/)　12ET44、JU44M、GZ44
+- [BMW XM](https://www.goo-net.com/catalog/BMW/XM/)　22CS44
+- [BMW Z8](https://www.goo-net.com/catalog/BMW/Z8/)　EJ50
+- [シトロエン C6](https://www.goo-net.com/catalog/CITROEN/C6/)　X6XFV
+
+## 対象一覧
+
+- BMW i7 (bmw-i7)
+- BMW iX (bmw-ix)
+- BMW X3 M (bmw-x3-m)
+- BMW X5 M (bmw-x5-m)
+- アウディ e-tron S (audi-e-tron-s)
+- ボルボ ES90 (volvo-es90)
+- BMW iX2 (bmw-ix2)
+- BMW X4 M (bmw-x4-m)
+- BMW X6 M (bmw-x6-m)
+- BMW XM (bmw-xm)
+- BMW M8 (bmw-m8)
+- シトロエン C6 (citroen-c6)
+- BMWアルピナ B10 (bmw-alpina-b10)
+- ボルボ 740 (volvo-740)
+- ボルボ 960 (volvo-960)
+- サーブ 9-5 (saab-9-5)
+- サーブ 900 (saab-900)
+- クライスラー ボイジャー (chrysler-voyager)
+- メルセデス・ベンツ バネオ (mercedes-benz-vaneo)
+- プジョー 1007 (peugeot-1007)
+- ヒョンデ サンタフェ (hyundai-santa-fe)
+- フォード モンデオ (ford-mondeo)
+- フェラーリ FF (ferrari-ff)
+- フェラーリ F40 (ferrari-f40)
+- フェラーリ 456 (ferrari-456)
+- マクラーレン 540C (mclaren-540c)
+- マクラーレン 765LT (mclaren-765lt)
+- ベントレー アルナージ (bentley-arnage)
+- ロールスロイス シルバーセラフ (rolls-royce-silver-seraph)
+- ポンティアック ファイヤーバード (pontiac-firebird)
+- アルファロメオ 145 (alfa-romeo-145)
+- アルファロメオ 164 (alfa-romeo-164)
+- アルファロメオ 8C (alfa-romeo-8c)
+- アウディ 200 (audi-200)
+- アウディ 90 (audi-90)
+- アウディ クーペ (audi-coupe)
+- アウディ V8 (audi-v8)
+- ベントレー アズール (bentley-azure)
+- BMWアルピナ ロードスターV8 (bmw-alpina-roadster-v8)
+- ビュイック リーガル (buick-regal)
+- キャデラック アランテ (cadillac-allante)
+- キャデラック コンコース (cadillac-concours)
+- キャデラック フリートウッド (cadillac-fleetwood)
+- キャデラック XLR (cadillac-xlr)
+- シボレー ソニック (chevrolet-sonic)
+- クライスラー 300M (chrysler-300m)
+- クライスラー イプシロン (chrysler-ypsilon)
+- シトロエン BX (citroen-bx)
+- シトロエン C2 (citroen-c2)
+- シトロエン サクソ (citroen-saxo)
+- シトロエン クサラピカソ (citroen-xsara-picasso)
+- シトロエン クサラ (citroen-xsara)
+- シトロエン ZX (citroen-zx)
+- デイムラー (daimler)
+- ダッジ アベンジャー (dodge-avenger)
+- ダッジ キャリバー (dodge-caliber)
+- ダッジ JC (dodge-jc)
+- フェラーリ 550マラネロ (ferrari-550-maranello)
+- フェラーリ 575Mマラネロ (ferrari-575m-maranello)
+- フェラーリ 612スカリエッティ (ferrari-612-scaglietti)
+- フェラーリ エンツォ (ferrari-enzo)
+- フィアット クーペ (fiat-coupe)
+- フィアット ティーポ (fiat-tipo)
+- フィアット ウーノ (fiat-uno)
+- フォード エコスポーツ (ford-ecosport)
+- フォード ギャラクシー (ford-galaxy)
+- ヒョンデ クーペ (hyundai-coupe)
+- ヒョンデ i30 (hyundai-i30)
+- ヒョンデ ネッソ (hyundai-nexo)
+- ヒョンデ ソナタ (hyundai-sonata)
+- リンカーン LS (lincoln-ls)
+- マクラーレン 675LT (mclaren-675lt)
+- マクラーレン MP4-12C (mclaren-mp4-12c)
+- マクラーレン セナ (mclaren-senna)
+- マーキュリー クーガー (mercury-cougar)
+- MG MGF (mg-mgf)
+- MG RV8 (mg-rv8)
+- MG TF (mg-tf)
+- MG ZT (mg-zt)
+- オペル メリーバ (opel-meriva)
+- オペル オメガ (opel-omega)
+- オペル シグナム (opel-signum)
+- オペル ベクトラ (opel-vectra)
+- オペル ヴィータ (opel-vita)
+- プジョー 306 (peugeot-306)
+- プジョー 309 (peugeot-309)
+- プジョー 405 (peugeot-405)
+- プジョー 607 (peugeot-607)
+- BMW Z8 (bmw-z8)
+- ルノー 21 (renault-21)
+- ルノー アヴァンタイム (renault-avantime)
+- ルノー ラグナ (renault-laguna)
+- ルノー セニック (renault-scenic)
+- ロールスロイス コーニッシュ (rolls-royce-corniche)
+- ロールスロイス パークウォード (rolls-royce-park-ward)
+- ローバー 75 (rover-75)
+- サーブ 9000 (saab-9000)
+- ボルボ 480 (volvo-480)
+- ボルボ 760 (volvo-760)
+- ボルボ S70 (volvo-s70)
