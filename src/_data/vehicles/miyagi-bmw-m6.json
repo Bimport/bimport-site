@@ -1,0 +1,239 @@
+{
+  "slug": "miyagi-bmw-m6",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "M6",
+  "modelShort": "M6",
+  "nameJa": "M6",
+  "seo": {
+    "title": "宮城県のBMW M6買取・査定｜LINEで写真査定｜Bimport",
+    "description": "宮城県でBMW M6の売却をお考えの方へ。仙台・石巻・大崎などから、ルーフと運転席のサイド部分の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-m6/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-m6/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-m6/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "砂漠のハイウェイに停まる青のBMW M6 クーペ",
+      "width": 1536,
+      "height": 1024,
+      "position": "35% 60%",
+      "positionPc": "40% 58%"
+    },
+    "final": {
+      "src": "assets/images/bmw-m6/hero-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/bmw-m6/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-m6/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/bmw-m6/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まるBMW M6",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "宮城県のM6オーナー様へ",
+    "buy": "宮城県の買取・査定",
+    "catch": "宮城で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "クーペも、カブリオレも、一台ずつ。<br>宮城から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "宮城から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "F12系",
+        "label": "F12系",
+        "grades": [
+          "M6 クーペ",
+          "M6 カブリオレ"
+        ]
+      },
+      {
+        "value": "E63系",
+        "label": "E63系",
+        "grades": [
+          "M6 クーペ"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2005,
+    "yearOlderLabel": "2004年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-bmw-m6-448.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "BMW",
+      "model": "M6",
+      "grade": "M6（V10）",
+      "year": "2008年",
+      "mileage": "41,026km",
+      "price": 450,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年9月",
+      "area": "神奈川",
+      "details": [
+        "カーボンルーフ",
+        "アルカンターラルーフライニング",
+        "パドルシフト",
+        "純正19インチAW",
+        "V10エンジン",
+        "社外マフラー",
+        "ダッシュボード浮き"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "仕様・装備・コンディションで価値が変わるM6。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "generation",
+        "title": "世代",
+        "text": "F12系・E63系など、世代ごとの相場を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "GENERATION"
+      },
+      {
+        "key": "grade",
+        "title": "グレード",
+        "text": "コンペティションなど仕様の違いを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "transmission",
+        "title": "ミッション",
+        "text": "トランスミッションの種類や作動を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "TRANSMISSION"
+      },
+      {
+        "key": "m-pkg",
+        "title": "パッケージ・内外装",
+        "text": "スポーツ系パッケージや内外装の仕様を確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "safety",
+        "title": "運転支援・快適装備",
+        "text": "装備の有無や作動、警告表示を確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション",
+        "text": "レザーシート・サンルーフ・純正ホイールなどを確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じM6でも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>M6に詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "宮城県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "宮城県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "仙台市内での街乗りと石巻方面への長距離移動を併用された場合は、年間の走行距離と最後の点検時期をお知らせください。"
+    },
+    {
+      "q": "M6はどこを撮影するとよいですか？",
+      "a": "ルーフと運転席のサイド部分がおすすめです。屋根全体が入る斜め前からの写真に加え、乗り降りするときに触れるシートの外側をお送りください。屋根の素材や補修歴が分かればお知らせください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "M6の移動に不安があるときは？",
+      "a": "保管場所から公道までの道幅や段差が気になるときは、出入口の写真と、普段どのように出庫されているかをお伝えください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "走行距離が多い・キズがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。走行距離や車両の状態も含めて確認したうえでご案内します。"
+    },
+    {
+      "q": "社外パーツなどのカスタムをしていても査定できますか？",
+      "a": "はい、ご相談いただけます。カスタムの内容や、純正部品が残っているかどうかも確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのM6、<br>まずは写真で概算査定。",
+    "lead": "宮城からの写真査定には、<br>ルーフと運転席のサイド部分の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW M6",
+    "title": "宮城で、M6を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "宮城県",
+    "short": "宮城",
+    "en": "MIYAGI",
+    "cities": "仙台・石巻・大崎",
+    "note": "街乗りや遠出で使った運転支援機能の装備内容",
+    "art": "assets/images/c-class-regions/miyagi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "宮城県の三日月の兜とずんだ餅のイラスト"
+  },
+  "regionalLanding": true,
+  "casesIntro": "掲載地域は神奈川です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "osaka-audi-s5-sportback",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "AUDI",
+  "makerJa": "アウディ",
+  "model": "S5 SPORTBACK",
+  "modelShort": "S5 スポーツバック",
+  "nameJa": "S5スポーツバック",
+  "seo": {
+    "title": "大阪府のアウディ S5 スポーツバック買取・査定｜LINEで写真査定｜Bimport",
+    "description": "大阪府でアウディ S5 スポーツバックの売却をお考えの方へ。大阪・堺・吹田などから、真横の姿と開いたテールゲートの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/audi-s5-sportback/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/audi-s5-sportback/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-s5-sportback/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "朝焼けの高速道路に停まる青のアウディ S5 スポーツバック",
+      "width": 1536,
+      "height": 1024,
+      "position": "35% 60%",
+      "positionPc": "40% 58%"
+    },
+    "final": {
+      "src": "assets/images/audi-s5-sportback/hero-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/audi-s5-sportback/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/audi-s5-sportback/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/audi-s5-sportback/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まるアウディ S5スポーツバック",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "大阪府のS5 スポーツバックオーナー様へ",
+    "buy": "大阪府の買取・査定",
+    "catch": "大阪で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "流れるルーフラインと、荷室の使い心地。<br>大阪から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "大阪から<br>ご相談",
+    "regionalIllustration": true,
+    "compactModel": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "F5",
+        "label": "F5",
+        "grades": [
+          "S5 スポーツバック"
+        ]
+      },
+      {
+        "value": "8T",
+        "label": "8T",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2010,
+    "yearOlderLabel": "2009年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-audi-s5-sportback-267.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "AUDI",
+      "model": "S5スポーツバック",
+      "grade": "S5 スポーツバック",
+      "year": "2022年",
+      "mileage": "49,535km",
+      "price": 390,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年7月",
+      "area": "群馬",
+      "details": [
+        "Bang & Olufsen",
+        "ブラックレザー",
+        "アンビエントライト",
+        "ヘッドアップディスプレイ",
+        "純正20インチAW",
+        "レッドキャリパー"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "仕様・装備・コンディションで価値が変わるS5スポーツバック。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "generation",
+        "title": "世代",
+        "text": "F5・8Tなど、世代ごとの相場を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "GENERATION"
+      },
+      {
+        "key": "grade",
+        "title": "グレード",
+        "text": "エンジンやクワトロなど仕様の違いを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "sline",
+        "title": "Sライン・パッケージ",
+        "text": "Sラインや各種パッケージを確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "S LINE"
+      },
+      {
+        "key": "m-pkg",
+        "title": "パッケージ・内外装",
+        "text": "スポーツ系パッケージや内外装の仕様を確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "safety",
+        "title": "運転支援・快適装備",
+        "text": "装備の有無や作動、警告表示を確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション",
+        "text": "レザーシート・サンルーフ・純正ホイールなどを確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じS5スポーツバックでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>S5スポーツバックに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "大阪府からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "大阪府で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "大阪市内の立体駐車場で車の全景を撮れない場合は、左右の角とホイールを分けて撮影しても構いません。"
+    },
+    {
+      "q": "S5 スポーツバックはどこを撮影するとよいですか？",
+      "a": "真横の姿と開いたテールゲートがおすすめです。後方の屋根からトランクまでを横から写し、荷室を開けた写真には開口部の縁と荷室カバーも入れてください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "走行距離が多い・キズがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。走行距離や車両の状態も含めて確認したうえでご案内します。"
+    },
+    {
+      "q": "社外パーツなどのカスタムをしていても査定できますか？",
+      "a": "はい、ご相談いただけます。カスタムの内容や、純正部品が残っているかどうかも確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのS5スポーツバック、<br>まずは写真で概算査定。",
+    "lead": "大阪からの写真査定には、<br>真横の姿と開いたテールゲートの写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "AUDI S5 SPORTBACK",
+    "title": "大阪で、S5 スポーツバックを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "大阪府",
+    "short": "大阪",
+    "en": "OSAKA",
+    "cities": "大阪・堺・吹田",
+    "note": "駐車時に付いたバンパーの擦り傷や駐車支援装備の内容",
+    "art": "assets/images/c-class-regions/osaka.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "大阪府のたこ焼きとお城のイラスト"
+  },
+  "regionalLanding": true,
+  "casesIntro": "掲載地域は群馬です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}
