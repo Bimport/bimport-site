@@ -1,0 +1,208 @@
+{
+  "slug": "tokyo-bmw-alpina-xd3",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW ALPINA",
+  "makerJa": "BMWアルピナ",
+  "model": "XD3",
+  "modelShort": "XD3",
+  "nameJa": "BMWアルピナ XD3",
+  "seo": {
+    "title": "東京都のBMWアルピナ XD3買取・査定｜LINEで写真査定｜Bimport",
+    "description": "東京都でBMWアルピナ XD3の売却をお考えの方へ。世田谷区・港区・八王子市などから、ホイールの外周と荷室の床の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-alpina-xd3/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-alpina-xd3/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-alpina-xd3/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMWアルピナ XD3のAI生成イメージ（前方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/bmw-alpina-xd3/hero-ai-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/bmw-alpina-xd3/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-alpina-xd3/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-alpina-xd3/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMWアルピナ XD3のAI生成イメージ（後方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "東京都のXD3オーナー様へ",
+    "buy": "東京都の買取・査定",
+    "catch": "東京で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "足元の装いと、荷室の使い方まで。<br>東京から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "東京から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "UU40",
+        "label": "UU40",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2014,
+    "yearOlderLabel": "2013年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのXD3の買取実績は、現在未掲載です。掲載できる実績を確認でき次第、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "XD3の型式と装備を確認し、<br>整備や使用状態を一台ずつ査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と駆動系",
+        "text": "車検証と整備記録をもとに、エンジンや変速機、駆動方式の仕様と状態を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "純正装備と変更箇所",
+        "text": "メーカー装備と追加・交換した部品を確認し、現車の仕様と状態を照合します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "ディーゼルと足回り",
+        "text": "駆動系や排気系の点検記録、専用ホイールと荷室の使用状態を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "東京都からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "東京都で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "世田谷区や港区などで機械式駐車場をお使いの場合は、出庫に必要な時間や近くで車を確認できる場所をお知らせください。"
+    },
+    {
+      "q": "XD3はどこを撮影するとよいですか？",
+      "a": "ホイールの外周と荷室の床がおすすめです。前後輪をそれぞれ正面から撮り、荷室はマットを外せる範囲で写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "ルーフラックなどを付けたままでも相談できますか？",
+      "a": "装着したまま写真をお送りください。フェリーでの移動が必要な場合は、積載物を含めた車高や全長も伺い、対応方法を確認します。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "荷室や下回りの使用感も査定に関係しますか？",
+      "a": "はい。荷室のキズや下回りの腐食・補修など、分かる範囲で状態をお知らせください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">XD3</span>、<br>まずは写真で概算査定。",
+    "lead": "東京からの写真査定には、<br>ホイールの外周と荷室の床の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW ALPINA XD3",
+    "title": "東京で、XD3を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "東京都",
+    "short": "東京",
+    "en": "TOKYO",
+    "cities": "世田谷区・港区・八王子市",
+    "note": "立体駐車場で気になるホイールの擦り傷やドアの縁の状態",
+    "art": "assets/images/c-class-regions/tokyo.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "東京都の赤いタワーとパンダのイラスト"
+  },
+  "regionalLanding": true
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "okayama-ford-fiesta",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "FORD",
+  "makerJa": "フォード",
+  "model": "FIESTA",
+  "modelShort": "フィエスタ",
+  "nameJa": "フォード フィエスタ",
+  "seo": {
+    "title": "岡山県のフォード フィエスタ買取・査定｜岡山市のBimport",
+    "description": "岡山県でフォード フィエスタの売却をお考えの方へ。岡山市・倉敷市・津山市などから、運転席の座面とドア開口部の写真で概算査定をご相談いただけます。岡山市中区へのご来訪は事前にご連絡ください。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/ford-fiesta/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/ford-fiesta/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/ford-fiesta/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "フォード フィエスタのAI生成イメージ（前方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/ford-fiesta/hero-ai-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/ford-fiesta/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/ford-fiesta/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/ford-fiesta/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "フォード フィエスタのAI生成イメージ（後方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "岡山県のフィエスタオーナー様へ",
+    "buy": "岡山県の買取・査定",
+    "catch": "岡山で乗った、その一台。<br>手放すときも、<br>岡山のBimportへ。",
+    "lead": "毎日乗り込んだ運転席の表情まで。<br>岡山市のBimportへご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "岡山から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "WF0SFJ",
+        "label": "WF0SFJ",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2004,
+    "yearOlderLabel": "2003年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのフィエスタの買取実績は、現在未掲載です。掲載できる実績を確認でき次第、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "フィエスタの型式と装備を確認し、<br>整備や使用状態を一台ずつ査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と駆動系",
+        "text": "車検証と整備記録をもとに、エンジンや変速機、駆動方式の仕様と状態を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "純正装備と変更箇所",
+        "text": "メーカー装備と追加・交換した部品を確認し、現車の仕様と状態を照合します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "変速機と日常使用の状態",
+        "text": "変速や電装品の作動、シートの傷み、外装の補修記録を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "岡山県内なら、どこから相談できますか？",
+      "a": "岡山市・倉敷市・津山市をはじめ、岡山県内のお客様からご相談を受け付けています。現車確認やお引き取りの場所・日時は、お住まいの市町村と車両の状態を伺って個別に調整します。まずは電話・LINE・フォームからご連絡ください。"
+    },
+    {
+      "q": "岡山市の拠点へ直接行っても大丈夫ですか？",
+      "a": "ご来訪の前に、電話またはLINEでご連絡ください。ご相談内容を伺い、日時や現車確認の場所をご案内します。所在地だけを見て、お車をお持ち込みいただく必要はありません。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "岡山県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "岡山市中区へお持ち込みを希望される場合は、事前に日時をご相談ください。倉敷や津山からは、移動の前に写真で概算を確認できます。"
+    },
+    {
+      "q": "フィエスタはどこを撮影するとよいですか？",
+      "a": "運転席の座面とドア開口部がおすすめです。シートの外側とステップを一緒に撮り、傷んだ部分は近くから写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "純正部品を取り外して保管していますが伝えた方がよいですか？",
+      "a": "はい。装着中の部品と保管している純正品の両方をお知らせください。交換の明細があれば併せて確認します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">フィエスタ</span>、<br>まずは写真で概算査定。",
+    "lead": "岡山からの写真査定には、<br>運転席の座面とドア開口部の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "FORD FIESTA",
+    "title": "岡山で、フィエスタを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "regionalLanding": true
+}
