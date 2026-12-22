@@ -20,19 +20,12 @@ for (const d of fs.readdirSync(dist, { recursive: true, withFileTypes: true })) 
   if (fs.statSync(path.join(d.parentPath,d.name)).size > 25*1024*1024) throw Error('Workers: file larger than 25 MiB: '+d.name);
 }
 if (fs.existsSync(target)) throw Error('Move the previous output aside before rebuilding.');
-const images = path.join(root, 'dist-images');
-const prefix = path.join('assets','images');
-const copy = {recursive:true,mode:fs.constants.COPYFILE_FICLONE};
 if (production) {
-  if (fs.existsSync(images)) throw Error('Use a clean checkout without dist-images.');
-  const count = inspectSiteSize(path.join(dist,prefix)).fileCount;
-  if (!count || count > 20000 || report.fileCount - count > 20000) throw Error('Check Workers Free limits for pages and images.');
-  fs.cpSync(path.join(dist,prefix),path.join(images,prefix),copy);
-  fs.copyFileSync(path.join(root,'cloudflare/image-headers'),path.join(images,'_headers'));
-  console.log('Image files:',count);
+  require('./partition-workers.cjs').prepare(root,process.env.BIMPORT_REGIONAL_ROUTES==='active');
+} else {
+  fs.cpSync(dist,target,{recursive:true});
+  fs.copyFileSync(path.join(root,'cloudflare/_redirects'),path.join(target,'_redirects'));
+  fs.copyFileSync(path.join(root,'cloudflare/preview-headers'),path.join(target,'_headers'));
 }
-fs.cpSync(dist,target,{...copy,filter:src=>!production || src!==path.join(dist,prefix)});
-fs.copyFileSync(path.join(root,'cloudflare/_redirects'),path.join(target,'_redirects'));
-if (!production) fs.copyFileSync(path.join(root,'cloudflare/preview-headers'),path.join(target,'_headers'));
 const published = inspectSiteSize(target);
 console.log({files:published.fileCount,bytes:published.totalBytes,remaining:20000-published.fileCount});

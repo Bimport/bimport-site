@@ -5,7 +5,7 @@
   "description": "B import 売却相談LP - 静的サイト（Eleventy）",
   "scripts": {
     "build": "eleventy && node scripts/optimize-published-images.cjs && node scripts/check-site-size.cjs",
-    "build:workers": "node scripts/check-workers-source.cjs && eleventy && node scripts/optimize-published-images.cjs && node scripts/prepare-workers-preview.cjs --production",
+    "build:workers": "node scripts/check-workers-source.cjs && eleventy --quiet --config=scripts/eleventy-workers.cjs && node scripts/render-worker-lps.cjs && node scripts/optimize-published-images.cjs && node scripts/prepare-workers-preview.cjs --production",
     "check:site-size": "node scripts/check-site-size.cjs",
     "test:analytics": "npm run build && node --test tests/analytics.test.cjs",
     "build:preview": "LP_PREVIEW=1 eleventy",
@@ -14,6 +14,7 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
-    "jsdom": "^26.1.0"
+    "jsdom": "^26.1.0",
+    "nunjucks": "3.2.4"
   }
 }
