@@ -1,0 +1,214 @@
+{
+  "slug": "aomori-bmw-ix3",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "iX3",
+  "modelShort": "iX3",
+  "nameJa": "BMW iX3",
+  "seo": {
+    "title": "青森県のBMW iX3買取・査定｜LINEで写真査定｜Bimport",
+    "description": "青森県でBMW iX3の売却をお考えの方へ。青森・弘前・八戸などから、充電口の周囲と荷室の床下収納の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-ix3/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-ix3/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-ix3/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMW iX3のAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/bmw-ix3/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-ix3/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-ix3/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMW iX3のAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/bmw-ix3/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "青森県のiX3オーナー様へ",
+    "buy": "青森県の買取・査定",
+    "catch": "青森で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "いつもの移動を支えた、電動SUV。<br>青森から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "青森から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2021,
+    "yearOlderLabel": "2020年以前",
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "0",
+        "label": "G08",
+        "grades": [
+          "M Sport"
+        ]
+      },
+      {
+        "value": "1",
+        "label": "NA5",
+        "grades": [
+          "50 xDrive",
+          "50 xDrive M Sport"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ]
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するiX3の買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "iX3は、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "モデル年と車両仕様",
+        "text": "車検証や車両の書類と実車を照合し、モデル年ごとの仕様や装備を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "充電関連と付属品",
+        "text": "充電機能や警告表示、ケーブルなどの付属品と整備記録を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "整備履歴と警告表示",
+        "text": "点検記録や修理明細から、整備・交換の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "青森県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "青森県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "青森や弘前で融雪剤のまかれた道を走った場合は、防錆処理の施工日や洗浄の記録があればお知らせください。"
+    },
+    {
+      "q": "iX3はどこを撮影するとよいですか？",
+      "a": "充電口の周囲と荷室の床下収納がおすすめです。充電口のふたと周囲の塗装が分かるように撮り、床下に充電用品を収納している場合は中身も写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "冬用タイヤと充電用品を別々に保管しています。写真は必要ですか？",
+      "a": "冬用タイヤと別の場所に保管していても、まず手元にある充電用品の種類と、引き渡しまでにそろうものをお知らせください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "充電ケーブルや付属品は用意したほうがよいですか？",
+      "a": "充電ケーブルなどの付属品があれば、写真とともにお知らせください。充電関連の警告表示や気になる症状も含めて確認します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">iX3</span>、<br>まずは写真で概算査定。",
+    "lead": "青森からの写真査定には、<br>充電口の周囲と荷室の床下収納の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW iX3",
+    "title": "青森で、iX3を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "青森県",
+    "short": "青森",
+    "en": "AOMORI",
+    "cities": "青森・弘前・八戸",
+    "note": "冬タイヤの残り溝や、下回りの防錆処理の記録",
+    "art": "assets/images/c-class-regions/aomori.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "青森県のりんごと祭りの灯籠のイラスト"
+  },
+  "regionalLanding": true
+}
