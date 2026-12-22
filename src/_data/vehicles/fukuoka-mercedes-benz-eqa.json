@@ -1,0 +1,224 @@
+{
+  "slug": "fukuoka-mercedes-benz-eqa",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "MERCEDES-BENZ",
+  "makerJa": "メルセデス・ベンツ",
+  "model": "EQA",
+  "modelShort": "EQA",
+  "nameJa": "メルセデス・ベンツ EQA",
+  "seo": {
+    "title": "福岡県のメルセデス・ベンツ EQA買取・査定｜LINEで写真査定｜Bimport",
+    "description": "福岡県でメルセデス・ベンツ EQAの売却をお考えの方へ。福岡・北九州・久留米などから、充電口とケーブルの収納場所の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/mercedes-benz-eqa/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-eqa/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mercedes-benz-eqa/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "メルセデス・ベンツ EQAのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/mercedes-benz-eqa/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-eqa/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mercedes-benz-eqa/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "メルセデス・ベンツ EQAのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/mercedes-benz-eqa/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "福岡県のEQAオーナー様へ",
+    "buy": "福岡県の買取・査定",
+    "catch": "福岡で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "日々の充電に使った付属品まで。<br>福岡から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "福岡から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "243702C",
+        "label": "243702C",
+        "grades": [
+          "EQA 250+"
+        ]
+      },
+      {
+        "value": "243701CN",
+        "label": "243701CN",
+        "grades": [
+          "EQA 250"
+        ]
+      },
+      {
+        "value": "243701C",
+        "label": "243701C",
+        "grades": [
+          "EQA 250 エディション1"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2021,
+    "yearOlderLabel": "2020年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するEQAの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "EQAの仕様と状態を照合して査定します。<br>車検証と写真から、一台ずつ確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と電動駆動系",
+        "text": "車検証で型式と駆動仕様を照合し、点検記録や車両に表示される警告の有無を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "充電機能と付属品",
+        "text": "充電ポートや充電機能の動作、付属するケーブル類を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "室内と運転支援装備",
+        "text": "シートや内装の仕様と使用状態、画面・快適装備の動作を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "福岡県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "福岡県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "福岡市内の機械式駐車場では、車を出せる時間帯と、扉を開けて確認できる場所の有無を先に伺います。"
+    },
+    {
+      "q": "EQAはどこを撮影するとよいですか？",
+      "a": "充電口とケーブルの収納場所がおすすめです。充電を終えた状態で充電口のふたと、車に付属するケーブルの両端を撮ってください。自宅の充電設備の写真は不要です。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "駐車場に備え付けの充電設備も撮りますか？",
+      "a": "車に付属するケーブル類と充電口が分かれば十分です。共用の充電器やご自宅の設備は撮影しなくて構いません。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式をハイフン以降の英数字で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "充電ケーブルや点検記録も必要ですか？",
+      "a": "お手元にある充電ケーブルや付属品、点検記録をお知らせください。航続可能距離の表示だけでバッテリーの状態を断定せず、確認できる車両情報と整備履歴を照合します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">EQA</span>、<br>まずは写真で概算査定。",
+    "lead": "福岡からの写真査定には、<br>充電口とケーブルの収納場所の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MERCEDES-BENZ EQA",
+    "title": "福岡で、EQAを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "福岡県",
+    "short": "福岡",
+    "en": "FUKUOKA",
+    "cities": "福岡・北九州・久留米",
+    "note": "街乗りで使う駐車支援機能やホイールの状態",
+    "art": "assets/images/c-class-regions/fukuoka.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "福岡県のとんこつラーメンと梅のイラスト"
+  },
+  "regionalLanding": true
+}
