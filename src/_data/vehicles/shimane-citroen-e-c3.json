@@ -1,0 +1,211 @@
+{
+  "slug": "shimane-citroen-e-c3",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "CITROËN",
+  "makerJa": "シトロエン",
+  "model": "Ë-C3",
+  "modelShort": "ë-C3",
+  "nameJa": "シトロエン ë-C3",
+  "seo": {
+    "title": "島根県のシトロエン ë-C3買取・査定｜LINEで写真査定｜Bimport",
+    "description": "島根県でシトロエン ë-C3の売却をお考えの方へ。松江・出雲・浜田などから、ルーフと充電口まわりの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/citroen-e-c3/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/citroen-e-c3/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/citroen-e-c3/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "シトロエン ë-C3のAI生成イメージ（前方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/citroen-e-c3/hero-ai-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/citroen-e-c3/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/citroen-e-c3/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/citroen-e-c3/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "シトロエン ë-C3のAI生成イメージ（後方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "島根県のë-C3オーナー様へ",
+    "buy": "島根県の買取・査定",
+    "catch": "島根で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "屋根の色から、充電口の細部まで。<br>島根から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "島根から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "C2ZY01",
+        "label": "C2ZY01",
+        "grades": [
+          "PLUS",
+          "MAX"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2026,
+    "yearOlderLabel": "2025年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのë-C3の買取実績は、現在未掲載です。掲載できる実績を確認でき次第、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "ë-C3の型式と装備を確認し、<br>整備や使用状態を一台ずつ査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と電動駆動系",
+        "text": "車検証と点検記録を照合し、駆動仕様と警告表示の有無を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "充電機能と付属品",
+        "text": "充電ポートや充電機能の動作、付属するケーブルや用品を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "充電機能と室内装備",
+        "text": "充電口や付属品に加え、シートやディスプレイなどの日常使用で触れる部分を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "島根県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "島根県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "松江や出雲と浜田方面を行き来していた車は、直近の点検記録と現在の走行距離を一緒にお送りください。"
+    },
+    {
+      "q": "ë-C3はどこを撮影するとよいですか？",
+      "a": "ルーフと充電口まわりがおすすめです。屋根と車体の色が一緒に見える角度で撮り、充電口のふたも写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "島から電気自動車の引き渡しを相談できますか？",
+      "a": "島名と希望日、現地で充電できるかをお知らせください。車を移動する方法や日程を確認してからご案内します。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "充電ケーブルや点検記録も必要ですか？",
+      "a": "お持ちの場合は、その旨をお知らせください。充電機能の状態や警告表示が分かる写真も参考になります。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">ë-C3</span>、<br>まずは写真で概算査定。",
+    "lead": "島根からの写真査定には、<br>ルーフと充電口まわりの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "CITROËN Ë-C3",
+    "title": "島根で、ë-C3を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "島根県",
+    "short": "島根",
+    "en": "SHIMANE",
+    "cities": "松江・出雲・浜田",
+    "note": "長距離の移動を支えたタイヤやオイルの交換記録",
+    "art": "assets/images/c-class-regions/shimane.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "島根県の大きなしめ縄と鳥居のイラスト"
+  },
+  "regionalLanding": true
+}
