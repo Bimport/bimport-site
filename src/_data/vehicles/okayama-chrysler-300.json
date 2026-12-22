@@ -1,0 +1,221 @@
+{
+  "slug": "okayama-chrysler-300",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "CHRYSLER",
+  "makerJa": "クライスラー",
+  "model": "300",
+  "modelShort": "300",
+  "nameJa": "クライスラー300",
+  "seo": {
+    "title": "岡山県のクライスラー 300買取・査定｜岡山市のBimport",
+    "description": "岡山県でクライスラー 300の売却をお考えの方へ。岡山市・倉敷市・津山市などから、グリルと前後のホイールの写真で概算査定をご相談いただけます。岡山市中区へのご来訪は事前にご連絡ください。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/chrysler-300/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/chrysler-300/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/chrysler-300/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "レンガ造りの街並みに停まる赤のクライスラー300",
+      "width": 1536,
+      "height": 1024,
+      "position": "40% 55%",
+      "positionPc": "40% 55%"
+    },
+    "final": {
+      "src": "assets/images/chrysler-300/hero-1536.jpg"
+    },
+    "line": {
+      "fallback": "assets/images/chrysler-300/line-photo-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/chrysler-300/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/chrysler-300/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ロゴのない白壁のショールームに停まるクライスラー 300",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "岡山県の300オーナー様へ",
+    "buy": "岡山県の買取・査定",
+    "catch": "岡山で乗った、その一台。<br>手放すときも、<br>岡山のBimportへ。",
+    "lead": "堂々とした顔つきと、選んだ足元。<br>岡山市のBimportへご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "岡山から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2005,
+    "yearOlderLabel": "2004年以前",
+    "bodyTypes": [
+      {
+        "value": "LX36",
+        "label": "LX36",
+        "grades": [
+          "SRT8"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [
+    {
+      "maker": "CHRYSLER",
+      "model": "300",
+      "year": "2017年",
+      "mileage": "29,450km",
+      "price": "350",
+      "priceUnit": "万円",
+      "purchasedAt": "2026年6月",
+      "area": "東京",
+      "details": [
+        "ワンオーナー",
+        "サンルーフ",
+        "ハーフレザーシート",
+        "シートヒーター・ベンチレーション",
+        "純正20インチAW",
+        "ヒーテッド/クールドカップホルダー",
+        "ダッシュボード浮き・剥がれ",
+        "ホイールキズ"
+      ],
+      "grade": "SRT8",
+      "image": "assets/images/cases/case-chrysler-300-171.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900
+    }
+  ],
+  "points": {
+    "lead": "クライスラー 300は仕様・装備・状態で価値が変わる車。<br>詳しいスタッフが一台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "グレード・エンジン",
+        "text": "300SやSRT8などの仕様を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "輸入区分・ハンドル",
+        "text": "正規輸入・並行輸入や左右ハンドルの違いを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "spec2",
+        "title": "内装・装備",
+        "text": "レザーシート・サンルーフ・オーディオを確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装の状態",
+        "text": "ボディのキズや補修、シートやトリムの状態を確認",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・走行履歴",
+        "text": "整備内容や走行距離の履歴を確認",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正オプション",
+        "text": "内外装の純正オプションや付属品を確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じ300でも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>300に詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "岡山県内なら、どこから相談できますか？",
+      "a": "岡山市・倉敷市・津山市をはじめ、岡山県内のお客様からご相談を受け付けています。現車確認やお引き取りの場所・日時は、お住まいの市町村と車両の状態を伺って個別に調整します。まずは電話・LINE・フォームからご連絡ください。"
+    },
+    {
+      "q": "岡山市の拠点へ直接行っても大丈夫ですか？",
+      "a": "ご来訪の前に、電話またはLINEでご連絡ください。ご相談内容を伺い、日時や現車確認の場所をご案内します。所在地だけを見て、お車をお持ち込みいただく必要はありません。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "岡山県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "岡山市中区へお持ち込みを希望される場合は、事前に日時をご相談ください。倉敷や津山からは、移動の前に写真で概算を確認できます。"
+    },
+    {
+      "q": "300はどこを撮影するとよいですか？",
+      "a": "グリルと前後のホイールがおすすめです。グリルや足回りを変更した場合は、変更前の部品が残っているかもお知らせください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式をハイフン以降の英数字で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "SRT8や並行輸入車も相談できますか？",
+      "a": "はい、ご相談いただけます。エンジンや輸入区分、整備履歴、車両の状態を確認してご案内します。"
+    },
+    {
+      "q": "社外ホイールやマフラーが付いていても大丈夫ですか？",
+      "a": "ご相談いただけます。カスタム内容と純正部品の有無、作動や装着の状態を確認したうえで査定します。"
+    },
+    {
+      "q": "売却するか決めていなくても相談できますか？",
+      "a": "はい、売却時期が決まっていなくてもご相談いただけます。まずは車両情報をお知らせください。概算査定をご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">300</span>、<br>まずは写真で概算査定。",
+    "lead": "岡山からの写真査定には、<br>グリルと前後のホイールの写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "CHRYSLER 300",
+    "title": "岡山で、300を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "regionalLanding": true,
+  "casesIntro": "掲載地域は東京です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}

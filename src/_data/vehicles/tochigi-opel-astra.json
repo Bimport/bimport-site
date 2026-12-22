@@ -1,0 +1,227 @@
+{
+  "slug": "tochigi-opel-astra",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "OPEL",
+  "makerJa": "オペル",
+  "model": "ASTRA",
+  "modelShort": "アストラ",
+  "nameJa": "アストラ",
+  "seo": {
+    "title": "栃木県のオペル アストラ買取・査定｜LINEで写真査定｜Bimport",
+    "description": "栃木県でオペル アストラの売却をお考えの方へ。宇都宮・小山・日光などから、側面の全体と運転席の操作部の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/opel-astra/hero-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/opel-astra/hero-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/opel-astra/hero-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ドイツの住宅街に停まるシルバーのオペル アストラ",
+      "width": 1536,
+      "height": 1024,
+      "position": "35% 60%",
+      "positionPc": "40% 58%"
+    },
+    "final": {
+      "src": "assets/images/opel-astra/hero-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/opel-astra/line-photo-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/opel-astra/line-photo-1536.webp",
+          "width": 1536
+        }
+      ],
+      "fallback": "assets/images/opel-astra/line-photo-1536.jpg",
+      "alt": "Bimportのショールームに停まるオペル アストラ",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    }
+  },
+  "hero": {
+    "label": "栃木県のアストラオーナー様へ",
+    "buy": "栃木県の買取・査定",
+    "catch": "栃木で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "街を走った一台の、整備の記録まで。<br>栃木から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "栃木から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "H",
+        "label": "H",
+        "grades": []
+      },
+      {
+        "value": "G",
+        "label": "G",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1995,
+    "yearOlderLabel": "1994年以前"
+  },
+  "cases": [
+    {
+      "image": "assets/images/cases/case-opel-astra-457.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 900,
+      "maker": "OPEL",
+      "model": "アストラ",
+      "year": "2004年",
+      "mileage": "79,842km",
+      "price": 20,
+      "priceUnit": "万円",
+      "purchasedAt": "2026年5月",
+      "area": "岐阜",
+      "details": [
+        "ワンオーナー",
+        "ウィンドウディフレクター",
+        "バッテリー上がり",
+        "ダッシュボードキズ",
+        "ホイールキズ"
+      ]
+    }
+  ],
+  "points": {
+    "lead": "仕様・装備・コンディションで価値が変わるアストラ。<br>詳しいスタッフが1台ずつ確認して査定します。",
+    "items": [
+      {
+        "key": "generation",
+        "title": "世代",
+        "text": "年式や世代ごとの相場を確認",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "GENERATION"
+      },
+      {
+        "key": "condition",
+        "title": "コンディション",
+        "text": "整備状況や車両の状態を確認",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "grade",
+        "title": "グレード",
+        "text": "エンジンや仕様の違いを確認",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "GRADE"
+      },
+      {
+        "key": "m-pkg",
+        "title": "内外装の仕様",
+        "text": "ボディや内装の仕様・状態を確認",
+        "image": null,
+        "icon": "star",
+        "tone": "dark"
+      },
+      {
+        "key": "safety",
+        "title": "装備・電装品",
+        "text": "装備の作動や警告表示を確認",
+        "image": null,
+        "icon": "check",
+        "tone": "dark"
+      },
+      {
+        "key": "options",
+        "title": "純正オプション",
+        "text": "レザーシート・サンルーフ・純正ホイールなどを確認",
+        "image": null,
+        "icon": "seat",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "ボディカラー",
+      "走行距離",
+      "整備記録",
+      "車両コンディション",
+      "カスタム内容"
+    ],
+    "close": "同じアストラでも、仕様の見極め次第で査定額は変わります。<br class=\"pc-only\">だからこそ、<strong>アストラに詳しい査定</strong>が大切です。"
+  },
+  "faq": [
+    {
+      "q": "栃木県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "栃木県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "日光方面の山道で使っていた車は、タイヤの外側と内側で摩耗に違いがあれば点検時の記録をお知らせください。"
+    },
+    {
+      "q": "アストラはどこを撮影するとよいですか？",
+      "a": "側面の全体と運転席の操作部がおすすめです。ボディの形と変速操作部が分かる写真に、最近交換した部品の記録を添えてください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "走行距離が多い・キズがあっても査定できますか？",
+      "a": "はい、ご相談いただけます。走行距離や車両の状態も含めて確認したうえでご案内します。"
+    },
+    {
+      "q": "社外パーツなどのカスタムをしていても査定できますか？",
+      "a": "はい、ご相談いただけます。カスタムの内容や、純正部品が残っているかどうかも確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたのアストラ、<br>まずは写真で概算査定。",
+    "lead": "栃木からの写真査定には、<br>側面の全体と運転席の操作部の写真をお送りください。",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "OPEL ASTRA",
+    "title": "栃木で、アストラを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "栃木県",
+    "short": "栃木",
+    "en": "TOCHIGI",
+    "cities": "宇都宮・小山・日光",
+    "note": "山道を走る機会が多い場合のブレーキやタイヤの整備歴",
+    "art": "assets/images/c-class-regions/tochigi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "栃木県のいちごと餃子のイラスト"
+  },
+  "regionalLanding": true,
+  "casesIntro": "掲載地域は岐阜です。金額は買取当時のもので、現在の査定額を保証するものではありません。"
+}
