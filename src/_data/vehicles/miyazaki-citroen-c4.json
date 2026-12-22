@@ -1,0 +1,206 @@
+{
+  "slug": "miyazaki-citroen-c4",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "CITROEN",
+  "makerJa": "シトロエン",
+  "model": "C4",
+  "modelShort": "C4",
+  "nameJa": "シトロエン C4",
+  "seo": {
+    "title": "宮崎県のシトロエン C4買取・査定｜LINEで写真査定｜Bimport",
+    "description": "宮崎県でシトロエン C4の売却をお考えの方へ。宮崎・都城・延岡などから、シートの表皮とドアの内張りの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/citroen-c4/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/citroen-c4/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/citroen-c4/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "シトロエン C4のAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/citroen-c4/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/citroen-c4/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/citroen-c4/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "シトロエン C4のAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/citroen-c4/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "宮崎県のC4オーナー様へ",
+    "buy": "宮崎県の買取・査定",
+    "catch": "宮崎で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "乗り心地を支えたシートの状態も。<br>宮崎から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "宮崎から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "C41HN05",
+        "label": "C41HN05",
+        "grades": [
+          "SHINE"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2005,
+    "yearOlderLabel": "2004年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するC4の買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "C4の仕様と状態を照合して査定します。<br>車検証と写真から、一台ずつ確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と駆動系の仕様",
+        "text": "車検証と整備記録を照合し、エンジン・変速機・駆動方式の仕様と状態を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "内外装と装着部品",
+        "text": "ボディやホイール、シートの仕様と使用状態、変更された部品を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "整備履歴と付属品",
+        "text": "点検や修理の記録、取扱説明書・スペアキーなどの付属品を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "宮崎県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "宮崎県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "宮崎市内や日南海岸沿いで屋外保管している車は、日差しの反射を避けて、屋根とボンネットの色の違いを写してください。"
+    },
+    {
+      "q": "C4はどこを撮影するとよいですか？",
+      "a": "シートの表皮とドアの内張りがおすすめです。助手席側から前席全体と内張りを撮ると、生地や色の組み合わせ、日常の使用感を確認できます。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "部品を交換していても相談できますか？",
+      "a": "はい。装着部品と変更内容、保管している純正部品をお知らせください。写真と整備記録を照合し、現在の仕様と状態からご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">C4</span>、<br>まずは写真で概算査定。",
+    "lead": "宮崎からの写真査定には、<br>シートの表皮とドアの内張りの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "CITROEN C4",
+    "title": "宮崎で、C4を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "宮崎県",
+    "short": "宮崎",
+    "en": "MIYAZAKI",
+    "cities": "宮崎・都城・延岡",
+    "note": "日差しを受けやすいボンネットやルーフの塗装状態",
+    "art": "assets/images/c-class-regions/miyazaki.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "宮崎県のマンゴーとヤシの木のイラスト"
+  },
+  "regionalLanding": true
+}

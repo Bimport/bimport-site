@@ -1,0 +1,222 @@
+{
+  "slug": "saga-renault-megane",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "RENAULT",
+  "makerJa": "ルノー",
+  "model": "MEGANE",
+  "modelShort": "メガーヌ",
+  "nameJa": "ルノー メガーヌ",
+  "seo": {
+    "title": "佐賀県のルノー メガーヌ買取・査定｜LINEで写真査定｜Bimport",
+    "description": "佐賀県でルノー メガーヌの売却をお考えの方へ。佐賀・唐津・鳥栖などから、シフト周りと前席の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/renault-megane/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/renault-megane/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/renault-megane/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ルノー メガーヌのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/renault-megane/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/renault-megane/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/renault-megane/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ルノー メガーヌのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/renault-megane/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "佐賀県のメガーヌオーナー様へ",
+    "buy": "佐賀県の買取・査定",
+    "catch": "佐賀で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "走りを選んだ理由も、査定の手がかりに。<br>佐賀から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "佐賀から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "BBH5H",
+        "label": "BBH5H",
+        "grades": [
+          "インテンス"
+        ]
+      },
+      {
+        "value": "KBH5H",
+        "label": "KBH5H",
+        "grades": [
+          "スポーツツアラー インテンス"
+        ]
+      },
+      {
+        "value": "BBM5P1",
+        "label": "BBM5P1",
+        "grades": [
+          "R.S.",
+          "R.S. トロフィー EDC",
+          "R.S. トロフィー MT"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1996,
+    "yearOlderLabel": "1995年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するメガーヌの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "メガーヌの仕様と状態を照合して査定します。<br>車検証と写真から、一台ずつ確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "ハッチバックとワゴンの仕様",
+        "text": "型式と写真から車両の形状を照合し、エンジンやグレードを確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "変速機と足まわり",
+        "text": "変速機やブレーキ、タイヤ・ホイールの装着状態と、点検・整備の記録を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "室内と追加した用品",
+        "text": "シートや荷室の使用状態、追加した用品と保管している純正部品を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "佐賀県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "佐賀県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "鳥栖から県外へ通勤している場合は、引き渡しまでの通勤日数を伺い、走行距離がどれくらい増えるか確認します。"
+    },
+    {
+      "q": "メガーヌはどこを撮影するとよいですか？",
+      "a": "シフト周りと前席がおすすめです。変速機の種類やシートの形が分かるよう、助手席側から中央の操作部まで写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "R.S.やスポーツツアラーも相談できますか？",
+      "a": "はい。BBH5Hはインテンス、KBH5Hはスポーツツアラー インテンス、BBM5P1は一部R.S.向けの選択肢です。旧型や一覧にない仕様は「わからない」からご相談ください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">MEGANE</span>、<br>まずは写真で概算査定。",
+    "lead": "佐賀からの写真査定には、<br>シフト周りと前席の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "RENAULT MEGANE",
+    "title": "佐賀で、メガーヌを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "佐賀県",
+    "short": "佐賀",
+    "en": "SAGA",
+    "cities": "佐賀・唐津・鳥栖",
+    "note": "通勤に使ったお車の走行距離や定期点検の記録",
+    "art": "assets/images/c-class-regions/saga.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "佐賀県の熱気球と染付の器のイラスト"
+  },
+  "regionalLanding": true
+}
