@@ -7,10 +7,6 @@
   let paused = preference.matches;
   let observer;
   let frame;
-  const toggle = document.createElement('button');
-  toggle.type = 'button';
-  toggle.className = 'lp-motion-toggle';
-  document.querySelector('.lp-hero__inner')?.append(toggle);
   const word = document.createElement('div');
   word.className = 'lp-motion-word';
   word.setAttribute('aria-hidden', 'true');
@@ -27,18 +23,15 @@
   function stop() {active.forEach(animation => animation.cancel());active.clear();}
   function sync() {
     root.classList.toggle('lp-motion-stopped', paused);
-    toggle.textContent = paused ? '動きを再開' : '動きを停止';
-    toggle.setAttribute('aria-pressed', String(paused));
     if (paused) {stop();word.style.transform = 'none';}
   }
-  toggle.addEventListener('click', () => {paused = !paused;sync();});
   preference.addEventListener('change', event => {paused = event.matches;sync();});
   document.addEventListener('visibilitychange', () => {if(document.hidden) stop();});
   sync();
   const hero = document.querySelector('.lp-hero');
   if (hero && hero.getBoundingClientRect().bottom > 0 && !location.hash) {
     document.querySelectorAll('.lp-hero__copy > :not(a)').forEach((el,i) => animate(el,{opacity:0,transform:'translateY(40px)'},1100,i*140));
-    animate(document.querySelector('.lp-hero__photo img'),{opacity:1,transform:'scale(1.13)'},6500);
+    animate(document.querySelector('.lp-hero__photo img'),{opacity:1,transform:'scale(1.13)'},4800);
   }
   observer = new IntersectionObserver(entries => {
     entries.forEach(({target,isIntersecting}) => {

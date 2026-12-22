@@ -3,9 +3,10 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const {JSDOM}=require('jsdom');
 for(const slug of ['bmw-3-series','jeep-avenger']) for(const reduced of [false,true]) test(`${slug}: motion isolated, reduced=${reduced}`,()=>{
- const dom=new JSDOM(fs.readFileSync(`dist/${slug}/index.html`,'utf8'),{url:`https://bimport.jp/${slug}/`,runScripts:'outside-only'});
+ const dom=new JSDOM(fs.readFileSync(`dist/${slug}/index.html`,'utf8'),{url:`https://bimport.jp/${slug}/`,runScripts:'outside-only',pretendToBeVisual:true});
  const w=dom.window,d=w.document;const before=d.querySelector('#estimate').outerHTML;const observed=[];const animations=[];
- w.matchMedia=()=>({matches:reduced,addEventListener(){}});
+ let onChange;
+ w.matchMedia=()=>({matches:reduced,addEventListener(type,fn){if(type==='change')onChange=fn;}});
  w.IntersectionObserver=class{constructor(cb){this.cb=cb;w.observer=this}observe(e){observed.push(e)}unobserve(){}};
  w.Element.prototype.animate=function(frames){animations.push(this);return {finished:Promise.resolve(),cancel(){}}};
  w.eval(fs.readFileSync('src/assets/js/lp-motion.js','utf8'));
@@ -16,7 +17,10 @@ for(const slug of ['bmw-3-series','jeep-avenger']) for(const reduced of [false,t
  assert.ok(!animations.some(e=>e.closest('#estimate')));
  assert.ok(!animations.some(e=>e.matches('.lp-case')));
  if(reduced)assert.equal(animations.length,0);
- d.querySelector('.lp-motion-toggle').click();
+ else assert.ok(animations.length>0);
+ assert.equal(d.querySelector('.lp-motion-toggle'),null);
+ assert.equal(d.body.classList.contains('lp-motion-stopped'),reduced);
+ onChange({matches:!reduced});
  assert.equal(d.body.classList.contains('lp-motion-stopped'),!reduced);
  dom.window.close();
 });

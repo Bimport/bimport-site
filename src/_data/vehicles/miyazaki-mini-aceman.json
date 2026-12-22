@@ -1,0 +1,206 @@
+{
+  "slug": "miyazaki-mini-aceman",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "MINI",
+  "makerJa": "MINI",
+  "model": "ACEMAN",
+  "modelShort": "エースマン",
+  "nameJa": "MINI エースマン",
+  "seo": {
+    "title": "宮崎県のMINI エースマン買取・査定｜LINEで写真査定｜Bimport",
+    "description": "宮崎県でMINI エースマンの売却をお考えの方へ。宮崎・都城・延岡などから、ルーフとミラーの配色、中央の丸型画面の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/mini-aceman/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mini-aceman/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mini-aceman/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "MINI エースマンのAI生成イメージ（前方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/mini-aceman/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mini-aceman/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mini-aceman/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "MINI エースマンのAI生成イメージ（後方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/mini-aceman/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "宮崎県のエースマンオーナー様へ",
+    "buy": "宮崎県の買取・査定",
+    "catch": "宮崎で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "好きな色でそろえた一台だから。<br>宮崎から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "宮崎から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "32GC32",
+        "label": "32GC32",
+        "grades": [
+          "E"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2024,
+    "yearOlderLabel": "2023年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのエースマンの買取実績は、現在未掲載です。掲載できる実績を確認でき次第、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "エースマンの型式と装備を確認し、<br>整備や使用状態を一台ずつ査定します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と電動駆動系",
+        "text": "車検証と点検記録を照合し、駆動仕様と警告表示の有無を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "充電機能と付属品",
+        "text": "充電ポートや充電機能の動作、付属するケーブルや用品を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "車種ごとの確認項目",
+        "text": "充電口やケーブル、センターディスプレイや電装品の作動を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "宮崎県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "宮崎県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "宮崎市内や日南海岸沿いで屋外保管している車は、日差しの反射を避けて、屋根とボンネットの色の違いを写してください。"
+    },
+    {
+      "q": "エースマンはどこを撮影するとよいですか？",
+      "a": "ルーフとミラーの配色、中央の丸型画面がおすすめです。ボディと屋根が一緒に見える斜め前からの写真に、室内のディスプレイとダッシュボードを正面から撮った一枚を添えてください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "充電ケーブルや点検記録も確認しますか？",
+      "a": "はい。付属するケーブルや用品、点検記録をお知らせください。航続可能距離の表示だけでバッテリーの状態を断定せず、確認できる情報と整備履歴を照合します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">エースマン</span>、<br>まずは写真で概算査定。",
+    "lead": "宮崎からの写真査定には、<br>ルーフとミラーの配色、中央の丸型画面の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MINI ACEMAN",
+    "title": "宮崎で、エースマンを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "宮崎県",
+    "short": "宮崎",
+    "en": "MIYAZAKI",
+    "cities": "宮崎・都城・延岡",
+    "note": "日差しを受けやすいボンネットやルーフの塗装状態",
+    "art": "assets/images/c-class-regions/miyazaki.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "宮崎県のマンゴーとヤシの木のイラスト"
+  },
+  "regionalLanding": true
+}

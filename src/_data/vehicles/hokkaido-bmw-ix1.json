@@ -1,0 +1,213 @@
+{
+  "slug": "hokkaido-bmw-ix1",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "BMW",
+  "makerJa": "BMW",
+  "model": "iX1",
+  "modelShort": "iX1",
+  "nameJa": "BMW iX1",
+  "seo": {
+    "title": "北海道のBMW iX1買取・査定｜LINEで写真査定｜Bimport",
+    "description": "北海道でBMW iX1の売却をお考えの方へ。札幌・旭川・函館などから、運転席のディスプレイと充電用品の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/bmw-ix1/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-ix1/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-ix1/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMW iX1のAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/bmw-ix1/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/bmw-ix1/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/bmw-ix1/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "BMW iX1のAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/bmw-ix1/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "北海道のiX1オーナー様へ",
+    "buy": "北海道の買取・査定",
+    "catch": "北海道で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "電動SUVの装備を、一つずつ。<br>北海道から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "北海道から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2023,
+    "yearOlderLabel": "2022年以前",
+    "bodyTypes": [
+      {
+        "value": "62EF67",
+        "label": "62EF67",
+        "grades": [
+          "xDrive30 Mスポーツ"
+        ]
+      },
+      {
+        "value": "72EG33",
+        "label": "72EG33",
+        "grades": [
+          "eDrive20 Mスポーツ"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するiX1の買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "iX1は、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "電動モデルの仕様",
+        "text": "車検証や車両の書類と実車を照合し、モデル年ごとの仕様や装備を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "充電関連と付属品",
+        "text": "充電機能や警告表示、ケーブルなどの付属品と整備記録を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "内装と純正装備",
+        "text": "シートや内装の状態に加え、実際に装着されている装備の作動を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "北海道からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "北海道で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "札幌から離れた場所でも、まず保管先の市町村と冬に使った期間を伺います。除雪後に見えるタイヤ周辺の写真でも相談できます。"
+    },
+    {
+      "q": "iX1はどこを撮影するとよいですか？",
+      "a": "運転席のディスプレイと充電用品がおすすめです。駐車中に充電表示が見える画面を撮ってください。ケーブルや変換アダプターをお持ちなら、付属品が分かる写真も役立ちます。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "冬用タイヤと充電用品を別々に保管しています。写真は必要ですか？",
+      "a": "冬用タイヤと別の場所に保管していても、まず手元にある充電用品の種類と、引き渡しまでにそろうものをお知らせください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式をハイフン以降の英数字で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "充電ケーブルや付属品は用意したほうがよいですか？",
+      "a": "充電ケーブルなどの付属品があれば、写真とともにお知らせください。充電関連の警告表示や気になる症状も含めて確認します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">iX1</span>、<br>まずは写真で概算査定。",
+    "lead": "北海道からの写真査定には、<br>運転席のディスプレイと充電用品の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "BMW iX1",
+    "title": "北海道で、iX1を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "北海道",
+    "short": "北海道",
+    "en": "HOKKAIDO",
+    "cities": "札幌・旭川・函館",
+    "note": "雪道を走った後の下回りや、冬用ホイールの有無",
+    "art": "assets/images/c-class-regions/hokkaido.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "北海道の子グマと鮭のイラスト"
+  },
+  "regionalLanding": true
+}
