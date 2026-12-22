@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const {JSDOM}=require('jsdom');
 for(const slug of ['bmw-3-series','jeep-avenger']) for(const reduced of [false,true]) test(`${slug}: motion isolated, reduced=${reduced}`,()=>{
- const dom=new JSDOM(fs.readFileSync(`dist/${slug}/index.html`,'utf8'),{url:`https://bimport.jp/${slug}/`,runScripts:'outside-only'});
+ const dom=new JSDOM(fs.readFileSync(`dist/${slug}/index.html`,'utf8'),{url:`https://bimport.jp/${slug}/`,runScripts:'outside-only',pretendToBeVisual:true});
  const w=dom.window,d=w.document;const before=d.querySelector('#estimate').outerHTML;const observed=[];const animations=[];
  let onChange;
  w.matchMedia=()=>({matches:reduced,addEventListener(type,fn){if(type==='change')onChange=fn;}});
