@@ -1,0 +1,217 @@
+{
+  "slug": "nara-mercedes-benz-eqe",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "MERCEDES-BENZ",
+  "makerJa": "メルセデス・ベンツ",
+  "model": "EQE",
+  "modelShort": "EQE",
+  "nameJa": "メルセデス・ベンツ EQE",
+  "seo": {
+    "title": "奈良県のメルセデス・ベンツ EQE買取・査定｜LINEで写真査定｜Bimport",
+    "description": "奈良県でメルセデス・ベンツ EQEの売却をお考えの方へ。奈良・橿原・生駒などから、車内のディスプレイと充電用品の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/mercedes-benz-eqe/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-eqe/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mercedes-benz-eqe/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "メルセデス・ベンツ EQEのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/mercedes-benz-eqe/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-eqe/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/mercedes-benz-eqe/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "メルセデス・ベンツ EQEのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/mercedes-benz-eqe/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "奈良県のEQEオーナー様へ",
+    "buy": "奈良県の買取・査定",
+    "catch": "奈良で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "いつもの充電も、室内の装備も。<br>奈良から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "奈良から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "295121",
+        "label": "295121",
+        "grades": [
+          "EQE 350+"
+        ]
+      },
+      {
+        "value": "295121C",
+        "label": "295121C",
+        "grades": [
+          "EQE 350+"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2022,
+    "yearOlderLabel": "2021年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するEQEの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "EQEの仕様と状態を照合して査定します。<br>車検証と写真から、一台ずつ確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "型式と電動駆動系",
+        "text": "車検証で型式と駆動仕様を照合し、点検記録や車両に表示される警告の有無を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "充電機能と付属品",
+        "text": "充電ポートや充電機能の動作、付属するケーブル類を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "室内と快適装備",
+        "text": "シートや内装の仕様と使用状態、画面・快適装備の動作を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "奈良県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "奈良県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "奈良や生駒で送り迎えに使っていた場合は、後席の座面や乗り降りする側のドア下部の状態も参考になります。"
+    },
+    {
+      "q": "EQEはどこを撮影するとよいですか？",
+      "a": "車内のディスプレイと充電用品がおすすめです。画面に目的地や名前が出ていない状態で、運転席まわりの配置が分かる写真をお願いします。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "充電ケーブルや点検記録も必要ですか？",
+      "a": "お手元にある充電ケーブルや付属品、点検記録をお知らせください。航続可能距離の表示だけでバッテリーの状態を断定せず、確認できる車両情報と整備履歴を照合します。"
+    },
+    {
+      "q": "SUVもこのページの対象ですか？",
+      "a": "このページはセダン系のEQEを対象としています。SUVとは型式やボディが異なります。判断に迷う場合は「わからない」を選び、車検証と写真からご相談ください。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">EQE</span>、<br>まずは写真で概算査定。",
+    "lead": "奈良からの写真査定には、<br>車内のディスプレイと充電用品の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MERCEDES-BENZ EQE",
+    "title": "奈良で、EQEを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "奈良県",
+    "short": "奈良",
+    "en": "NARA",
+    "cities": "奈良・橿原・生駒",
+    "note": "日々の送り迎えで使った後席やドア周りの状態",
+    "art": "assets/images/c-class-regions/nara.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "奈良県の鹿と石灯籠のイラスト"
+  },
+  "regionalLanding": true
+}

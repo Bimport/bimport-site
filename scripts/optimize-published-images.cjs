@@ -46,22 +46,23 @@ function optimize(root=process.cwd()) {
   }
   files(path.join(root,'src/_data/vehicles')).filter(p=>p.endsWith('.json')).forEach(p=>walk(JSON.parse(fs.readFileSync(p,'utf8'))));
   const textFiles=files(dist).filter(p=>/\.(html|css|js|json|xml|svg|txt)$/.test(p));
-  const texts=new Map(textFiles.map(p=>[p,fs.readFileSync(p,'utf8')]));
+  const references=new Set();
   let changedFiles=0;
-  for (const [p,original] of texts) {
+  for (const p of textFiles) {
+    const original=fs.readFileSync(p,'utf8');
     let output=original;
     output=output.replace(/assets\/images\/[^\s\"'<>),;]+\.jpg/g, from=>mappings.get(from)||from);
     if (p.endsWith('.html')) {
       output=output.replace(/<picture class="lp-line__photo">[\s\S]*?<\/picture>/g, compactLine);
     }
     if(output!==original) {fs.writeFileSync(p,output);changedFiles++;}
-    texts.set(p,output);
+    // Track image references per file to avoid creating a single giant string.
+    for (const match of output.matchAll(/assets\/images\/[^\s"'<>),;?#]+?\.(?:jpg|webp)/g)) references.add(match[0]);
   }
-  const combined=[...texts.values()].join('\n');
   let removedFiles=0, removedBytes=0;
   for (const from of [...mappings.keys(),...retired]) {
     const p=path.join(dist,from);
-    if(fs.existsSync(p) && !combined.includes(from)) {removedBytes+=fs.statSync(p).size;fs.unlinkSync(p);removedFiles++;}
+    if(fs.existsSync(p) && !references.has(from) && /^assets\/images\/[a-zA-Z0-9_./-]+$/.test(from)) {removedBytes+=fs.statSync(p).size;fs.unlinkSync(p);removedFiles++;}
   }
   return {changedFiles,removedFiles,removedBytes};
 }
