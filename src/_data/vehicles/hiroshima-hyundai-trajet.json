@@ -1,0 +1,213 @@
+{
+  "slug": "hiroshima-hyundai-trajet",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "HYUNDAI",
+  "makerJa": "ヒョンデ",
+  "model": "TRAJET",
+  "modelShort": "トラジェ",
+  "nameJa": "ヒョンデ トラジェ",
+  "seo": {
+    "title": "広島県のヒョンデ トラジェ買取・査定｜LINEで写真査定｜Bimport",
+    "description": "広島県でヒョンデ トラジェの売却をお考えの方へ。広島・福山・呉などから、後列シートと荷室の両側の写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "webp": [
+        {
+          "src": "assets/images/hyundai-trajet/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/hyundai-trajet/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "width": 1200,
+      "height": 800,
+      "alt": "ヒョンデ トラジェのAI生成イメージ",
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "src": "assets/images/hyundai-trajet/hero-ai-1536.jpg"
+    },
+    "final": {
+      "src": "assets/images/hyundai-trajet/hero-ai-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/hyundai-trajet/line-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/hyundai-trajet/line-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "width": 1200,
+      "height": 800,
+      "alt": "ヒョンデ トラジェのAI生成イメージ",
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "fallback": "assets/images/hyundai-trajet/line-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "広島県のトラジェオーナー様へ",
+    "buy": "広島県の買取・査定",
+    "catch": "広島で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "後列シートと荷室の両側から、<br>愛車の状態をお聞かせください。<br>広島から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "広島から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "F20",
+        "label": "F20",
+        "grades": [
+          "2.0GLS"
+        ]
+      },
+      {
+        "value": "F27",
+        "label": "F27",
+        "grades": [
+          "2.7GLS"
+        ]
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2001,
+    "yearOlderLabel": "2000年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのトラジェの買取実績は、現在未掲載です。掲載できる実績を確認でき次第、ご紹介します。"
+  },
+  "points": {
+    "lead": "トラジェの仕様・装備と、<br>整備履歴や使用状態を確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "トラジェの仕様・整備記録",
+        "text": "現車の状態と、関連する部品の点検・交換記録を照合し、一台ずつ確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "ハッチと室内の状態",
+        "text": "ハッチや窓の開閉、シートや荷室の傷みと補修履歴を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "純正部品と変更箇所",
+        "text": "ホイールや足回りなど、現在の装着品と保管している純正部品を照合します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "広島県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。離島の場合は島名もお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "広島県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "呉や広島の高台で車庫の入口に傾斜がある場合は、前のバンパー下端に擦れがないか、外から見える範囲でご確認ください。"
+    },
+    {
+      "q": "トラジェはどこを撮影するとよいですか？",
+      "a": "後列シートと荷室の両側がおすすめです。シートの配置、荷室脇の収納や内張りも分かるように撮影してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "長期間保管していた車も相談できますか？",
+      "a": "ご相談いただけます。保管期間、最後に走行・点検した時期、始動の可否をお知らせください。状態の分かる写真や整備明細を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">TRAJET</span>、<br>まずは写真で概算査定。",
+    "lead": "広島からの写真査定には、<br>後列シートと荷室の両側の写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "HYUNDAI TRAJET",
+    "title": "広島で、トラジェを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "広島県",
+    "short": "広島",
+    "en": "HIROSHIMA",
+    "cities": "広島・福山・呉",
+    "note": "街中での駐車に使うカメラやセンサーの装備内容",
+    "art": "assets/images/c-class-regions/hiroshima.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "広島県の海の鳥居ともみじ饅頭のイラスト"
+  },
+  "regionalLanding": true
+}

@@ -1,0 +1,201 @@
+{
+  "slug": "kanagawa-porsche-carrera-gt",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "PORSCHE",
+  "makerJa": "ポルシェ",
+  "model": "CARRERA GT",
+  "modelShort": "カレラGT",
+  "nameJa": "ポルシェ カレラGT",
+  "seo": {
+    "title": "神奈川県のポルシェ カレラGT買取・査定｜LINEで写真査定｜Bimport",
+    "description": "神奈川県でポルシェ カレラGTの売却をお考えの方へ。横浜・川崎・藤沢などから、屋根のパネルとシフトノブの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/porsche-carrera-gt/hero-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/porsche-carrera-gt/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/porsche-carrera-gt/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ポルシェ カレラGTのAI生成イメージ（前方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "line": {
+      "fallback": "assets/images/porsche-carrera-gt/line-image-ai-1536.jpg",
+      "webp": [
+        {
+          "src": "assets/images/porsche-carrera-gt/line-image-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/porsche-carrera-gt/line-image-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "ポルシェ カレラGTのAI生成イメージ（後方からの別カット）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%"
+    },
+    "final": {
+      "src": "assets/images/porsche-carrera-gt/hero-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "神奈川県のカレラGTオーナー様へ",
+    "buy": "神奈川県の買取・査定",
+    "catch": "神奈川で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "屋根のパネルとシフトノブから、<br>愛車の状態をお聞かせください。<br>神奈川から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "神奈川から<br>ご相談",
+    "regionalIllustration": true,
+    "compactModel": true
+  },
+  "form": {
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2003,
+    "yearOlderLabel": "2002年以前",
+    "bodyTypes": [
+      {
+        "value": "98001",
+        "label": "98001",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "bodyTypeLabel": "型式"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページでご紹介するカレラGTの買取実績は、現在まだ掲載していません。車両情報・買取時期・金額を確認した実績から、順次ご紹介します。"
+  },
+  "points": {
+    "lead": "カレラGTは、車両の仕様と状態を照合して査定します。<br>確認できる情報をもとに、一台ずつご案内します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "車両仕様と付属品",
+        "text": "純正・社外の装備や保管している部品、キーなどの付属品を確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "駆動系と整備履歴",
+        "text": "点検記録や修理明細から、整備・交換の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "ボディと保存状態",
+        "text": "塗装やパネル、下回りの傷み・補修・サビなどを実車と記録から確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "神奈川県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "神奈川県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "藤沢など湘南で海の近くに駐車していた場合は、窓枠とホイール表面を明るい場所で撮影してください。"
+    },
+    {
+      "q": "カレラGTはどこを撮影するとよいですか？",
+      "a": "屋根のパネルとシフトノブがおすすめです。取り外しは不要です。屋根の合わせ目とシフトノブの状態を写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "カレラGTの移動に不安があるときは？",
+      "a": "立体駐車場のスロープが急な場合は、出庫の必要があるかを先にご相談ください。作業スペースや車高に応じて確認場所を調整します。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式をハイフン以降の英数字で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">カレラGT</span>、<br>まずは写真で概算査定。",
+    "lead": "神奈川からの写真査定には、<br>屋根のパネルとシフトノブの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "PORSCHE CARRERA GT",
+    "title": "神奈川で、カレラGTを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "神奈川県",
+    "short": "神奈川",
+    "en": "KANAGAWA",
+    "cities": "横浜・川崎・藤沢",
+    "note": "海沿いを走った後のボディのお手入れや、コーティングの記録",
+    "art": "assets/images/c-class-regions/kanagawa.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "神奈川県の赤レンガ倉庫と帆船のイラスト"
+  },
+  "regionalLanding": true
+}

@@ -1,0 +1,204 @@
+{
+  "slug": "yamanashi-maserati-shamal",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "MASERATI",
+  "makerJa": "マセラティ",
+  "model": "Shamal",
+  "modelShort": "シャマル",
+  "nameJa": "マセラティ シャマル",
+  "seo": {
+    "title": "山梨県のマセラティ シャマル買取・査定｜LINEで写真査定｜Bimport",
+    "description": "山梨県でマセラティ シャマルの売却をお考えの方へ。甲府・富士吉田・北杜などから、後輪まわりとダッシュボードの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "webp": [
+        {
+          "src": "assets/images/maserati-shamal/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/maserati-shamal/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "マセラティ シャマルのAI生成イメージ（前方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "src": "assets/images/maserati-shamal/hero-ai-1536.jpg"
+    },
+    "final": {
+      "src": "assets/images/maserati-shamal/hero-ai-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/maserati-shamal/line-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/maserati-shamal/line-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "alt": "マセラティ シャマルのAI生成イメージ（後方から）",
+      "width": 1200,
+      "height": 800,
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "fallback": "assets/images/maserati-shamal/line-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "山梨県のシャマルオーナー様へ",
+    "buy": "山梨県の買取・査定",
+    "catch": "山梨で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "後輪まわりとダッシュボードから、<br>愛車の状態をお聞かせください。<br>山梨から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "山梨から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "AM339",
+        "label": "AM339",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 1990,
+    "yearOlderLabel": "1989年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのシャマルの買取実績は、現在未掲載です。掲載できる実績を確認でき次第、ご紹介します。"
+  },
+  "points": {
+    "lead": "シャマルの仕様・装備と、<br>整備履歴や使用状態を確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "過給機と専用外装の状態",
+        "text": "現車の状態と関連する部品の点検・交換記録を照合し、一台ずつ確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "オリジナルの部品",
+        "text": "交換済みの部品と保管している純正品を確認し、現車の仕様と記録を照合します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "始動と電装品",
+        "text": "始動時の様子や灯火類、窓などの作動を写真や記録から確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "山梨県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "山梨県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "富士吉田や北杜の高低差がある道で使用した場合は、足回りやブレーキを点検した際の整備明細も参考になります。"
+    },
+    {
+      "q": "シャマルはどこを撮影するとよいですか？",
+      "a": "後輪まわりとダッシュボードがおすすめです。フェンダーの張り出しと内装の革の状態が分かる写真を添えてください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式を通称や短い記号で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "長期間保管していた車も相談できますか？",
+      "a": "ご相談いただけます。保管期間、最後に走行・点検した時期、始動の可否をお知らせください。状態の分かる写真や整備明細を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">Shamal</span>、<br>まずは写真で概算査定。",
+    "lead": "山梨からの写真査定には、<br>後輪まわりとダッシュボードの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MASERATI Shamal",
+    "title": "山梨で、シャマルを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "山梨県",
+    "short": "山梨",
+    "en": "YAMANASHI",
+    "cities": "甲府・富士吉田・北杜",
+    "note": "高低差のある道で使うブレーキの整備記録",
+    "art": "assets/images/c-class-regions/yamanashi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "山梨県の富士山とぶどうのイラスト"
+  },
+  "regionalLanding": true
+}
