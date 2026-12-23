@@ -1,0 +1,205 @@
+{
+  "slug": "tottori-mercedes-benz-sls-amg",
+  "draft": true,
+  "theme": "okayama-c-class-b",
+  "maker": "MERCEDES-BENZ",
+  "makerJa": "メルセデス・ベンツ",
+  "model": "SLS AMG",
+  "modelShort": "SLS AMG",
+  "nameJa": "メルセデス・ベンツ SLS AMG",
+  "seo": {
+    "title": "鳥取県のメルセデス・ベンツ SLS AMG買取・査定｜LINEで写真査定｜Bimport",
+    "description": "鳥取県でメルセデス・ベンツ SLS AMGの売却をお考えの方へ。鳥取・米子・倉吉などから、ドアの開口部とサイドシルの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-sls-amg/hero-ai-1000.webp",
+          "width": 1000
+        }
+      ],
+      "width": 1000,
+      "height": 667,
+      "alt": "メルセデス・ベンツ SLS AMGのAI生成イメージ",
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "src": "assets/images/mercedes-benz-sls-amg/hero-ai-1000.webp"
+    },
+    "final": {
+      "src": "assets/images/mercedes-benz-sls-amg/hero-ai-1000.webp"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/mercedes-benz-sls-amg/line-ai-1000.webp",
+          "width": 1000
+        }
+      ],
+      "width": 1000,
+      "height": 667,
+      "alt": "メルセデス・ベンツ SLS AMGのAI生成イメージ",
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "fallback": "assets/images/mercedes-benz-sls-amg/line-ai-1000.webp"
+    }
+  },
+  "hero": {
+    "label": "鳥取県のSLS AMGオーナー様へ",
+    "buy": "鳥取県の買取・査定",
+    "catch": "鳥取で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "ドアの開口部とサイドシルから、<br>愛車の状態をお聞かせください。<br>鳥取から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "鳥取から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "197377",
+        "label": "197377",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2010,
+    "yearOlderLabel": "2009年以前",
+    "extendedEraLabels": true
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのSLS AMGの買取実績は、現在未掲載です。掲載できる実績を確認でき次第、ご紹介します。"
+  },
+  "points": {
+    "lead": "SLS AMGの仕様・装備と、<br>整備履歴や使用状態を確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "SLS AMGの仕様と資料",
+        "text": "車検証や輸入時の書類、整備明細を確認し、現車の仕様と照合します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "駆動系の整備記録",
+        "text": "駆動系や足回りの点検・交換記録、走行時の異音や振動の有無を確認します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "外装と純正部品",
+        "text": "外装パネルやホイールの状態、補修の記録、保管している純正部品を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "鳥取県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "鳥取県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "鳥取や米子でタイヤを季節ごとに替えている場合は、保管中の純正ホイールの本数と傷の状態をお伝えください。"
+    },
+    {
+      "q": "SLS AMGはどこを撮影するとよいですか？",
+      "a": "ドアの開口部とサイドシルがおすすめです。ドアを安全に開けられる場所で、乗り降りの際に擦れやすい縁を写してください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "SLS AMGの移動に不安があるときは？",
+      "a": "冬季保管中で車を動かせない場合は、保管前の写真に撮影月を添えてください。現在の状態と異なる部分は改めて伺います。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "一部の型式をハイフン以降の英数字で表示しています。判断できない場合は「わからない」をお選びください。グレードが不明な場合も「その他・わからない」でご相談いただけます。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "長期間保管していた車も相談できますか？",
+      "a": "ご相談いただけます。保管期間、最後に走行・点検した時期、始動の可否をお知らせください。状態の分かる写真や整備明細を確認したうえでご案内します。"
+    },
+    {
+      "q": "査定金額に納得できなかった場合は断れますか？",
+      "a": "正式な買取金額の提示まで無料です。金額に納得いただけたら契約へ進み、納得いただけない場合はお断りいただけます。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">SLS AMG</span>、<br>まずは写真で概算査定。",
+    "lead": "鳥取からの写真査定には、<br>ドアの開口部とサイドシルの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "MERCEDES-BENZ SLS AMG",
+    "title": "鳥取で、SLS AMGを<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "鳥取県",
+    "short": "鳥取",
+    "en": "TOTTORI",
+    "cities": "鳥取・米子・倉吉",
+    "note": "冬用タイヤの有無や、純正ホイールの保管状態",
+    "art": "assets/images/c-class-regions/tottori.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "鳥取県の砂丘と梨のイラスト"
+  },
+  "regionalLanding": true
+}
