@@ -1,0 +1,204 @@
+{
+  "slug": "tochigi-infiniti-qx50",
+  "draft": false,
+  "theme": "okayama-c-class-b",
+  "maker": "INFINITI",
+  "makerJa": "インフィニティ",
+  "model": "QX50",
+  "modelShort": "QX50",
+  "nameJa": "インフィニティ QX50",
+  "seo": {
+    "title": "栃木県のインフィニティ QX50買取・査定｜LINEで写真査定｜Bimport",
+    "description": "栃木県でインフィニティ QX50の売却をお考えの方へ。宇都宮・小山・日光などから、ホイールと車名バッジの写真で概算査定をご相談いただけます。現車確認の場所と日程は個別に調整します。正式な買取金額の提示まで無料です。"
+  },
+  "images": {
+    "hero": {
+      "webp": [
+        {
+          "src": "assets/images/infiniti-qx50/hero-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/infiniti-qx50/hero-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "width": 1200,
+      "height": 800,
+      "alt": "インフィニティ QX50のAI生成イメージ",
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "src": "assets/images/infiniti-qx50/hero-ai-1536.jpg"
+    },
+    "final": {
+      "src": "assets/images/infiniti-qx50/hero-ai-1536.jpg"
+    },
+    "line": {
+      "webp": [
+        {
+          "src": "assets/images/infiniti-qx50/line-ai-1000.webp",
+          "width": 1000
+        },
+        {
+          "src": "assets/images/infiniti-qx50/line-ai-1536.webp",
+          "width": 1536
+        }
+      ],
+      "width": 1200,
+      "height": 800,
+      "alt": "インフィニティ QX50のAI生成イメージ",
+      "position": "50% 50%",
+      "positionPc": "50% 50%",
+      "fallback": "assets/images/infiniti-qx50/line-ai-1536.jpg"
+    }
+  },
+  "hero": {
+    "label": "栃木県のQX50オーナー様へ",
+    "buy": "栃木県の買取・査定",
+    "catch": "栃木で乗った、その一台。<br>手放すときは、<br>まず、写真で査定。",
+    "lead": "まずはホイールと車名バッジを、写真で拝見します。<br>栃木から、まずは写真でご相談ください。<br><small>※画像はAI生成の車種イメージです。</small>",
+    "cta": "無料で概算査定を相談する",
+    "areaLabel": "栃木から<br>ご相談",
+    "regionalIllustration": true
+  },
+  "form": {
+    "bodyTypeLabel": "型式",
+    "bodyTypes": [
+      {
+        "value": "J50",
+        "label": "J50",
+        "grades": []
+      },
+      {
+        "value": "unknown",
+        "label": "わからない",
+        "grades": []
+      }
+    ],
+    "gradeFallback": "その他・わからない",
+    "yearFrom": 2014,
+    "yearOlderLabel": "2013年以前"
+  },
+  "cases": [],
+  "casesEmpty": {
+    "title": "買取実績は現在未掲載です",
+    "message": "このページのQX50の買取実績は、現在未掲載です。掲載できる実績を確認でき次第、ご紹介します。"
+  },
+  "points": {
+    "lead": "QX50の仕様・装備と、<br>整備履歴や使用状態を確認します。",
+    "items": [
+      {
+        "key": "spec0",
+        "title": "QX50の仕様・整備記録",
+        "text": "現車の状態と、関連する部品の点検・交換記録を照合し、一台ずつ確認します。",
+        "image": null,
+        "icon": "car",
+        "placeholderLabel": "SPECIFICATION"
+      },
+      {
+        "key": "spec1",
+        "title": "荷室と室内装備",
+        "text": "荷室やシートの使用状態、窓や空調などの作動を確認します。装備の内容は車両ごとに照合します。",
+        "image": null,
+        "icon": "badge",
+        "placeholderLabel": "EQUIPMENT"
+      },
+      {
+        "key": "spec2",
+        "title": "駆動系と足回り",
+        "text": "走行時の異音や警告の有無と、足回りや駆動系の点検・修理記録を確認します。",
+        "image": null,
+        "icon": "form",
+        "placeholderLabel": "CONDITION"
+      },
+      {
+        "key": "condition0",
+        "title": "内外装・使用状態",
+        "text": "ボディやシート、ホイールのキズ・損傷・補修の状態を確認します。",
+        "image": null,
+        "icon": "search",
+        "tone": "dark"
+      },
+      {
+        "key": "condition1",
+        "title": "整備・修理の記録",
+        "text": "点検記録や修理明細を確認し、整備の内容と現在の状態を照合します。",
+        "image": null,
+        "icon": "doc",
+        "tone": "dark"
+      },
+      {
+        "key": "condition2",
+        "title": "純正部品・付属品",
+        "text": "スペアキーや取扱説明書、保管している純正部品などを確認します。",
+        "image": null,
+        "icon": "wheel",
+        "tone": "dark"
+      }
+    ],
+    "more": [
+      "モデル年",
+      "走行距離",
+      "整備記録",
+      "純正部品",
+      "使用・保管状況"
+    ],
+    "close": "車両の仕様や整備履歴が、まだ分からなくても大丈夫です。<br>まずは<strong>車検証とお車の写真</strong>からご相談ください。"
+  },
+  "faq": [
+    {
+      "q": "栃木県からでも、岡山に行かずに相談できますか？",
+      "a": "はい。電話・LINE・フォームから、お車のある市区町村をお知らせください。写真で概算金額をご案内し、実車の確認やお引き取りについては、場所と日程を個別にご相談します。"
+    },
+    {
+      "q": "現地査定はいつ頃になりますか？",
+      "a": "岡山からの距離や日程によっては、訪問までにお時間をいただきます。Bgroupの系列店舗との連携も含め、対応できる方法を確認してご連絡します。お急ぎの場合は、ご希望の売却時期をお伝えください。"
+    },
+    {
+      "q": "査定の相談だけでも無料ですか？",
+      "a": "正式な買取金額の提示まで無料です。金額にご納得いただけた場合に契約へ進みます。ご納得いただけない場合はお断りいただけます。"
+    },
+    {
+      "q": "栃木県で現車確認を相談する前に、何を伝えればいいですか？",
+      "a": "日光方面の山道で使っていた車は、タイヤの外側と内側で摩耗に違いがあれば点検時の記録をお知らせください。"
+    },
+    {
+      "q": "QX50はどこを撮影するとよいですか？",
+      "a": "ホイールと車名バッジがおすすめです。後部の文字とアルミホイールを撮り、装着中とは別のタイヤがあればサイズもお伝えください。 メーターの走行距離もお送りください。"
+    },
+    {
+      "q": "車検証の型式と選択肢が一致しない場合は？",
+      "a": "このページでは、QX50の一部の仕様を示す通称や世代・車台の識別記号（J50）を使っています。国内の車検証にある型式と異なる場合があります。該当しない場合や判断が難しい場合は「わからない」を選び、年式や装備をお知らせください。"
+    },
+    {
+      "q": "追加した装備や使用感があっても相談できますか？",
+      "a": "はい。装着した用品と保管している純正部品、キズや損傷が分かる写真をお知らせください。状態を確認したうえでご案内します。"
+    },
+    {
+      "q": "長期間保管していた車も相談できますか？",
+      "a": "ご相談いただけます。保管期間、最後に走行・点検した時期、始動の可否をお知らせください。状態の分かる写真や整備明細を確認したうえでご案内します。"
+    }
+  ],
+  "line": {
+    "title": "あなたの<span class=\"lp-en\">QX50</span>、<br>まずは写真で概算査定。",
+    "lead": "栃木からの写真査定には、<br>ホイールと車名バッジの写真をお送りください。<br><small>※AI生成のイメージです。実績写真ではありません。</small>",
+    "ctaText": "LINEで写真査定する"
+  },
+  "final": {
+    "label": "INFINITI QX50",
+    "title": "栃木で、QX50を<br>気持ちよく手放すために。",
+    "lead": "正式な買取金額の提示まで無料。<br>金額にご納得いただいてから、ご契約へ。"
+  },
+  "region": {
+    "name": "栃木県",
+    "short": "栃木",
+    "en": "TOCHIGI",
+    "cities": "宇都宮・小山・日光",
+    "note": "山道を走る機会が多い場合のブレーキやタイヤの整備歴",
+    "art": "assets/images/c-class-regions/tochigi.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "栃木県のいちごと餃子のイラスト"
+  },
+  "regionalLanding": true
+}
