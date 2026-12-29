@@ -10,6 +10,8 @@
 
 ## 第3配信先への切り替え
 
+2026-12-29 全47地域で配信先と代表LPを照合し、既定値を active に変更。ページ配信は本体14地域、regions 17地域、regions2 16地域。main 更新後は3つのビルドが順次完了するまで確認する。
+
 1. BIMPORT_SECONDARY_ROUTES の既定値は移行中だけ mirror とする。以前の25地域への振り分けを維持しつつ、新しい16地域も出力する。以前の BIMPORT_REGIONAL_ROUTES は使わない。
 2. 新しい Worker に先に配信する。既存と同じ GitHub Bimport/bimport-site の main のみを自動公開対象にし、ビルドは npm run build:workers、公開は npx --yes wrangler@4.176.0 deploy --config wrangler.regions2.jsonc を使用する。従来の地域側は wrangler.regions.jsonc、本体は wrangler.jsonc のまま。
 3. bimport.jp/<prefix>-* のうち fromRegions の8地域を新しい Worker に変更し、fromSite の8地域を新規に登録する。全47地域の代表ページの本文、canonical、X-Bimport-Assets を確認する。

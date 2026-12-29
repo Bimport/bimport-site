@@ -21,7 +21,7 @@ for (const d of fs.readdirSync(dist, { recursive: true, withFileTypes: true })) 
 }
 if (fs.existsSync(target)) throw Error('Move the previous output aside before rebuilding.');
 if (production) {
-  const mode = process.env.BIMPORT_SECONDARY_ROUTES || 'mirror';
+  const mode = process.env.BIMPORT_SECONDARY_ROUTES || 'active';
   if (!['active','mirror'].includes(mode)) throw Error('Invalid regional routing mode');
   require('./partition-workers.cjs').prepare(root, mode === 'active');
 } else {
